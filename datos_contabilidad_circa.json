@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:38:07.239Z",
+  "ultimaModificacion": "2026-11-29T18:38:10.194Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -2278,7 +2278,7 @@
           "nombreCuenta": "Devolución de mercaderías",
           "debe": 0,
           "haber": 63.85,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -2294,7 +2294,7 @@
           "nombreCuenta": "Compras de piezas y mercaderías (REBU)",
           "debe": 68.05,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "57200001",
