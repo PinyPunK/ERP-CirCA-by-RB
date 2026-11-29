@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:41:27.457Z",
+  "ultimaModificacion": "2026-11-29T02:43:30.297Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -7194,6 +7194,36 @@
           "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
           "debe": 0,
           "haber": 395,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795920209591,
+      "numero": 245,
+      "fecha": "2026-10-28",
+      "concepto": "Gastos de envío AUCTANE ES2026PRO0003149348",
+      "referencia": "ES2026FC06435839",
+      "apuntes": [
+        {
+          "cuenta": "62400000",
+          "nombreCuenta": "Transportes y envíos de ventas a clientes",
+          "debe": 46.17,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200021",
+          "nombreCuenta": "H.P. IVA Soportado Deducible Régimen General (21%)",
+          "debe": 9.7,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000008",
+          "nombreCuenta": "Acreedores-Auctane",
+          "debe": 0,
+          "haber": 55.87,
           "punteado": false
         }
       ]
