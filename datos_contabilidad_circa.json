@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:07:53.427Z",
+  "ultimaModificacion": "2026-11-29T02:14:41.751Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -6875,6 +6875,29 @@
           "detalleApunte": "LIQUIDACIÓN IRPF ATRASADO 3T",
           "debe": 0,
           "haber": 22.63,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795918480979,
+      "numero": 232,
+      "fecha": "2026-10-01",
+      "concepto": "A cuenta Factura Etsy Ireland UC",
+      "referencia": "",
+      "apuntes": [
+        {
+          "cuenta": "40090001",
+          "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
+          "debe": 1.62,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 1.62,
           "punteado": false
         }
       ]
