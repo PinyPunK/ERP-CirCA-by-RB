@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:44:38.077Z",
+  "ultimaModificacion": "2026-11-29T02:45:29.768Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -7247,6 +7247,29 @@
           "nombreCuenta": "Acreedores-Auctane",
           "debe": 0,
           "haber": 29.24,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795920328876,
+      "numero": 247,
+      "fecha": "2026-10-28",
+      "concepto": "Pago Factura Auctane",
+      "referencia": "ES26FC06435839",
+      "apuntes": [
+        {
+          "cuenta": "41000008",
+          "nombreCuenta": "Acreedores-Auctane",
+          "debe": 55.87,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 55.87,
           "punteado": false
         }
       ]
