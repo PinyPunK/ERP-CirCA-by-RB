@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:47:53.410Z",
+  "ultimaModificacion": "2026-11-29T02:48:13.694Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -6931,8 +6931,91 @@
       ]
     },
     {
-      "id": 1795919445055,
+      "id": 1795919755601,
       "numero": 236,
+      "fecha": "2026-10-24",
+      "concepto": "Venta de mercaderías usuario Etsy Ireland UC PEDIDO: 4209776285",
+      "referencia": "FV2026/00019",
+      "apuntes": [
+        {
+          "cuenta": "43000001",
+          "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
+          "debe": 185,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "70000001",
+          "nombreCuenta": "Ventas mercaderías Régimen Especial de los Bienes Usados",
+          "debe": 0,
+          "haber": 157.91,
+          "punteado": false
+        },
+        {
+          "cuenta": "47702121",
+          "nombreCuenta": "H.P. IVA Repercutido sobre Margen REBU / General (21%)",
+          "debe": 0,
+          "haber": 27.09,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795919868629,
+      "numero": 237,
+      "fecha": "2026-10-25",
+      "concepto": "Cobro PEDIDO ETSY 4209776285",
+      "referencia": "FV2026/00019",
+      "apuntes": [
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 133.7,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "40090001",
+          "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
+          "debe": 51.3,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "43000001",
+          "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
+          "debe": 0,
+          "haber": 185,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795919976094,
+      "numero": 238,
+      "fecha": "2026-10-26",
+      "concepto": "Venta Etsy Ireland UC PEDIDO 4211617067",
+      "referencia": "FV2026/00020",
+      "apuntes": [
+        {
+          "cuenta": "43000001",
+          "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
+          "debe": 395,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "70000003",
+          "nombreCuenta": "Ventas de mercaderías IVA Exento exportaciones",
+          "debe": 0,
+          "haber": 395,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795919445055,
+      "numero": 239,
       "fecha": "2026-10-27",
       "concepto": "Suscripción mensual Microsoft OneDrive",
       "referencia": "2243542775424764-46",
@@ -6954,8 +7037,174 @@
       ]
     },
     {
+      "id": 1795920086607,
+      "numero": 240,
+      "fecha": "2026-10-27",
+      "concepto": "Cobro Pedido Etsy Ireland UC 4211617067",
+      "referencia": "FV2026/00020",
+      "apuntes": [
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 349.38,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "40090001",
+          "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
+          "debe": 45.62,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "43000001",
+          "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
+          "debe": 0,
+          "haber": 395,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795920209591,
+      "numero": 241,
+      "fecha": "2026-10-28",
+      "concepto": "Gastos de envío AUCTANE ES2026PRO0003149348",
+      "referencia": "ES2026FC06435839",
+      "apuntes": [
+        {
+          "cuenta": "62400000",
+          "nombreCuenta": "Transportes y envíos de ventas a clientes",
+          "debe": 46.17,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200021",
+          "nombreCuenta": "H.P. IVA Soportado Deducible Régimen General (21%)",
+          "debe": 9.7,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000008",
+          "nombreCuenta": "Acreedores-Auctane",
+          "debe": 0,
+          "haber": 55.87,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795920277322,
+      "numero": 242,
+      "fecha": "2026-10-28",
+      "concepto": "Gastos de envío Auctane ES2026PRO0003148015",
+      "referencia": "ES26FC06435141",
+      "apuntes": [
+        {
+          "cuenta": "62400000",
+          "nombreCuenta": "Transportes y envíos de ventas a clientes",
+          "debe": 29.24,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000008",
+          "nombreCuenta": "Acreedores-Auctane",
+          "debe": 0,
+          "haber": 29.24,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795920328876,
+      "numero": 243,
+      "fecha": "2026-10-28",
+      "concepto": "Pago Factura Auctane",
+      "referencia": "ES26FC06435839",
+      "apuntes": [
+        {
+          "cuenta": "41000008",
+          "nombreCuenta": "Acreedores-Auctane",
+          "debe": 55.87,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 55.87,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795920376584,
+      "numero": 244,
+      "fecha": "2026-10-28",
+      "concepto": "Pago factura Auctane",
+      "referencia": "ES26FC06435141",
+      "apuntes": [
+        {
+          "cuenta": "41000008",
+          "nombreCuenta": "Acreedores-Auctane",
+          "debe": 29.24,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 29.24,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795920472556,
+      "numero": 245,
+      "fecha": "2026-10-31",
+      "concepto": "Factura mensual Etsy Ireland UC",
+      "referencia": "1094509383",
+      "apuntes": [
+        {
+          "cuenta": "62900001",
+          "nombreCuenta": "Comisiones plataformas Etsy Ireland UC",
+          "debe": 98.54,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200321",
+          "nombreCuenta": "H.P. IVA Soportado Inversión Sujeto Pasivo (ISP 21%)",
+          "debe": 20.69,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000001",
+          "nombreCuenta": "Acreedores-Plataforma Etsy Ireland UC",
+          "debe": 0,
+          "haber": 98.54,
+          "punteado": false
+        },
+        {
+          "cuenta": "47700321",
+          "nombreCuenta": "H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)",
+          "debe": 0,
+          "haber": 20.69,
+          "punteado": false
+        }
+      ]
+    },
+    {
       "id": 1795622265710,
-      "numero": 237,
+      "numero": 246,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 1T",
       "referencia": "REGULARIZACIÓN IRPF 1T",
@@ -6980,7 +7229,7 @@
     },
     {
       "id": 1795622265711,
-      "numero": 238,
+      "numero": 247,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 2T",
       "referencia": "REGULARIZACIÓN IRPF 2T",
@@ -7005,7 +7254,7 @@
     },
     {
       "id": 1795622265712,
-      "numero": 239,
+      "numero": 248,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 3T",
       "referencia": "REGULARIZACIÓN IRPF 3T",
@@ -7030,7 +7279,7 @@
     },
     {
       "id": 1795622265713,
-      "numero": 240,
+      "numero": 249,
       "fecha": "2026-11-16",
       "concepto": "LIQUIDACIÓN IRPF ATRASADO 1T",
       "referencia": "LIQUIDACIÓN IRPF",
@@ -7081,255 +7330,6 @@
           "detalleApunte": "LIQUIDACIÓN IRPF ATRASADO 3T",
           "debe": 0,
           "haber": 22.63,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795919755601,
-      "numero": 241,
-      "fecha": "2026-10-24",
-      "concepto": "Venta de mercaderías usuario Etsy Ireland UC PEDIDO: 4209776285",
-      "referencia": "FV2026/00019",
-      "apuntes": [
-        {
-          "cuenta": "43000001",
-          "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
-          "debe": 185,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "70000001",
-          "nombreCuenta": "Ventas mercaderías Régimen Especial de los Bienes Usados",
-          "debe": 0,
-          "haber": 157.91,
-          "punteado": false
-        },
-        {
-          "cuenta": "47702121",
-          "nombreCuenta": "H.P. IVA Repercutido sobre Margen REBU / General (21%)",
-          "debe": 0,
-          "haber": 27.09,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795919868629,
-      "numero": 242,
-      "fecha": "2026-10-25",
-      "concepto": "Cobro PEDIDO ETSY 4209776285",
-      "referencia": "FV2026/00019",
-      "apuntes": [
-        {
-          "cuenta": "57200001",
-          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "debe": 133.7,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "40090001",
-          "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
-          "debe": 51.3,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "43000001",
-          "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
-          "debe": 0,
-          "haber": 185,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795919976094,
-      "numero": 243,
-      "fecha": "2026-10-26",
-      "concepto": "Venta Etsy Ireland UC PEDIDO 4211617067",
-      "referencia": "FV2026/00020",
-      "apuntes": [
-        {
-          "cuenta": "43000001",
-          "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
-          "debe": 395,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "70000003",
-          "nombreCuenta": "Ventas de mercaderías IVA Exento exportaciones",
-          "debe": 0,
-          "haber": 395,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795920086607,
-      "numero": 244,
-      "fecha": "2026-10-27",
-      "concepto": "Cobro Pedido Etsy Ireland UC 4211617067",
-      "referencia": "FV2026/00020",
-      "apuntes": [
-        {
-          "cuenta": "57200001",
-          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "debe": 349.38,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "40090001",
-          "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
-          "debe": 45.62,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "43000001",
-          "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
-          "debe": 0,
-          "haber": 395,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795920209591,
-      "numero": 245,
-      "fecha": "2026-10-28",
-      "concepto": "Gastos de envío AUCTANE ES2026PRO0003149348",
-      "referencia": "ES2026FC06435839",
-      "apuntes": [
-        {
-          "cuenta": "62400000",
-          "nombreCuenta": "Transportes y envíos de ventas a clientes",
-          "debe": 46.17,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "47200021",
-          "nombreCuenta": "H.P. IVA Soportado Deducible Régimen General (21%)",
-          "debe": 9.7,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "41000008",
-          "nombreCuenta": "Acreedores-Auctane",
-          "debe": 0,
-          "haber": 55.87,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795920277322,
-      "numero": 246,
-      "fecha": "2026-10-28",
-      "concepto": "Gastos de envío Auctane ES2026PRO0003148015",
-      "referencia": "ES26FC06435141",
-      "apuntes": [
-        {
-          "cuenta": "62400000",
-          "nombreCuenta": "Transportes y envíos de ventas a clientes",
-          "debe": 29.24,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "41000008",
-          "nombreCuenta": "Acreedores-Auctane",
-          "debe": 0,
-          "haber": 29.24,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795920328876,
-      "numero": 247,
-      "fecha": "2026-10-28",
-      "concepto": "Pago Factura Auctane",
-      "referencia": "ES26FC06435839",
-      "apuntes": [
-        {
-          "cuenta": "41000008",
-          "nombreCuenta": "Acreedores-Auctane",
-          "debe": 55.87,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "57200001",
-          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "debe": 0,
-          "haber": 55.87,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795920376584,
-      "numero": 248,
-      "fecha": "2026-10-28",
-      "concepto": "Pago factura Auctane",
-      "referencia": "ES26FC06435141",
-      "apuntes": [
-        {
-          "cuenta": "41000008",
-          "nombreCuenta": "Acreedores-Auctane",
-          "debe": 29.24,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "57200001",
-          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "debe": 0,
-          "haber": 29.24,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795920472556,
-      "numero": 249,
-      "fecha": "2026-10-31",
-      "concepto": "Factura mensual Etsy Ireland UC",
-      "referencia": "1094509383",
-      "apuntes": [
-        {
-          "cuenta": "62900001",
-          "nombreCuenta": "Comisiones plataformas Etsy Ireland UC",
-          "debe": 98.54,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "47200321",
-          "nombreCuenta": "H.P. IVA Soportado Inversión Sujeto Pasivo (ISP 21%)",
-          "debe": 20.69,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "41000001",
-          "nombreCuenta": "Acreedores-Plataforma Etsy Ireland UC",
-          "debe": 0,
-          "haber": 98.54,
-          "punteado": false
-        },
-        {
-          "cuenta": "47700321",
-          "nombreCuenta": "H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)",
-          "debe": 0,
-          "haber": 20.69,
           "punteado": false
         }
       ]
