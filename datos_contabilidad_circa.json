@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:43:30.297Z",
+  "ultimaModificacion": "2026-11-29T02:44:38.077Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -7224,6 +7224,29 @@
           "nombreCuenta": "Acreedores-Auctane",
           "debe": 0,
           "haber": 55.87,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795920277322,
+      "numero": 246,
+      "fecha": "2026-10-28",
+      "concepto": "Gastos de envío Auctane ES2026PRO0003148015",
+      "referencia": "ES26FC06435141",
+      "apuntes": [
+        {
+          "cuenta": "62400000",
+          "nombreCuenta": "Transportes y envíos de ventas a clientes",
+          "debe": 29.24,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000008",
+          "nombreCuenta": "Acreedores-Auctane",
+          "debe": 0,
+          "haber": 29.24,
           "punteado": false
         }
       ]
