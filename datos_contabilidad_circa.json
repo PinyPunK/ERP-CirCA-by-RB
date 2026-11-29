@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:39:03.319Z",
+  "ultimaModificacion": "2026-11-29T18:39:10.309Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -2564,7 +2564,7 @@
           "detalleApunte": "PAGO S/FRA. ROUTE 88 - CAJA LABORAL POPULAR, COOP.",
           "debe": 0,
           "haber": 9.9,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -2733,7 +2733,7 @@
           "detalleApunte": "SUSCRIPCIÓN ONE DRIVE GOOGLE PLAY",
           "debe": 1.99,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "57200001",
@@ -2741,7 +2741,7 @@
           "detalleApunte": "PAGO S/FRA. SUSCRIPCIÓN ONE DRIVE - CAJA LABORAL P",
           "debe": 0,
           "haber": 1.99,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
