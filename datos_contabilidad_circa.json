@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:40:30.637Z",
+  "ultimaModificacion": "2026-11-29T18:40:39.145Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -4656,7 +4656,7 @@
           "detalleApunte": "SUSCRIPCIÓN JUNIO GOOGLE ONE DRIVE",
           "debe": 0,
           "haber": 1.99,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -4723,7 +4723,7 @@
           "detalleApunte": "BAZAR RONGO EMBALAJES",
           "debe": 8,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "57200001",
