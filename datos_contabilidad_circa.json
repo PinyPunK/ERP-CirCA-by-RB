@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T19:10:39.731Z",
+  "ultimaModificacion": "2026-11-29T19:11:27.736Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -7363,6 +7363,29 @@
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
           "debe": 0,
           "haber": 76,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795979486924,
+      "numero": 252,
+      "fecha": "2026-08-04",
+      "concepto": "Gasto material embalajes Route 88",
+      "referencia": "",
+      "apuntes": [
+        {
+          "cuenta": "60200000",
+          "nombreCuenta": "Compras de embalajes, cajas y material protección",
+          "debe": 19.4,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 19.4,
           "punteado": false
         }
       ]
