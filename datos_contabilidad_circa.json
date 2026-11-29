@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:40:39.145Z",
+  "ultimaModificacion": "2026-11-29T18:41:14.690Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -4714,13 +4714,12 @@
       "id": 1795622265643,
       "numero": 159,
       "fecha": "2026-06-10",
-      "concepto": "BAZAR RONGO EMBALAJES",
+      "concepto": "BAZAR RONG EMBALAJES",
       "referencia": "COMPRA EMBALAJES",
       "apuntes": [
         {
           "cuenta": "60200000",
           "nombreCuenta": "Compras de embalajes, cajas y material protección",
-          "detalleApunte": "BAZAR RONGO EMBALAJES",
           "debe": 8,
           "haber": 0,
           "punteado": true
@@ -4728,7 +4727,6 @@
         {
           "cuenta": "57200001",
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "detalleApunte": "PAGO S/FRA.  - CAJA LABORAL POPULAR, COOP. DE CRÉD",
           "debe": 0,
           "haber": 8,
           "punteado": false
