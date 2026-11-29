@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:42:02.988Z",
+  "ultimaModificacion": "2026-11-29T18:42:05.582Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -5966,7 +5966,7 @@
           "detalleApunte": "PAGO S/FRA. CUOTA 7/120 STOCK - INTERESES DE DEUDA",
           "debe": 39.7,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "57200001",
@@ -5974,7 +5974,7 @@
           "detalleApunte": "PAGO S/FRA. CUOTA 7/120 STOCK - CAJA LABORAL POPUL",
           "debe": 0,
           "haber": 149.61,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
