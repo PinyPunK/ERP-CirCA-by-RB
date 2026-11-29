@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:43:43.947Z",
+  "ultimaModificacion": "2026-11-29T18:43:46.646Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -7283,7 +7283,7 @@
           "detalleApunte": "REGULARIZACIÓN IRPF 3T",
           "debe": 22.63,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -7300,7 +7300,7 @@
           "detalleApunte": "LIQUIDACIÓN IRPF ATRASADO 1T",
           "debe": 15.7,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "57200001",
