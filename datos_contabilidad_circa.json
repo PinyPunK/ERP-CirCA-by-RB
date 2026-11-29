@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:05:57.753Z",
+  "ultimaModificacion": "2026-11-29T02:06:19.079Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -3793,31 +3793,6 @@
           "debe": 0,
           "haber": 29,
           "punteado": true
-        }
-      ]
-    },
-    {
-      "id": 1795622265606,
-      "numero": 126,
-      "fecha": "2026-05-15",
-      "concepto": "COMPRA DE MERCADERÍAS FC2026/00016",
-      "referencia": "COMPRA FC2026/00016",
-      "apuntes": [
-        {
-          "cuenta": "60000000",
-          "nombreCuenta": "Compras de piezas y mercaderías (REBU)",
-          "detalleApunte": "COMPRA DE MERCADERÍAS FC2026/00016",
-          "debe": 51.9,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "57200001",
-          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "detalleApunte": "PAGO S/FRA. COMPRA FC2026/00016 - CAJA LABORAL POP",
-          "debe": 0,
-          "haber": 51.9,
-          "punteado": false
         }
       ]
     },
