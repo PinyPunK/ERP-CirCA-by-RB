@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:54:39.666Z",
+  "ultimaModificacion": "2026-11-29T02:59:19.974Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -6152,7 +6152,6 @@
         {
           "cuenta": "57200001",
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "detalleApunte": "COBRO FRA. ETSY FV2026/00017 - CLIENTES VARIOS-PLA",
           "debe": 316.82,
           "haber": 0,
           "punteado": true
@@ -6160,17 +6159,15 @@
         {
           "cuenta": "40090001",
           "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
-          "detalleApunte": "A CUENTA FACTURA SEPTIEMBRE",
-          "debe": 58.18,
+          "debe": 98.18,
           "haber": 0,
           "punteado": true
         },
         {
           "cuenta": "43000001",
           "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
-          "detalleApunte": "COBRO FRA. ETSY FV2026/00017 -",
           "debe": 0,
-          "haber": 375,
+          "haber": 415,
           "punteado": true
         }
       ]
