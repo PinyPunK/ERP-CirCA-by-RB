@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:40:17.643Z",
+  "ultimaModificacion": "2026-11-29T18:40:23.463Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -3955,7 +3955,7 @@
           "detalleApunte": "PAGO S/FRA. SUSCRIPCIÓN ONE DRIVE - CAJA LABORAL P",
           "debe": 0,
           "haber": 1.99,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -4379,7 +4379,7 @@
           "detalleApunte": "SUSCRIPCIÓN APP INVENTORY",
           "debe": 2.99,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "57200001",
