@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:21:21.356Z",
+  "ultimaModificacion": "2026-11-29T02:21:26.461Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -6692,8 +6692,137 @@
       ]
     },
     {
-      "id": 1795622265708,
+      "id": 1795918480979,
       "numero": 226,
+      "fecha": "2026-10-01",
+      "concepto": "A cuenta Factura Etsy Ireland UC",
+      "referencia": "",
+      "apuntes": [
+        {
+          "cuenta": "40090001",
+          "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
+          "debe": 1.62,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 1.62,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795918610396,
+      "numero": 227,
+      "fecha": "2026-10-04",
+      "concepto": "Google Play Apps PhotoRoom Pro",
+      "referencia": "4439527853578885-5",
+      "apuntes": [
+        {
+          "cuenta": "62900000",
+          "nombreCuenta": "Otros servicios",
+          "debe": 69,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 69,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795918691260,
+      "numero": 228,
+      "fecha": "2026-10-06",
+      "concepto": "Google APP Suscripción mensual Inventario Sto Do",
+      "referencia": "4203188658524938-39",
+      "apuntes": [
+        {
+          "cuenta": "62900000",
+          "nombreCuenta": "Otros servicios",
+          "debe": 2.99,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 2.99,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795918766902,
+      "numero": 229,
+      "fecha": "2026-10-08",
+      "concepto": "Google APP Suscripción anual PixVerse",
+      "referencia": "4126781218386144-2",
+      "apuntes": [
+        {
+          "cuenta": "62900000",
+          "nombreCuenta": "Otros servicios",
+          "debe": 39.99,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 39.99,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795918880238,
+      "numero": 230,
+      "fecha": "2026-10-09",
+      "concepto": "Factura mensual Pamono GmbH",
+      "referencia": "983FE488-0065",
+      "apuntes": [
+        {
+          "cuenta": "62900004",
+          "nombreCuenta": "PAMONO GMBH (ISP)",
+          "debe": 69,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200321",
+          "nombreCuenta": "H.P. IVA Soportado Inversión Sujeto Pasivo (ISP 21%)",
+          "debe": 14.49,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000006",
+          "nombreCuenta": "Pamono GmbH",
+          "debe": 0,
+          "haber": 69,
+          "punteado": false
+        },
+        {
+          "cuenta": "47700321",
+          "nombreCuenta": "H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)",
+          "debe": 0,
+          "haber": 14.49,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795622265708,
+      "numero": 231,
       "fecha": "2026-10-20",
       "concepto": "SEGUNDO PLAZO ITP DGA FC2026/00004",
       "referencia": "SEGUNDO PLAZO ITP DGA",
@@ -6716,7 +6845,7 @@
     },
     {
       "id": 1795622265709,
-      "numero": 227,
+      "numero": 232,
       "fecha": "2026-10-21",
       "concepto": "PAGO S/FRA. CUOTA 9/120 - OTRAS DEUDAS A C/P CON P",
       "referencia": "CUOTA 9/120",
@@ -6749,7 +6878,7 @@
     },
     {
       "id": 1795622265710,
-      "numero": 228,
+      "numero": 233,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 1T",
       "referencia": "REGULARIZACIÓN IRPF 1T",
@@ -6774,7 +6903,7 @@
     },
     {
       "id": 1795622265711,
-      "numero": 229,
+      "numero": 234,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 2T",
       "referencia": "REGULARIZACIÓN IRPF 2T",
@@ -6799,7 +6928,7 @@
     },
     {
       "id": 1795622265712,
-      "numero": 230,
+      "numero": 235,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 3T",
       "referencia": "REGULARIZACIÓN IRPF 3T",
@@ -6824,7 +6953,7 @@
     },
     {
       "id": 1795622265713,
-      "numero": 231,
+      "numero": 236,
       "fecha": "2026-11-16",
       "concepto": "LIQUIDACIÓN IRPF ATRASADO 1T",
       "referencia": "LIQUIDACIÓN IRPF",
@@ -6875,135 +7004,6 @@
           "detalleApunte": "LIQUIDACIÓN IRPF ATRASADO 3T",
           "debe": 0,
           "haber": 22.63,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795918480979,
-      "numero": 232,
-      "fecha": "2026-10-01",
-      "concepto": "A cuenta Factura Etsy Ireland UC",
-      "referencia": "",
-      "apuntes": [
-        {
-          "cuenta": "40090001",
-          "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
-          "debe": 1.62,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "57200001",
-          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "debe": 0,
-          "haber": 1.62,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795918610396,
-      "numero": 233,
-      "fecha": "2026-10-04",
-      "concepto": "Google Play Apps PhotoRoom Pro",
-      "referencia": "4439527853578885-5",
-      "apuntes": [
-        {
-          "cuenta": "62900000",
-          "nombreCuenta": "Otros servicios",
-          "debe": 69,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "57200001",
-          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "debe": 0,
-          "haber": 69,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795918691260,
-      "numero": 234,
-      "fecha": "2026-10-06",
-      "concepto": "Google APP Suscripción mensual Inventario Sto Do",
-      "referencia": "4203188658524938-39",
-      "apuntes": [
-        {
-          "cuenta": "62900000",
-          "nombreCuenta": "Otros servicios",
-          "debe": 2.99,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "57200001",
-          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "debe": 0,
-          "haber": 2.99,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795918766902,
-      "numero": 235,
-      "fecha": "2026-10-08",
-      "concepto": "Google APP Suscripción anual PixVerse",
-      "referencia": "4126781218386144-2",
-      "apuntes": [
-        {
-          "cuenta": "62900000",
-          "nombreCuenta": "Otros servicios",
-          "debe": 39.99,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "57200001",
-          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "debe": 0,
-          "haber": 39.99,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795918880238,
-      "numero": 236,
-      "fecha": "2026-10-09",
-      "concepto": "Factura mensual Pamono GmbH",
-      "referencia": "983FE488-0065",
-      "apuntes": [
-        {
-          "cuenta": "62900004",
-          "nombreCuenta": "PAMONO GMBH (ISP)",
-          "debe": 69,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "47200321",
-          "nombreCuenta": "H.P. IVA Soportado Inversión Sujeto Pasivo (ISP 21%)",
-          "debe": 14.49,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "41000006",
-          "nombreCuenta": "Pamono GmbH",
-          "debe": 0,
-          "haber": 69,
-          "punteado": false
-        },
-        {
-          "cuenta": "47700321",
-          "nombreCuenta": "H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)",
-          "debe": 0,
-          "haber": 14.49,
           "punteado": false
         }
       ]
