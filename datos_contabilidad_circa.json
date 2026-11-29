@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:14:41.751Z",
+  "ultimaModificacion": "2026-11-29T02:16:51.142Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -6898,6 +6898,29 @@
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
           "debe": 0,
           "haber": 1.62,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795918610396,
+      "numero": 233,
+      "fecha": "2026-10-04",
+      "concepto": "Google Play Apps PhotoRoom Pro",
+      "referencia": "4439527853578885-5",
+      "apuntes": [
+        {
+          "cuenta": "62900000",
+          "nombreCuenta": "Otros servicios",
+          "debe": 69,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 69,
           "punteado": false
         }
       ]
