@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:43:54.172Z",
+  "ultimaModificacion": "2026-11-29T18:48:31.035Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -324,7 +324,7 @@
     },
     {
       "codigo": "66900000",
-      "nombre": "OTROS GASTOS FINANCIEROS",
+      "nombre": "Otros gastos financieros",
       "tipo": "Gasto"
     },
     {
