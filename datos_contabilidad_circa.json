@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:48:31.035Z",
+  "ultimaModificacion": "2026-11-29T19:10:39.731Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -7341,6 +7341,29 @@
           "debe": 0,
           "haber": 22.63,
           "punteado": true
+        }
+      ]
+    },
+    {
+      "id": 1795979438944,
+      "numero": 251,
+      "fecha": "2026-07-20",
+      "concepto": "Liquidación 2T IRPF",
+      "referencia": "2T IRPF",
+      "apuntes": [
+        {
+          "cuenta": "47510000",
+          "nombreCuenta": "Hacienda Pública, por Retenciones practicadas, IRPF",
+          "debe": 76,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 76,
+          "punteado": false
         }
       ]
     }
