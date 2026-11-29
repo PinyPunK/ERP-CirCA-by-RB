@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:40:23.463Z",
+  "ultimaModificacion": "2026-11-29T18:40:29.152Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -4387,7 +4387,7 @@
           "detalleApunte": "PAGO S/FRA. SUSCRIPCIÓN APP INVENTORY - CAJA LABOR",
           "debe": 0,
           "haber": 2.99,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -4585,7 +4585,7 @@
           "nombreCuenta": "Facturas mensuales Pamono GmbH",
           "debe": 69,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "47200321",
