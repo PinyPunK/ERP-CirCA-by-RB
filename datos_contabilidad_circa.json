@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:42:45.324Z",
+  "ultimaModificacion": "2026-11-29T18:42:47.277Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -6827,7 +6827,7 @@
           "nombreCuenta": "Shopify Internacional Limited",
           "debe": 29,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "57200001",
