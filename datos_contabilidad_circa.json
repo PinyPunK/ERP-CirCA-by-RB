@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:18:12.028Z",
+  "ultimaModificacion": "2026-11-29T02:19:27.690Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -6944,6 +6944,29 @@
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
           "debe": 0,
           "haber": 2.99,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795918766902,
+      "numero": 235,
+      "fecha": "2026-10-08",
+      "concepto": "Google APP Suscripción anual PixVerse",
+      "referencia": "4126781218386144-2",
+      "apuntes": [
+        {
+          "cuenta": "62900000",
+          "nombreCuenta": "Otros servicios",
+          "debe": 39.99,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 39.99,
           "punteado": false
         }
       ]
