@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T01:59:01.208Z",
+  "ultimaModificacion": "2026-11-29T01:59:51.128Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -6810,6 +6810,29 @@
         {
           "cuenta": "57200001",
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 63.85,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795917590318,
+      "numero": 229,
+      "fecha": "2026-04-14",
+      "concepto": "Devolución de compra de mercaderías FC2026/00020",
+      "referencia": "FD2026/00006",
+      "apuntes": [
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 63.85,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "60800000",
+          "nombreCuenta": "Devolución de mercaderías",
           "debe": 0,
           "haber": 63.85,
           "punteado": false
