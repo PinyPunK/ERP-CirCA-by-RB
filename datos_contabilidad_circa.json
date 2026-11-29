@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:43:36.161Z",
+  "ultimaModificacion": "2026-11-29T18:43:38.607Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -7208,7 +7208,7 @@
           "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
           "debe": 0,
           "haber": 98.54,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -7225,7 +7225,7 @@
           "detalleApunte": "REGULARIZACIÓN IRPF 1T",
           "debe": 0,
           "haber": 15.7,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "55100000",
