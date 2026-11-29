@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:42:36.610Z",
+  "ultimaModificacion": "2026-11-29T18:42:38.991Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -6753,14 +6753,14 @@
           "nombreCuenta": "Facturas mensuales Pamono GmbH",
           "debe": 69,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "47200321",
           "nombreCuenta": "H.P. IVA Soportado Inversión Sujeto Pasivo (ISP 21%)",
           "debe": 14.49,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "41000006",
