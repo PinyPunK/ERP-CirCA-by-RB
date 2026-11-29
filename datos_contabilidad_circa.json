@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T01:41:38.951Z",
+  "ultimaModificacion": "2026-11-29T01:42:50.208Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -2641,13 +2641,12 @@
       "id": 1795622265573,
       "numero": 84,
       "fecha": "2026-03-23",
-      "concepto": "PEDIDO 18751159979",
-      "referencia": "PEDIDO FC2026/00013",
+      "concepto": "Compra de mercaderías TRANSACCIÓN VINTED: 18751159979",
+      "referencia": "FC2026/00015",
       "apuntes": [
         {
           "cuenta": "60000000",
           "nombreCuenta": "Compras de piezas y mercaderías (REBU)",
-          "detalleApunte": "PEDIDO 18751159979",
           "debe": 51.85,
           "haber": 0,
           "punteado": true
@@ -2655,7 +2654,6 @@
         {
           "cuenta": "57200001",
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "detalleApunte": "PEDIDO 18751159979",
           "debe": 0,
           "haber": 51.85,
           "punteado": true
