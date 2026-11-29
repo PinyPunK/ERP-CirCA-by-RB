@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:38:25.626Z",
+  "ultimaModificacion": "2026-11-29T18:39:03.319Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -2556,7 +2556,7 @@
           "detalleApunte": "COMPRA MATERIAL EMBALAJE",
           "debe": 9.9,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "57200001",
