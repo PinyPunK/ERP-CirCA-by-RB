@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T03:01:16.544Z",
+  "ultimaModificacion": "2026-11-29T18:31:32.371Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -7192,8 +7192,31 @@
       ]
     },
     {
-      "id": 1795622265710,
+      "id": 1795920619571,
       "numero": 246,
+      "fecha": "2026-10-31",
+      "concepto": "Pago factura Etsy Ireland UC",
+      "referencia": "1094509383",
+      "apuntes": [
+        {
+          "cuenta": "41000001",
+          "nombreCuenta": "Acreedores-Plataforma Etsy Ireland UC",
+          "debe": 98.54,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "40090001",
+          "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
+          "debe": 0,
+          "haber": 98.54,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795622265710,
+      "numero": 247,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 1T",
       "referencia": "REGULARIZACIÓN IRPF 1T",
@@ -7218,7 +7241,7 @@
     },
     {
       "id": 1795622265711,
-      "numero": 247,
+      "numero": 248,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 2T",
       "referencia": "REGULARIZACIÓN IRPF 2T",
@@ -7243,7 +7266,7 @@
     },
     {
       "id": 1795622265712,
-      "numero": 248,
+      "numero": 249,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 3T",
       "referencia": "REGULARIZACIÓN IRPF 3T",
@@ -7268,7 +7291,7 @@
     },
     {
       "id": 1795622265713,
-      "numero": 249,
+      "numero": 250,
       "fecha": "2026-11-16",
       "concepto": "LIQUIDACIÓN IRPF ATRASADO 1T",
       "referencia": "LIQUIDACIÓN IRPF",
@@ -7319,29 +7342,6 @@
           "detalleApunte": "LIQUIDACIÓN IRPF ATRASADO 3T",
           "debe": 0,
           "haber": 22.63,
-          "punteado": false
-        }
-      ]
-    },
-    {
-      "id": 1795920619571,
-      "numero": 250,
-      "fecha": "2026-10-31",
-      "concepto": "Pago factura Etsy Ireland UC",
-      "referencia": "1094509383",
-      "apuntes": [
-        {
-          "cuenta": "41000001",
-          "nombreCuenta": "Acreedores-Plataforma Etsy Ireland UC",
-          "debe": 98.54,
-          "haber": 0,
-          "punteado": false
-        },
-        {
-          "cuenta": "40090001",
-          "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
-          "debe": 0,
-          "haber": 98.54,
           "punteado": false
         }
       ]
