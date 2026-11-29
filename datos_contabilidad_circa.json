@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:39:33.290Z",
+  "ultimaModificacion": "2026-11-29T18:39:35.503Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -2994,7 +2994,7 @@
           "nombreCuenta": "Devolución de mercaderías",
           "debe": 0,
           "haber": 46.33,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -3011,7 +3011,7 @@
           "detalleApunte": "SUSCRIPCIÓN APP STOCK ABRIL",
           "debe": 2.99,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "57200001",
