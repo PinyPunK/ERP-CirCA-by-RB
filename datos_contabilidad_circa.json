@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:39:40.993Z",
+  "ultimaModificacion": "2026-11-29T18:39:43.125Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -3129,7 +3129,7 @@
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
           "debe": 0,
           "haber": 63.85,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -3145,7 +3145,7 @@
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
           "debe": 63.85,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "60800000",
