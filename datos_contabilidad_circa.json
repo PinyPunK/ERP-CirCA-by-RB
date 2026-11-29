@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T01:26:15.113Z",
+  "ultimaModificacion": "2026-11-29T01:28:13.135Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -6626,7 +6626,7 @@
       "numero": 220,
       "fecha": "2026-02-22",
       "concepto": "COMPRA DE MERCADERÍAS TRANSACCIÓN VINTED: 18283569235",
-      "referencia": "",
+      "referencia": "FC2026/00010",
       "apuntes": [
         {
           "cuenta": "60000000",
