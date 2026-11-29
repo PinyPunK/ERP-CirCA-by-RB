@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:31:06.059Z",
+  "ultimaModificacion": "2026-11-29T02:35:56.255Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -7081,6 +7081,36 @@
           "detalleApunte": "LIQUIDACIÓN IRPF ATRASADO 3T",
           "debe": 0,
           "haber": 22.63,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795919755601,
+      "numero": 241,
+      "fecha": "2026-10-24",
+      "concepto": "Venta de mercaderías usuario Etsy Ireland UC PEDIDO: 4209776285",
+      "referencia": "FV2026/00019",
+      "apuntes": [
+        {
+          "cuenta": "43000001",
+          "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
+          "debe": 185,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "70000001",
+          "nombreCuenta": "Ventas mercaderías Régimen Especial de los Bienes Usados",
+          "debe": 0,
+          "haber": 157.91,
+          "punteado": false
+        },
+        {
+          "cuenta": "47702121",
+          "nombreCuenta": "H.P. IVA Repercutido sobre Margen REBU / General (21%)",
+          "debe": 0,
+          "haber": 27.09,
           "punteado": false
         }
       ]
