@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T18:38:13.086Z",
+  "ultimaModificacion": "2026-11-29T18:38:21.120Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -2324,7 +2324,7 @@
           "nombreCuenta": "Devolución de mercaderías",
           "debe": 0,
           "haber": 68.05,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -2489,7 +2489,7 @@
           "nombreCuenta": "Clientes Catawiki B.V.",
           "debe": 0,
           "haber": 42,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
