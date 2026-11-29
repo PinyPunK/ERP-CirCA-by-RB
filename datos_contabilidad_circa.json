@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T02:22:19.583Z",
+  "ultimaModificacion": "2026-11-29T02:24:12.802Z",
   "cuentas": [
     {
       "codigo": "10000000",
@@ -7004,6 +7004,43 @@
           "detalleApunte": "LIQUIDACIÓN IRPF ATRASADO 3T",
           "debe": 0,
           "haber": 22.63,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1795919051980,
+      "numero": 237,
+      "fecha": "2026-10-12",
+      "concepto": "Factura mensual Shopify International Limited",
+      "referencia": "603553091",
+      "apuntes": [
+        {
+          "cuenta": "62900000",
+          "nombreCuenta": "Otros servicios",
+          "debe": 29,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200321",
+          "nombreCuenta": "H.P. IVA Soportado Inversión Sujeto Pasivo (ISP 21%)",
+          "debe": 6.09,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000003",
+          "nombreCuenta": "Shopify Internacional Limited",
+          "debe": 0,
+          "haber": 29,
+          "punteado": false
+        },
+        {
+          "cuenta": "47700321",
+          "nombreCuenta": "H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)",
+          "debe": 0,
+          "haber": 6.09,
           "punteado": false
         }
       ]
