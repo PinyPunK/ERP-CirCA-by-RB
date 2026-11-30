@@ -1,6 +1,18 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-29T19:12:10.488Z",
+  "ultimaModificacion": "2026-11-30T23:52:37.336Z",
+  "ejercicios": [
+    {
+      "anio": 2025,
+      "estado": "Abierto",
+      "fechaCierre": ""
+    },
+    {
+      "anio": 2026,
+      "estado": "Abierto",
+      "fechaCierre": ""
+    }
+  ],
   "cuentas": [
     {
       "codigo": "10000000",
@@ -336,6 +348,11 @@
       "codigo": "60800000",
       "nombre": "Devolución de mercaderías",
       "tipo": "Activo"
+    },
+    {
+      "codigo": "62300000",
+      "nombre": "Servicios profesionales",
+      "tipo": "Gasto"
     }
   ],
   "asientos": [
@@ -395,7 +412,9 @@
           "haber": 0,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795593095986,
@@ -418,7 +437,9 @@
           "haber": 51.27,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795593170508,
@@ -441,7 +462,9 @@
           "haber": 35.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795593553317,
@@ -464,7 +487,9 @@
           "haber": 0.17,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795593620064,
@@ -487,7 +512,9 @@
           "haber": 2.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795593694438,
@@ -510,7 +537,9 @@
           "haber": 10.25,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795593753972,
@@ -533,7 +562,9 @@
           "haber": 364.4,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795594056734,
@@ -563,7 +594,9 @@
           "haber": 0,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795594422205,
@@ -586,7 +619,9 @@
           "haber": 6.53,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795594552142,
@@ -623,7 +658,9 @@
           "haber": 0.21,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795594608781,
@@ -646,7 +683,9 @@
           "haber": 1,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795595022949,
@@ -669,7 +708,9 @@
           "haber": 11.4,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795594730331,
@@ -692,7 +733,9 @@
           "haber": 82.11,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795595235120,
@@ -715,7 +758,9 @@
           "haber": 71,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795595466099,
@@ -738,7 +783,9 @@
           "haber": 89.05,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795595586306,
@@ -761,7 +808,9 @@
           "haber": 15310.36,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795595836469,
@@ -791,7 +840,9 @@
           "haber": 14104.53,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795596029394,
@@ -814,7 +865,9 @@
           "haber": 10.3,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795596179348,
@@ -851,7 +904,9 @@
           "haber": 18.1,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795596223643,
@@ -874,7 +929,9 @@
           "haber": 86.18,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795914601673,
@@ -897,7 +954,9 @@
           "haber": 111.55,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795592120409,
@@ -927,7 +986,9 @@
           "haber": 12.15,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795596332262,
@@ -950,7 +1011,9 @@
           "haber": 48.41,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795592323051,
@@ -980,7 +1043,9 @@
           "haber": 18.74,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795596434349,
@@ -1010,7 +1075,9 @@
           "haber": 75,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795596602066,
@@ -1033,7 +1100,9 @@
           "haber": 11.38,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795596709525,
@@ -1056,7 +1125,9 @@
           "haber": 1.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795596927096,
@@ -1086,7 +1157,9 @@
           "haber": 324,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795597078549,
@@ -1109,7 +1182,9 @@
           "haber": 93.29,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795597236363,
@@ -1146,7 +1221,9 @@
           "haber": 10.09,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795597288223,
@@ -1176,7 +1253,9 @@
           "haber": 34.07,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795914724488,
@@ -1199,7 +1278,9 @@
           "haber": 111.55,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265524,
@@ -1222,7 +1303,9 @@
           "haber": 41.33,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265525,
@@ -1263,7 +1346,9 @@
           "haber": 0.39,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265526,
@@ -1288,7 +1373,9 @@
           "haber": 2.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265527,
@@ -1318,7 +1405,9 @@
           "haber": 4.04,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265528,
@@ -1359,7 +1448,9 @@
           "haber": 0.18,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265529,
@@ -1384,7 +1475,9 @@
           "haber": 6.96,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265530,
@@ -1409,7 +1502,9 @@
           "haber": 5.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265531,
@@ -1439,7 +1534,9 @@
           "haber": 5.83,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265532,
@@ -1464,7 +1561,9 @@
           "haber": 21.94,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265533,
@@ -1487,7 +1586,9 @@
           "haber": 82.11,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265534,
@@ -1512,7 +1613,9 @@
           "haber": 21.8,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265535,
@@ -1553,7 +1656,9 @@
           "haber": 0.21,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265536,
@@ -1576,7 +1681,9 @@
           "haber": 1,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265537,
@@ -1599,7 +1706,9 @@
           "haber": 0,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265538,
@@ -1629,7 +1738,9 @@
           "haber": 45.3,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265539,
@@ -1654,7 +1765,9 @@
           "haber": 612.41,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265540,
@@ -1679,7 +1792,9 @@
           "haber": 612.41,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265542,
@@ -1702,7 +1817,9 @@
           "haber": 46.55,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795915486802,
@@ -1725,7 +1842,9 @@
           "haber": 63.85,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265543,
@@ -1758,7 +1877,9 @@
           "haber": 149.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265544,
@@ -1788,7 +1909,9 @@
           "haber": 324,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265545,
@@ -1821,7 +1944,9 @@
           "haber": 5.55,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265546,
@@ -1846,7 +1971,9 @@
           "haber": 19.25,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265547,
@@ -1871,7 +1998,9 @@
           "haber": 1.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265548,
@@ -1904,7 +2033,9 @@
           "haber": 55,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265549,
@@ -1945,7 +2076,9 @@
           "haber": 3,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265550,
@@ -1970,7 +2103,9 @@
           "haber": 14.3,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265551,
@@ -2011,7 +2146,9 @@
           "haber": 84.59,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265552,
@@ -2044,7 +2181,9 @@
           "haber": 735,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265553,
@@ -2069,7 +2208,9 @@
           "haber": 22.5,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265554,
@@ -2094,7 +2235,9 @@
           "haber": 2.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265555,
@@ -2117,7 +2260,9 @@
           "haber": 11.75,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265556,
@@ -2147,7 +2292,9 @@
           "haber": 42,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265557,
@@ -2184,7 +2331,9 @@
           "haber": 14.49,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265558,
@@ -2207,7 +2356,9 @@
           "haber": 48.1,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265559,
@@ -2232,7 +2383,9 @@
           "haber": 69,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265560,
@@ -2257,7 +2410,9 @@
           "haber": 25,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795915574021,
@@ -2280,7 +2435,9 @@
           "haber": 63.85,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795916064446,
@@ -2303,7 +2460,9 @@
           "haber": 68.05,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795916399693,
@@ -2326,7 +2485,9 @@
           "haber": 68.05,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265561,
@@ -2359,7 +2520,9 @@
           "haber": 5.75,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265562,
@@ -2382,7 +2545,9 @@
           "haber": 20.34,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265564,
@@ -2415,7 +2580,9 @@
           "haber": 50,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795734439432,
@@ -2438,7 +2605,9 @@
           "haber": 5.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265565,
@@ -2461,7 +2630,9 @@
           "haber": 356,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265566,
@@ -2491,7 +2662,9 @@
           "haber": 42,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265567,
@@ -2516,7 +2689,9 @@
           "haber": 13.66,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265568,
@@ -2541,7 +2716,9 @@
           "haber": 7,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265569,
@@ -2566,7 +2743,9 @@
           "haber": 9.9,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265570,
@@ -2591,7 +2770,9 @@
           "haber": 6.14,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265571,
@@ -2624,7 +2805,9 @@
           "haber": 149.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265572,
@@ -2647,7 +2830,9 @@
           "haber": 36.55,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265573,
@@ -2670,7 +2855,9 @@
           "haber": 51.85,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265574,
@@ -2693,7 +2880,9 @@
           "haber": 193.54,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265575,
@@ -2718,7 +2907,9 @@
           "haber": 27.58,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265576,
@@ -2743,7 +2934,9 @@
           "haber": 1.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265577,
@@ -2773,7 +2966,9 @@
           "haber": 324,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795917085130,
@@ -2796,7 +2991,9 @@
           "haber": 45.08,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795917167231,
@@ -2819,7 +3016,9 @@
           "haber": 45.08,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795917315360,
@@ -2842,7 +3041,9 @@
           "haber": 46.33,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265578,
@@ -2883,7 +3084,9 @@
           "haber": 22.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265579,
@@ -2906,7 +3109,9 @@
           "haber": 228,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265580,
@@ -2929,7 +3134,9 @@
           "haber": 109.48,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795734960264,
@@ -2973,7 +3180,9 @@
           "haber": 95.09,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795917369570,
@@ -2996,7 +3205,9 @@
           "haber": 46.33,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265582,
@@ -3021,7 +3232,9 @@
           "haber": 2.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265583,
@@ -3046,7 +3259,9 @@
           "haber": 5.95,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265584,
@@ -3083,7 +3298,9 @@
           "haber": 14.49,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265585,
@@ -3108,7 +3325,9 @@
           "haber": 69,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795917540481,
@@ -3131,7 +3350,9 @@
           "haber": 63.85,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795917590318,
@@ -3154,7 +3375,9 @@
           "haber": 63.85,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265586,
@@ -3195,7 +3418,9 @@
           "haber": 2.73,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265587,
@@ -3220,7 +3445,9 @@
           "haber": 13.01,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265589,
@@ -3253,7 +3480,9 @@
           "haber": 13.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265590,
@@ -3278,7 +3507,9 @@
           "haber": 13.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795917668472,
@@ -3301,7 +3532,9 @@
           "haber": 73.3,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265591,
@@ -3326,7 +3559,9 @@
           "haber": 228,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265592,
@@ -3351,7 +3586,9 @@
           "haber": 15.92,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265593,
@@ -3384,7 +3621,9 @@
           "haber": 149.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265594,
@@ -3409,7 +3648,9 @@
           "haber": 1.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795917717860,
@@ -3432,7 +3673,9 @@
           "haber": 73.3,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265595,
@@ -3462,7 +3705,9 @@
           "haber": 324,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265596,
@@ -3503,7 +3748,9 @@
           "haber": 1.54,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265597,
@@ -3526,7 +3773,9 @@
           "haber": 7.31,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265598,
@@ -3551,7 +3800,9 @@
           "haber": 10,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265599,
@@ -3576,7 +3827,9 @@
           "haber": 7.31,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795917851092,
@@ -3599,7 +3852,9 @@
           "haber": 22.45,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265601,
@@ -3624,7 +3879,9 @@
           "haber": 2.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265602,
@@ -3661,7 +3918,9 @@
           "haber": 14.49,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265603,
@@ -3686,7 +3945,9 @@
           "haber": 69,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265604,
@@ -3727,7 +3988,9 @@
           "haber": 6.09,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265605,
@@ -3752,7 +4015,9 @@
           "haber": 29,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265607,
@@ -3785,7 +4050,9 @@
           "haber": 78.69,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795917924234,
@@ -3808,7 +4075,9 @@
           "haber": 51.9,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265608,
@@ -3841,7 +4110,9 @@
           "haber": 495,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265609,
@@ -3874,7 +4145,9 @@
           "haber": 163.52,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265610,
@@ -3899,7 +4172,9 @@
           "haber": 163.52,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265611,
@@ -3932,7 +4207,9 @@
           "haber": 149.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265612,
@@ -3957,7 +4234,9 @@
           "haber": 1.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265613,
@@ -3982,7 +4261,9 @@
           "haber": 560,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265614,
@@ -4007,7 +4288,9 @@
           "haber": 585,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265615,
@@ -4040,7 +4323,9 @@
           "haber": 0,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265616,
@@ -4081,7 +4366,9 @@
           "haber": 70.01,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265617,
@@ -4106,7 +4393,9 @@
           "haber": 333.37,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265618,
@@ -4131,7 +4420,9 @@
           "haber": 141.88,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265619,
@@ -4156,7 +4447,9 @@
           "haber": 141.88,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265620,
@@ -4181,7 +4474,9 @@
           "haber": 85.06,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265621,
@@ -4206,7 +4501,9 @@
           "haber": 85.06,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265622,
@@ -4231,7 +4528,9 @@
           "haber": 2.55,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265623,
@@ -4256,7 +4555,9 @@
           "haber": 10.16,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265624,
@@ -4289,7 +4590,9 @@
           "haber": 9.54,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265628,
@@ -4314,7 +4617,9 @@
           "haber": 15.58,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265629,
@@ -4339,7 +4644,9 @@
           "haber": 15.58,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265630,
@@ -4364,7 +4671,9 @@
           "haber": 695,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265631,
@@ -4389,7 +4698,9 @@
           "haber": 2.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265632,
@@ -4422,7 +4733,9 @@
           "haber": 18.98,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265633,
@@ -4447,7 +4760,9 @@
           "haber": 18.98,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265634,
@@ -4480,7 +4795,9 @@
           "haber": 60,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265635,
@@ -4513,7 +4830,9 @@
           "haber": 495,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265636,
@@ -4538,7 +4857,9 @@
           "haber": 474.9,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265637,
@@ -4571,7 +4892,9 @@
           "haber": 695,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265638,
@@ -4608,7 +4931,9 @@
           "haber": 14.49,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265639,
@@ -4633,7 +4958,9 @@
           "haber": 69,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265640,
@@ -4658,7 +4985,9 @@
           "haber": 1.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265641,
@@ -4683,7 +5012,9 @@
           "haber": 35.74,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265642,
@@ -4708,7 +5039,9 @@
           "haber": 25,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265643,
@@ -4731,7 +5064,9 @@
           "haber": 8,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265644,
@@ -4754,7 +5089,9 @@
           "haber": 81.14,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265645,
@@ -4779,7 +5116,9 @@
           "haber": 81.14,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265646,
@@ -4820,7 +5159,9 @@
           "haber": 6.09,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265647,
@@ -4845,7 +5186,9 @@
           "haber": 29,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265648,
@@ -4878,7 +5221,9 @@
           "haber": 22.31,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265649,
@@ -4911,7 +5256,9 @@
           "haber": 3.91,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265650,
@@ -4936,7 +5283,9 @@
           "haber": 3.91,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265651,
@@ -4961,7 +5310,9 @@
           "haber": 22.31,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265652,
@@ -4994,7 +5345,9 @@
           "haber": 22.71,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265653,
@@ -5027,7 +5380,9 @@
           "haber": 135,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265654,
@@ -5052,7 +5407,9 @@
           "haber": 200,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265655,
@@ -5085,7 +5442,9 @@
           "haber": 149.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265656,
@@ -5108,7 +5467,9 @@
           "haber": 46.65,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265657,
@@ -5141,7 +5502,9 @@
           "haber": 200,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265658,
@@ -5166,7 +5529,9 @@
           "haber": 36.79,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265659,
@@ -5191,7 +5556,9 @@
           "haber": 36.79,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265660,
@@ -5232,7 +5599,9 @@
           "haber": 25.65,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265661,
@@ -5262,7 +5631,9 @@
           "haber": 20.1,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795741075270,
@@ -5306,7 +5677,9 @@
           "haber": 0,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265663,
@@ -5331,7 +5704,9 @@
           "haber": 3.06,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265664,
@@ -5356,7 +5731,9 @@
           "haber": 30,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265665,
@@ -5379,7 +5756,9 @@
           "haber": 204.14,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265666,
@@ -5404,7 +5783,9 @@
           "haber": 2.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265667,
@@ -5441,7 +5822,9 @@
           "haber": 14.49,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265668,
@@ -5466,7 +5849,9 @@
           "haber": 69,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265669,
@@ -5507,7 +5892,9 @@
           "haber": 6.09,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265670,
@@ -5532,7 +5919,9 @@
           "haber": 29,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265671,
@@ -5555,7 +5944,9 @@
           "haber": 76,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795979438944,
@@ -5578,7 +5969,9 @@
           "haber": 76,
           "punteado": false
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265672,
@@ -5611,7 +6004,9 @@
           "haber": 149.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265673,
@@ -5636,7 +6031,9 @@
           "haber": 1.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265674,
@@ -5677,7 +6074,9 @@
           "haber": 3.05,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265675,
@@ -5702,7 +6101,9 @@
           "haber": 14.52,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795820586594,
@@ -5732,7 +6133,9 @@
           "haber": 12.51,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795820644989,
@@ -5755,7 +6158,9 @@
           "haber": 12.51,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795979486924,
@@ -5778,7 +6183,9 @@
           "haber": 19.4,
           "punteado": false
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265676,
@@ -5803,7 +6210,9 @@
           "haber": 2.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265677,
@@ -5840,7 +6249,9 @@
           "haber": 14.49,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265678,
@@ -5865,7 +6276,9 @@
           "haber": 69,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265679,
@@ -5906,7 +6319,9 @@
           "haber": 6.09,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265680,
@@ -5931,7 +6346,9 @@
           "haber": 29,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265681,
@@ -5956,7 +6373,9 @@
           "haber": 215,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265682,
@@ -5989,7 +6408,9 @@
           "haber": 215,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265683,
@@ -6022,7 +6443,9 @@
           "haber": 149.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265684,
@@ -6047,7 +6470,9 @@
           "haber": 1.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265685,
@@ -6088,7 +6513,9 @@
           "haber": 6.7,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265686,
@@ -6111,7 +6538,9 @@
           "haber": 31.91,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265687,
@@ -6134,7 +6563,9 @@
           "haber": 1.53,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795979521982,
@@ -6157,7 +6588,9 @@
           "haber": 1.53,
           "punteado": false
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265689,
@@ -6182,7 +6615,9 @@
           "haber": 2.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265688,
@@ -6205,7 +6640,9 @@
           "haber": 415,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265690,
@@ -6235,7 +6672,9 @@
           "haber": 415,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265691,
@@ -6260,7 +6699,9 @@
           "haber": 25,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265692,
@@ -6285,7 +6726,9 @@
           "haber": 68.1,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265693,
@@ -6310,7 +6753,9 @@
           "haber": 68.1,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265694,
@@ -6347,7 +6792,9 @@
           "haber": 14.49,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265695,
@@ -6372,7 +6819,9 @@
           "haber": 69,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265696,
@@ -6413,7 +6862,9 @@
           "haber": 6.09,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265697,
@@ -6438,7 +6889,9 @@
           "haber": 29,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265698,
@@ -6471,7 +6924,9 @@
           "haber": 149.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265699,
@@ -6494,7 +6949,9 @@
           "haber": 180,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265700,
@@ -6519,7 +6976,9 @@
           "haber": 1.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265701,
@@ -6544,7 +7003,9 @@
           "haber": 13.83,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265702,
@@ -6569,7 +7030,9 @@
           "haber": 13.83,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265703,
@@ -6602,7 +7065,9 @@
           "haber": 180,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265704,
@@ -6627,7 +7092,9 @@
           "haber": 28.24,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265705,
@@ -6652,7 +7119,9 @@
           "haber": 28.24,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265706,
@@ -6693,7 +7162,9 @@
           "haber": 26.68,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265707,
@@ -6716,7 +7187,9 @@
           "haber": 127.06,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795918480979,
@@ -6739,7 +7212,9 @@
           "haber": 1.62,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795918610396,
@@ -6762,7 +7237,9 @@
           "haber": 69.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795918691260,
@@ -6785,7 +7262,9 @@
           "haber": 2.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795918766902,
@@ -6808,7 +7287,9 @@
           "haber": 39.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795918880238,
@@ -6845,7 +7326,9 @@
           "haber": 14.49,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795919051980,
@@ -6882,7 +7365,9 @@
           "haber": 6.09,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795919142474,
@@ -6905,7 +7390,9 @@
           "haber": 29,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795919093051,
@@ -6928,7 +7415,9 @@
           "haber": 69,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265708,
@@ -6951,7 +7440,9 @@
           "haber": 204.14,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265709,
@@ -6984,7 +7475,9 @@
           "haber": 149.61,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795919755601,
@@ -7014,7 +7507,9 @@
           "haber": 27.09,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795919868629,
@@ -7044,7 +7539,9 @@
           "haber": 185,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795919976094,
@@ -7067,7 +7564,9 @@
           "haber": 395,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795919445055,
@@ -7090,7 +7589,9 @@
           "haber": 1.99,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795920086607,
@@ -7120,7 +7621,9 @@
           "haber": 395,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795920209591,
@@ -7150,7 +7653,9 @@
           "haber": 55.87,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795920277322,
@@ -7173,7 +7678,9 @@
           "haber": 29.24,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795920328876,
@@ -7196,7 +7703,9 @@
           "haber": 55.87,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795920376584,
@@ -7219,7 +7728,9 @@
           "haber": 29.24,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795920472556,
@@ -7256,7 +7767,9 @@
           "haber": 20.69,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795920619571,
@@ -7279,7 +7792,9 @@
           "haber": 98.54,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265710,
@@ -7304,7 +7819,9 @@
           "haber": 0,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265711,
@@ -7329,7 +7846,9 @@
           "haber": 0,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265712,
@@ -7354,7 +7873,9 @@
           "haber": 0,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     },
     {
       "id": 1795622265713,
@@ -7411,7 +7932,9 @@
           "haber": 22.63,
           "punteado": true
         }
-      ]
+      ],
+      "ejercicio": 2026,
+      "tipoAsiento": "Normal"
     }
   ],
   "terceros": [
