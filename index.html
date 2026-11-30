@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>CiRcA by R.B. | ERP Contable PGC 8 Dígitos & REBU (Ágata Michi, S.L.U.)</title>
+  <title>CiRcA by R.B. | ERP Contable Multi-Ejercicio PGC 8D & REBU (Ágata Michi, S.L.U.)</title>
 
   <!-- Metadatos PWA -->
   <meta name="theme-color" content="#0f172a">
@@ -73,14 +73,14 @@
       </div>
     </div>
     <div class="text-right text-xs text-slate-600 mono-num">
-      <div>Ejercicio Contable: <strong>2026</strong></div>
+      <div>Ejercicio Contable: <strong id="pdf-ejercicio-activo">2026</strong></div>
       <div>Fecha emisión: <span id="pdf-fecha-emision"></span></div>
     </div>
   </div>
 
   <!-- Cabecera Principal de la Aplicación -->
   <header class="bg-slate-900 text-white shadow-md">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col lg:flex-row justify-between items-center gap-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col xl:flex-row justify-between items-center gap-4">
       <div class="flex items-center gap-4">
         <div class="bg-white px-2.5 py-1.5 rounded-lg shadow-inner flex items-center justify-center h-14 w-24 shrink-0 border border-amber-400/40">
           <img src="Logo Ágata Michi.jpg" alt="Logo Ágata Michi" class="max-h-12 max-w-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
@@ -95,16 +95,31 @@
         </div>
         <div>
           <span class="text-[11px] uppercase tracking-widest text-amber-400 font-semibold block">Ágata Michi, S.L.U. · NIF ESB24796625</span>
-          <h1 class="text-xl sm:text-2xl font-bold tracking-tight">CiRcA by R.B. <span class="font-light text-slate-400 text-base sm:text-xl">| ERP Contable PGC 8D & REBU</span></h1>
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight">CiRcA by R.B. <span class="font-light text-slate-400 text-base sm:text-xl">| ERP Contable Multi-Ejercicio</span></h1>
         </div>
       </div>
 
       <div class="flex flex-wrap items-center justify-center gap-2 text-xs">
-        <button id="btn-instalar-pwa" onclick="instalarPWA()" class="hidden bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-3 py-1.5 rounded-md shadow transition flex items-center gap-1">
-          <span>📲</span> Instalar App
+        
+        <!-- Selector Global de Ejercicio Contable Activo -->
+        <div class="bg-slate-800 border border-amber-500/50 px-2.5 py-1 rounded-md flex items-center gap-2">
+          <span class="text-amber-400 font-bold">Ejercicio:</span>
+          <select id="selector-ejercicio-activo" onchange="cambiarEjercicioActivo(this.value)" class="bg-slate-900 text-white font-bold mono-num px-2 py-0.5 rounded border border-slate-700 focus:outline-none cursor-pointer">
+            <option value="2026">2026</option>
+          </select>
+          <span id="badge-estado-ejercicio-header" class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300">ABIERTO</span>
+        </div>
+
+        <!-- Botón Gestor de Ejercicios, Regularización, Cierre y Apertura -->
+        <button onclick="abrirModalEjercicios()" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-3 py-1.5 rounded-md shadow transition flex items-center gap-1">
+          <span>📅</span> Cierre / Apertura
         </button>
 
-        <div id="badge-github-status" onclick="abrirModalGitHub()" class="cursor-pointer bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 rounded-md flex items-center gap-2 transition">
+        <button id="btn-instalar-pwa" onclick="instalarPWA()" class="hidden bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-3 py-1.5 rounded-md shadow transition flex items-center gap-1">
+          <span>📲</span> Instalar
+        </button>
+
+        <div id="badge-github-status" onclick="abrirModalGitHub()" class="cursor-pointer bg-slate-800 hover:bg-slate-700 border border-slate-700 px-2.5 py-1.5 rounded-md flex items-center gap-1.5 transition">
           <span id="dot-github-status" class="w-2.5 h-2.5 rounded-full bg-slate-400"></span>
           <span id="texto-github-status" class="font-medium text-slate-300">GitHub: Local</span>
         </div>
@@ -114,18 +129,18 @@
         </button>
 
         <button onclick="abrirModalGitHub()" class="bg-slate-800 hover:bg-slate-700 border border-slate-600 text-amber-400 font-semibold px-2.5 py-1.5 rounded-md transition">
-          ⚙️ Cloud GitHub
+          ⚙️ Cloud
         </button>
 
         <button onclick="imprimirPestanaActualPDF()" class="bg-white hover:bg-slate-100 text-slate-900 font-bold px-3 py-1.5 rounded-md shadow transition flex items-center gap-1">
-          🖨️ Imprimir PDF
+          🖨️ PDF
         </button>
 
         <input type="file" id="input-importar-json" accept=".json" class="hidden" onchange="importarBackupJSON(event)">
-        <button onclick="document.getElementById('input-importar-json').click()" class="bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 font-semibold px-2.5 py-1.5 rounded-md transition">
+        <button onclick="document.getElementById('input-importar-json').click()" class="bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 font-semibold px-2 py-1.5 rounded-md transition" title="Importar Backup JSON">
           ↑ JSON
         </button>
-        <button onclick="exportarBackupJSON()" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-semibold px-2.5 py-1.5 rounded-md transition">
+        <button onclick="exportarBackupJSON()" class="bg-slate-800 hover:bg-slate-700 border border-slate-600 text-amber-300 font-semibold px-2 py-1.5 rounded-md transition" title="Exportar Backup JSON">
           ↓ JSON
         </button>
       </div>
@@ -144,6 +159,110 @@
       </div>
     </nav>
   </header>
+
+  <!-- Banner informativo si el ejercicio activo está CERRADO -->
+  <div id="banner-ejercicio-cerrado" class="hidden bg-rose-900 text-white text-xs py-2.5 px-6 text-center font-medium no-print">
+    🔒 Estás consultando el <strong>Ejercicio <span class="lbl-anio-activo"></span> (CERRADO)</strong>. Los libros y balances muestran la foto oficial de ese año. Si necesitas modificar algún asiento, puedes reabrirlo desde <strong>📅 Cierre / Apertura</strong>.
+  </div>
+
+  <!-- ================= MODAL GESTIÓN DE EJERCICIOS, REGULARIZACIÓN, CIERRE Y APERTURA ================= -->
+  <div id="modal-ejercicios" class="fixed inset-0 bg-slate-950/75 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4 no-print overflow-y-auto">
+    <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-3xl w-full overflow-hidden my-8">
+      <div class="bg-slate-900 text-white px-6 py-4 flex justify-between items-center">
+        <div>
+          <span class="text-[10px] uppercase tracking-widest text-amber-400 font-bold">Ciclo Contable PGC · Ágata Michi, S.L.U.</span>
+          <h3 class="text-base font-bold">Gestión de Ejercicios, Regularización, Cierre y Apertura</h3>
+        </div>
+        <button onclick="cerrarModalEjercicios()" class="text-slate-400 hover:text-white text-xl font-bold">×</button>
+      </div>
+
+      <div class="p-6 space-y-6 text-xs">
+        
+        <!-- 1. Abrir / Crear Nuevo Ejercicio Contable -->
+        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4">
+          <div>
+            <h4 class="font-bold text-slate-900 text-sm mb-1">1. Abrir o Crear Nuevo Ejercicio Contable</h4>
+            <p class="text-slate-500">Añade un ejercicio (ej. 2025 para el año de constitución o 2027 para el ejercicio siguiente) con sus propios libros y balances separados.</p>
+          </div>
+          <div class="flex items-end gap-2 shrink-0">
+            <div>
+              <label class="block font-semibold text-slate-600 mb-1">Año (Ej: 2025 o 2027)</label>
+              <input type="number" id="nuevo-ejercicio-anio" min="2020" max="2099" placeholder="2027" class="w-28 border border-slate-300 rounded-lg px-3 py-2 text-sm mono-num font-bold">
+            </div>
+            <button onclick="crearNuevoEjercicio()" class="bg-slate-900 hover:bg-slate-800 text-white font-bold px-4 py-2 rounded-lg shadow">
+              + Abrir Ejercicio
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. Operaciones Automáticas de Cierre del Ejercicio Activo -->
+        <div class="bg-slate-900 text-white p-5 rounded-xl border border-slate-800 space-y-4">
+          <div class="flex flex-wrap justify-between items-center gap-2 border-b border-slate-800 pb-3">
+            <div>
+              <span class="text-[10px] uppercase tracking-widest text-amber-400 font-bold">Asistente de Cierre Contable</span>
+              <h4 class="font-bold text-sm">2. Regularización, Cierre y Apertura del Ejercicio <span id="modal-anio-activo" class="text-amber-400 mono-num">2026</span></h4>
+            </div>
+            <span id="modal-estado-ejercicio-badge" class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300">ABIERTO</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <!-- Paso A: Regularización PyG -->
+            <div class="bg-slate-800/80 p-3.5 rounded-lg border border-slate-700 flex flex-col justify-between space-y-3">
+              <div>
+                <span class="text-amber-400 font-bold block mb-1">Paso A · Regularización (31/12)</span>
+                <p class="text-[11px] text-slate-300 leading-relaxed">Salda a cero todos los Gastos (Grupo 6) e Ingresos (Grupo 7) llevando el beneficio o pérdida a la cuenta <strong>12900000</strong>.</p>
+              </div>
+              <button onclick="ejecutarAsientoRegularizacion()" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold py-2 px-3 rounded-lg transition">
+                ⚡ Generar Regularización
+              </button>
+            </div>
+
+            <!-- Paso B: Asiento de Cierre -->
+            <div class="bg-slate-800/80 p-3.5 rounded-lg border border-slate-700 flex flex-col justify-between space-y-3">
+              <div>
+                <span class="text-rose-400 font-bold block mb-1">Paso B · Cierre Ejercicio (31/12)</span>
+                <p class="text-[11px] text-slate-300 leading-relaxed">Salda a cero todas las cuentas patrimoniales (Grupos 1 a 5, incluida la 12900000) y marca el ejercicio como <strong>Cerrado</strong>.</p>
+              </div>
+              <button onclick="ejecutarAsientoCierre()" class="w-full bg-rose-600 hover:bg-rose-500 text-white font-bold py-2 px-3 rounded-lg transition">
+                🔒 Generar Cierre y Bloquear
+              </button>
+            </div>
+
+            <!-- Paso C: Asiento de Apertura en Ejercicio Siguiente -->
+            <div class="bg-slate-800/80 p-3.5 rounded-lg border border-slate-700 flex flex-col justify-between space-y-3">
+              <div>
+                <span class="text-emerald-400 font-bold block mb-1">Paso C · Apertura (01/01/<span id="modal-anio-siguiente">2027</span>)</span>
+                <p class="text-[11px] text-slate-300 leading-relaxed">Abre el ejercicio siguiente y traslada automáticamente los saldos finales de Activo, Patrimonio Neto y Pasivo al Asiento #1.</p>
+              </div>
+              <button onclick="ejecutarAsientoAperturaSiguiente()" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-2 px-3 rounded-lg transition">
+                🚀 Generar Apertura <span id="btn-anio-siguiente-txt">2027</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Listado de Ejercicios Existentes -->
+        <div>
+          <h4 class="font-bold text-slate-900 text-sm mb-2">3. Ejercicios Contables Registrados en el Sistema</h4>
+          <div class="border border-slate-200 rounded-lg overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-slate-100 border-b border-slate-200 uppercase text-[11px] text-slate-600">
+                  <th class="py-2 px-3">Ejercicio</th>
+                  <th class="py-2 px-3">Estado</th>
+                  <th class="py-2 px-3 text-center">Nº Asientos</th>
+                  <th class="py-2 px-3 text-center">Regularización / Cierre / Apertura</th>
+                  <th class="py-2 px-3 text-right">Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="tabla-lista-ejercicios" class="divide-y divide-slate-100"></tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
 
   <!-- MODAL DE VISTA PREVIA E IMPRESIÓN DE FACTURA OFICIAL PDF -->
   <div id="modal-factura-pdf" class="fixed inset-0 bg-slate-950/80 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
@@ -171,7 +290,7 @@
           <span class="text-[10px] uppercase tracking-widest text-amber-400 font-bold">Sincronización Multi-Dispositivo</span>
           <h3 class="text-base font-bold">Conexión en Tiempo Real con Repositorio GitHub</h3>
         </div>
-        <button onclick="cerrarModalGitHub()" class="text-slate-400 hover:text-white text-xl font-bold">&times;</button>
+        <button onclick="cerrarModalGitHub()" class="text-slate-400 hover:text-white text-xl font-bold">×</button>
       </div>
 
       <div class="p-6 space-y-4 text-xs">
@@ -243,10 +362,10 @@
     <section id="vista-diario" class="space-y-8">
 
       <!-- Asistente Inteligente REBU, ISP, Exento, IVA Normal e IRPF -->
-      <div class="bg-slate-900 text-white p-6 rounded-xl shadow-md border border-slate-800 no-print">
+      <div id="bloque-asistente-diario" class="bg-slate-900 text-white p-6 rounded-xl shadow-md border border-slate-800 no-print">
         <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-5 pb-4 border-b border-slate-800 gap-3">
           <div>
-            <span class="text-[11px] uppercase tracking-widest text-amber-400 font-bold">Automatización Contable y Fiscal CiRcA</span>
+            <span class="text-[11px] uppercase tracking-widest text-amber-400 font-bold">Automatización Contable · Ejercicio <span class="lbl-anio-activo">2026</span></span>
             <h2 class="text-lg font-bold text-white">Asistente Rápido de Asientos (REBU, ISP, IVA e IRPF)</h2>
           </div>
           <div class="flex flex-wrap bg-slate-800 p-1 rounded-lg text-xs font-semibold gap-1">
@@ -439,8 +558,8 @@
       <div id="tarjeta-editor-diario" class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 no-print">
         <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 pb-4 border-b border-slate-100 gap-2">
           <div>
-            <h2 id="titulo-editor-diario" class="text-lg font-bold text-slate-900">Editor Manual de Asientos del Libro Diario</h2>
-            <p class="text-xs text-slate-500">Permite crear asientos nuevos o editar cualquier asiento existente. Total Debe = Total Haber.</p>
+            <h2 id="titulo-editor-diario" class="text-lg font-bold text-slate-900">Editor Manual de Asientos — Ejercicio <span class="lbl-anio-activo">2026</span></h2>
+            <p class="text-xs text-slate-500">Todo asiento debe pertenecer al ejercicio activo (<span class="lbl-anio-activo">2026</span>) y cumplir la Partida Doble.</p>
           </div>
           <div class="flex items-center gap-2">
             <span id="badge-modo-edicion-asiento" class="hidden bg-amber-500 text-slate-950 text-xs font-bold px-3 py-1.5 rounded-full">✏️ Editando Asiento</span>
@@ -507,15 +626,14 @@
         </div>
       </div>
 
-      <!-- Histórico del Libro Diario con Casilla de Punteo -->
+      <!-- Histórico del Libro Diario del Ejercicio Activo -->
       <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
         <div class="flex flex-col xl:flex-row justify-between items-start xl:items-center mb-6 gap-4">
           <div>
-            <h2 class="text-lg font-bold text-slate-900">Libro Diario Oficial — Ágata Michi, S.L.U.</h2>
-            <p class="text-xs text-slate-500">Marca la casilla final de cada registro para puntear los apuntes (se sincroniza al instante con el Libro Mayor).</p>
+            <h2 class="text-lg font-bold text-slate-900">Libro Diario Oficial — Ejercicio <span class="lbl-anio-activo">2026</span></h2>
+            <p class="text-xs text-slate-500">Muestra exclusivamente los asientos del ejercicio <strong class="lbl-anio-activo">2026</strong>, incluyendo apertura, operativa, regularización y cierre.</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
-            <!-- Filtro de Punteo en Diario -->
             <select id="filtro-punteo-diario" onchange="renderizarLibroDiario()" class="no-print border border-slate-300 rounded-lg px-2.5 py-2 text-xs bg-white font-semibold text-slate-700">
               <option value="TODOS">Todos los asientos</option>
               <option value="SIN_PUNTEAR">● Con apuntes sin puntear</option>
@@ -539,7 +657,7 @@
             <button onclick="exportarDiarioExcel()" class="no-print text-xs bg-emerald-800 hover:bg-emerald-700 text-white font-semibold px-3 py-2 rounded-lg">
               ↓ Exportar Excel
             </button>
-            <button onclick="imprimirInformeEspecifico('Libro Diario Oficial — CiRcA by R.B.')" class="no-print text-xs bg-slate-900 hover:bg-slate-800 text-white font-semibold px-3 py-2 rounded-lg">
+            <button onclick="imprimirInformeEspecifico('Libro Diario Oficial — Ejercicio ' + ejercicioActivo)" class="no-print text-xs bg-slate-900 hover:bg-slate-800 text-white font-semibold px-3 py-2 rounded-lg">
               🖨️ PDF
             </button>
           </div>
@@ -578,7 +696,7 @@
       <div class="bg-slate-900 text-white p-6 rounded-xl shadow-md border border-slate-800 no-print">
         <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 pb-4 border-b border-slate-800 gap-3">
           <div>
-            <span class="text-[11px] uppercase tracking-widest text-amber-400 font-bold">Emisión Oficial RD 1619/2012 + Asiento Automático</span>
+            <span class="text-[11px] uppercase tracking-widest text-amber-400 font-bold">Emisión Oficial RD 1619/2012 · Ejercicio <span class="lbl-anio-activo">2026</span></span>
             <h2 id="titulo-form-facturacion" class="text-lg font-bold text-white">Generador de Facturas y Documentos REBU</h2>
           </div>
           <div class="flex items-center gap-3">
@@ -700,8 +818,8 @@
       <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
         <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
           <div>
-            <h3 class="text-lg font-bold text-slate-900">Registro Histórico de Facturas y Documentos (FV / FC / FR / FA)</h3>
-            <p class="text-xs text-slate-500">Todos los documentos son editables, eliminables e imprimibles con membrete oficial.</p>
+            <h3 class="text-lg font-bold text-slate-900">Registro Histórico de Facturas — Ejercicio <span class="lbl-anio-activo">2026</span></h3>
+            <p class="text-xs text-slate-500">Todos los documentos del ejercicio seleccionado.</p>
           </div>
           <div class="flex gap-2 no-print">
             <select id="filtro-serie-tabla" onchange="renderizarModuloFacturacion()" class="border border-slate-300 rounded-lg px-3 py-1.5 text-xs bg-white font-semibold">
@@ -711,7 +829,7 @@
               <option value="FR">Solo FR (Devoluciones de Venta)</option>
               <option value="FA">Solo FA (Devoluciones de Compra)</option>
             </select>
-            <button onclick="imprimirInformeEspecifico('Libro Registro de Facturas y Documentos REBU — CiRcA by R.B.')" class="text-xs bg-slate-900 hover:bg-slate-800 text-white font-semibold px-3.5 py-2 rounded-lg">
+            <button onclick="imprimirInformeEspecifico('Libro Registro de Facturas — Ejercicio ' + ejercicioActivo)" class="text-xs bg-slate-900 hover:bg-slate-800 text-white font-semibold px-3.5 py-2 rounded-lg">
               🖨️ Imprimir listado PDF
             </button>
           </div>
@@ -743,7 +861,7 @@
         <div class="lg:col-span-2 bg-slate-900 text-white p-6 rounded-xl shadow-md border border-slate-800 flex flex-col justify-between">
           <div class="flex flex-wrap justify-between items-start mb-4 gap-2">
             <div>
-              <span class="text-[11px] uppercase tracking-widest text-amber-400 font-bold">Control Fiscal en Vivo (Modelo 303 + Modelo 111/115)</span>
+              <span class="text-[11px] uppercase tracking-widest text-amber-400 font-bold">Control Fiscal Ejercicio <span class="lbl-anio-activo">2026</span> (Modelo 303 + 111/115)</span>
               <h2 class="text-lg font-bold">Posición de IVA (REBU + General + ISP) y Retenciones IRPF</h2>
             </div>
             <div class="flex items-center gap-2">
@@ -775,7 +893,7 @@
 
         <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 flex flex-col justify-between space-y-3">
           <div>
-            <h3 class="text-sm font-bold text-slate-900 mb-1">Filtrar Extracto del Mayor y Punteo</h3>
+            <h3 class="text-sm font-bold text-slate-900 mb-1">Filtrar Extracto del Mayor (<span class="lbl-anio-activo">2026</span>)</h3>
             <label class="block text-xs font-semibold text-slate-600 mb-1">Subcuenta Contable (8 Dígitos)</label>
             <select id="filtro-mayor-cuenta" onchange="renderizarModuloMayor()" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-xs bg-white">
               <option value="TODAS">-- Ver todas las cuentas con movimientos --</option>
@@ -808,11 +926,11 @@
       <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
         <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
           <div>
-            <h2 class="text-lg font-bold text-slate-900">Balance de Comprobación de Sumas y Saldos</h2>
-            <p class="text-xs text-slate-500">Resumen oficial de todas las subcuentas de 8 dígitos activas.</p>
+            <h2 class="text-lg font-bold text-slate-900">Balance de Comprobación de Sumas y Saldos — Ejercicio <span class="lbl-anio-activo">2026</span></h2>
+            <p class="text-xs text-slate-500">Resumen oficial de todas las subcuentas de 8 dígitos del ejercicio seleccionado.</p>
           </div>
           <div class="flex gap-2 no-print">
-            <button onclick="imprimirInformeEspecifico('Balance de Sumas y Saldos y Libro Mayor — CiRcA by R.B.')" class="text-xs bg-slate-800 hover:bg-slate-700 text-white font-semibold px-3.5 py-2 rounded-lg">
+            <button onclick="imprimirInformeEspecifico('Balance de Sumas y Saldos y Libro Mayor — Ejercicio ' + ejercicioActivo)" class="text-xs bg-slate-800 hover:bg-slate-700 text-white font-semibold px-3.5 py-2 rounded-lg">
               🖨️ Imprimir Mayor / Sumas PDF
             </button>
             <button onclick="exportarSumasYSaldosExcel()" class="text-xs bg-emerald-700 hover:bg-emerald-600 text-white font-bold px-3.5 py-2 rounded-lg">
@@ -842,7 +960,7 @@
 
       <div class="space-y-4">
         <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
-          <h2 class="text-lg font-bold text-slate-900">Fichas del Libro Mayor (Extracto de Movimientos, Saldo Vivo y Punteo)</h2>
+          <h2 class="text-lg font-bold text-slate-900">Fichas del Libro Mayor — Ejercicio <span class="lbl-anio-activo">2026</span></h2>
           <span class="text-xs text-slate-500 no-print">Marca la casilla final de cada movimiento para puntear (sincronizado con el Diario).</span>
         </div>
         <div id="contenedor-fichas-mayor" class="space-y-6"></div>
@@ -853,7 +971,7 @@
     <section id="vista-pyg" class="hidden space-y-8">
       <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 no-print">
         <div>
-          <span class="text-[11px] uppercase tracking-widest text-slate-400 font-bold">Cuentas Anuales / Trimestrales PGC</span>
+          <span class="text-[11px] uppercase tracking-widest text-slate-400 font-bold">Cuentas Anuales / Trimestrales PGC · Ejercicio <span class="lbl-anio-activo">2026</span></span>
           <h2 class="text-lg font-bold text-slate-900">Cuenta de Pérdidas y Ganancias Analítica (CiRcA by R.B.)</h2>
         </div>
         <div class="flex flex-wrap items-end gap-2.5 text-xs">
@@ -874,7 +992,7 @@
               <option value="25">25% (Tipo general IS)</option>
             </select>
           </div>
-          <button onclick="imprimirInformeEspecifico('Cuenta de Pérdidas y Ganancias Oficial — CiRcA by R.B.')" class="px-3.5 py-1.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg">
+          <button onclick="imprimirInformeEspecifico('Cuenta de Pérdidas y Ganancias — Ejercicio ' + ejercicioActivo)" class="px-3.5 py-1.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg">
             🖨️ Imprimir PyG PDF
           </button>
           <button onclick="exportarPyGExcel()" class="px-3.5 py-1.5 bg-emerald-700 hover:bg-emerald-600 text-white font-bold rounded-lg">
@@ -900,7 +1018,7 @@
           <span class="text-[11px] text-slate-500 block mt-1">Comisiones, envíos y servicios</span>
         </div>
         <div class="bg-slate-900 text-white p-5 rounded-xl shadow-md border border-slate-800">
-          <span class="text-xs font-semibold text-amber-400 uppercase block mb-1">Resultado Ejercicio (12900000)</span>
+          <span class="text-xs font-semibold text-amber-400 uppercase block mb-1">Resultado Ejercicio <span class="lbl-anio-activo">2026</span> (12900000)</span>
           <strong id="kpi-pyg-resultado-neto" class="text-2xl font-bold mono-num text-white">0,00 €</strong>
           <span id="kpi-pyg-rentabilidad" class="text-[11px] text-slate-300 block mt-1">Rentabilidad neta: 0,0%</span>
         </div>
@@ -909,7 +1027,7 @@
       <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
         <div class="bg-slate-900 text-white px-6 py-4 flex justify-between items-center">
           <div>
-            <h3 class="font-bold text-sm uppercase tracking-wider">Estado de Pérdidas y Ganancias (Modelo PGC PYMES)</h3>
+            <h3 class="font-bold text-sm uppercase tracking-wider">Estado de Pérdidas y Ganancias — Ejercicio <span class="lbl-anio-activo">2026</span></h3>
             <p class="text-xs text-slate-400">Ágata Michi, S.L.U. (ESB24796625) — Desglose por epígrafes oficiales y subcuentas de 8 dígitos</p>
           </div>
           <span id="badge-pyg-estado" class="text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-300 font-bold">Sin datos</span>
@@ -934,7 +1052,7 @@
     <section id="vista-balance" class="hidden space-y-8">
       <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 no-print">
         <div>
-          <span class="text-[11px] uppercase tracking-widest text-slate-400 font-bold">Estado Patrimonial PGC PYMES</span>
+          <span class="text-[11px] uppercase tracking-widest text-slate-400 font-bold">Estado Patrimonial PGC PYMES · Ejercicio <span class="lbl-anio-activo">2026</span></span>
           <h2 class="text-lg font-bold text-slate-900">Balance de Situación Oficial (Ágata Michi, S.L.U.)</h2>
         </div>
         <div class="flex flex-wrap items-end gap-2.5 text-xs">
@@ -943,9 +1061,9 @@
             <input type="date" id="balance-fecha-corte" onchange="renderizarModuloBalance()" class="border border-slate-300 rounded-lg px-2.5 py-1.5">
           </div>
           <button onclick="document.getElementById('balance-fecha-corte').value=''; renderizarModuloBalance();" class="px-3 py-1.5 border border-slate-300 rounded-lg text-slate-600 hover:text-slate-900 font-medium">
-            Ver acumulado total
+            Ver cierre ejercicio
           </button>
-          <button onclick="imprimirInformeEspecifico('Balance de Situación Oficial — Ágata Michi, S.L.U.')" class="px-3.5 py-1.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg">
+          <button onclick="imprimirInformeEspecifico('Balance de Situación Oficial — Ejercicio ' + ejercicioActivo)" class="px-3.5 py-1.5 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg">
             🖨️ Imprimir Balance PDF
           </button>
           <button onclick="exportarBalanceExcel()" class="px-3.5 py-1.5 bg-emerald-700 hover:bg-emerald-600 text-white font-bold rounded-lg">
@@ -960,8 +1078,8 @@
             ✓
           </div>
           <div>
-            <h3 id="titulo-cuadre-balance" class="font-bold text-sm text-white">Ecuación Patrimonial Cuadrada (Activo = Patrimonio Neto + Pasivo)</h3>
-            <p class="text-xs text-slate-400">El Resultado del Ejercicio en curso (PyG) se incorpora automáticamente en la cuenta 12900000.</p>
+            <h3 id="titulo-cuadre-balance" class="font-bold text-sm text-white">Balance de Situación — Ejercicio <span class="lbl-anio-activo">2026</span> (Activo = Patrimonio Neto + Pasivo)</h3>
+            <p class="text-xs text-slate-400">Calculado exclusivamente con los movimientos del ejercicio seleccionado (antes del asiento de cierre).</p>
           </div>
         </div>
         <div class="flex items-center gap-6 bg-slate-950/80 px-5 py-3 rounded-lg border border-slate-800 text-xs">
@@ -1086,7 +1204,7 @@
         <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-3">
           <div>
             <h3 class="text-lg font-bold text-slate-900">Directorio Fiscal de Proveedores, Acreedores y Clientes</h3>
-            <p class="text-xs text-slate-500">Todos los registros pueden editarse o eliminarse previa confirmación.</p>
+            <p class="text-xs text-slate-500">Compartido entre todos los ejercicios contables.</p>
           </div>
           <button onclick="imprimirInformeEspecifico('Directorio de Proveedores, Acreedores y Clientes — CiRcA by R.B.')" class="no-print text-xs bg-slate-900 hover:bg-slate-800 text-white font-semibold px-3.5 py-2 rounded-lg">
             🖨️ Imprimir Directorio PDF
@@ -1264,7 +1382,7 @@
         <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center mb-6 gap-4">
           <div>
             <h2 class="text-lg font-bold text-slate-900">Cuadro de Cuentas PGC (8 Dígitos) — CiRcA by R.B.</h2>
-            <p class="text-xs text-slate-500">Todas las subcuentas tienen formato estricto de 8 dígitos. Puedes crear, editar, eliminar e importar/exportar en Excel.</p>
+            <p class="text-xs text-slate-500">Todas las subcuentas tienen formato estricto de 8 dígitos. Compartido en todos los ejercicios contables.</p>
           </div>
           <div class="flex flex-wrap gap-2 no-print">
             <input type="file" id="input-excel-cuentas" accept=".xls,.xlsx" class="hidden" onchange="importarCuentasExcel(event)">
@@ -1328,13 +1446,15 @@
 
   </main>
 
-  <!-- ================= LÓGICA JAVASCRIPT COMPLETA DEL ERP ================= -->
+  <!-- ================= LÓGICA JAVASCRIPT COMPLETA MULTI-EJERCICIO ================= -->
   <script>
     const STORAGE_CUENTAS = 'circa_erp_cuentas_v2_8d';
     const STORAGE_ASIENTOS = 'circa_erp_asientos_v1';
     const STORAGE_TERCEROS = 'circa_erp_terceros_v1';
     const STORAGE_INVENTARIO = 'circa_erp_inventario_v1';
     const STORAGE_DOCUMENTOS = 'circa_erp_documentos_v1';
+    const STORAGE_EJERCICIOS = 'circa_erp_ejercicios_v1';
+    const STORAGE_EJERCICIO_ACTIVO = 'circa_erp_ejercicio_activo_v1';
     const STORAGE_GH_CONFIG = 'circa_erp_github_config_v1';
 
     const CUENTAS_POR_DEFECTO_8D = [
@@ -1389,6 +1509,8 @@
     let terceros = [];
     let inventario = [];
     let documentos = [];
+    let ejercicios = [];
+    let ejercicioActivo = 2026;
     let ghConfig = null;
     let ultimoShaRemoto = null;
     let sincronizando = false;
@@ -1434,8 +1556,6 @@
 
     document.addEventListener('DOMContentLoaded', async () => {
       cargarDatosLocalStorage();
-      document.getElementById('asiento-fecha').valueAsDate = new Date();
-      document.getElementById('fact-fecha').valueAsDate = new Date();
       refrescarTodasLasVistas();
 
       cargarConfigGitHub();
@@ -1459,10 +1579,7 @@
     function cargarDatosLocalStorage() {
       const cuentasGuardadas = localStorage.getItem(STORAGE_CUENTAS);
       if (cuentasGuardadas) {
-        cuentas = JSON.parse(cuentasGuardadas).map(c => ({
-          ...c,
-          codigo: normalizarCodigo8Digitos(c.codigo)
-        }));
+        cuentas = JSON.parse(cuentasGuardadas).map(c => ({ ...c, codigo: normalizarCodigo8Digitos(c.codigo) }));
         CUENTAS_POR_DEFECTO_8D.forEach(def => {
           if (!cuentas.some(c => c.codigo === def.codigo)) cuentas.push(def);
         });
@@ -1472,31 +1589,75 @@
         localStorage.setItem(STORAGE_CUENTAS, JSON.stringify(cuentas));
       }
 
-      asientos = JSON.parse(localStorage.getItem(STORAGE_ASIENTOS) || '[]').map(a => ({
-        ...a,
-        apuntes: (a.apuntes || []).map(ap => ({
-          ...ap,
-          cuenta: normalizarCodigo8Digitos(ap.cuenta),
-          punteado: Boolean(ap.punteado)
-        }))
-      }));
+      asientos = JSON.parse(localStorage.getItem(STORAGE_ASIENTOS) || '[]').map(a => {
+        const anioInferido = a.ejercicio ? parseInt(a.ejercicio) : (a.fecha ? parseInt(a.fecha.slice(0, 4)) : 2026);
+        return {
+          ...a,
+          ejercicio: anioInferido,
+          tipoAsiento: a.tipoAsiento || 'Normal',
+          apuntes: (a.apuntes || []).map(ap => ({
+            ...ap,
+            cuenta: normalizarCodigo8Digitos(ap.cuenta),
+            punteado: Boolean(ap.punteado)
+          }))
+        };
+      });
 
       const tercerosGuardados = localStorage.getItem(STORAGE_TERCEROS);
       if (tercerosGuardados) {
-        terceros = JSON.parse(tercerosGuardados).map(t => ({
-          ...t,
-          cuentaPGC: normalizarCodigo8Digitos(t.cuentaPGC)
-        }));
+        terceros = JSON.parse(tercerosGuardados).map(t => ({ ...t, cuentaPGC: normalizarCodigo8Digitos(t.cuentaPGC) }));
       } else {
         terceros = [...TERCEROS_POR_DEFECTO];
         localStorage.setItem(STORAGE_TERCEROS, JSON.stringify(terceros));
       }
 
       inventario = JSON.parse(localStorage.getItem(STORAGE_INVENTARIO) || '[]');
-      documentos = JSON.parse(localStorage.getItem(STORAGE_DOCUMENTOS) || '[]');
+      documentos = JSON.parse(localStorage.getItem(STORAGE_DOCUMENTOS) || '[]').map(d => ({
+        ...d,
+        ejercicio: d.ejercicio ? parseInt(d.ejercicio) : (d.fecha ? parseInt(d.fecha.slice(0, 4)) : 2026)
+      }));
+
+      // Cargar o inicializar lista de Ejercicios Contables
+      const ejerciciosGuardados = localStorage.getItem(STORAGE_EJERCICIOS);
+      if (ejerciciosGuardados) {
+        ejercicios = JSON.parse(ejerciciosGuardados);
+      } else {
+        ejercicios = [
+          { anio: 2025, estado: 'Abierto', fechaCierre: '' },
+          { anio: 2026, estado: 'Abierto', fechaCierre: '' }
+        ];
+      }
+
+      // Asegurar que cualquier ejercicio presente en asientos o documentos exista en la lista
+      const aniosDetectados = new Set(ejercicios.map(e => e.anio));
+      asientos.forEach(a => aniosDetectados.add(a.ejercicio));
+      documentos.forEach(d => aniosDetectados.add(d.ejercicio));
+      aniosDetectados.forEach(anio => {
+        if (anio && !ejercicios.some(e => e.anio === anio)) {
+          ejercicios.push({ anio, estado: 'Abierto', fechaCierre: '' });
+        }
+      });
+      ejercicios.sort((a, b) => a.anio - b.anio);
+      localStorage.setItem(STORAGE_EJERCICIOS, JSON.stringify(ejercicios));
+
+      const ejActivoGuardado = parseInt(localStorage.getItem(STORAGE_EJERCICIO_ACTIVO));
+      ejercicioActivo = ejercicios.some(e => e.anio === ejActivoGuardado) ? ejActivoGuardado : 2026;
+    }
+
+    function obtenerAsientosEjercicioActivo() {
+      return asientos.filter(a => a.ejercicio === ejercicioActivo);
+    }
+
+    function obtenerDocumentosEjercicioActivo() {
+      return documentos.filter(d => d.ejercicio === ejercicioActivo);
+    }
+
+    function obtenerObjEjercicioActivo() {
+      return ejercicios.find(e => e.anio === ejercicioActivo) || { anio: ejercicioActivo, estado: 'Abierto', fechaCierre: '' };
     }
 
     function refrescarTodasLasVistas() {
+      actualizarInterfazEjercicioActivo();
       reiniciarFormularioAsiento();
       renderizarLibroDiario();
       renderizarPlanCuentas();
@@ -1507,6 +1668,387 @@
       renderizarModuloTerceros();
       renderizarModuloInventario();
       renderizarModuloFacturacion();
+      renderizarTablaModalEjercicios();
+    }
+
+    // ================= GESTIÓN MULTI-EJERCICIO, REGULARIZACIÓN, CIERRE Y APERTURA =================
+
+    function actualizarInterfazEjercicioActivo() {
+      const select = document.getElementById('selector-ejercicio-activo');
+      const ordenados = [...ejercicios].sort((a, b) => a.anio - b.anio);
+      select.innerHTML = ordenados.map(e => `<option value="${e.anio}" ${e.anio === ejercicioActivo ? 'selected' : ''}>${e.anio} (${e.estado})</option>`).join('');
+
+      const objEj = obtenerObjEjercicioActivo();
+      const estaCerrado = objEj.estado === 'Cerrado';
+
+      const badgeHeader = document.getElementById('badge-estado-ejercicio-header');
+      badgeHeader.textContent = estaCerrado ? 'CERRADO' : 'ABIERTO';
+      badgeHeader.className = estaCerrado
+        ? 'text-[10px] font-bold px-1.5 py-0.5 rounded bg-rose-500/30 text-rose-300'
+        : 'text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300';
+
+      document.getElementById('banner-ejercicio-cerrado').classList.toggle('hidden', !estaCerrado);
+      document.querySelectorAll('.lbl-anio-activo').forEach(el => { el.textContent = String(ejercicioActivo); });
+      document.getElementById('pdf-ejercicio-activo').textContent = String(ejercicioActivo);
+
+      // Ajustar fechas por defecto de los formularios al ejercicio activo si no coinciden
+      const hoy = new Date();
+      const fechaDefecto = (hoy.getFullYear() === ejercicioActivo)
+        ? hoy.toISOString().slice(0, 10)
+        : `${ejercicioActivo}-01-01`;
+
+      const inputFechaDiario = document.getElementById('asiento-fecha');
+      if (!inputFechaDiario.value || parseInt(inputFechaDiario.value.slice(0, 4)) !== ejercicioActivo) {
+        inputFechaDiario.value = fechaDefecto;
+      }
+      const inputFechaFact = document.getElementById('fact-fecha');
+      if (!inputFechaFact.value || parseInt(inputFechaFact.value.slice(0, 4)) !== ejercicioActivo) {
+        inputFechaFact.value = fechaDefecto;
+      }
+
+      // Actualizar etiquetas del modal de cierre
+      document.getElementById('modal-anio-activo').textContent = String(ejercicioActivo);
+      document.getElementById('modal-anio-siguiente').textContent = String(ejercicioActivo + 1);
+      document.getElementById('btn-anio-siguiente-txt').textContent = String(ejercicioActivo + 1);
+      const modalBadge = document.getElementById('modal-estado-ejercicio-badge');
+      modalBadge.textContent = objEj.estado.toUpperCase();
+      modalBadge.className = estaCerrado
+        ? 'px-2.5 py-1 rounded-full text-[11px] font-bold bg-rose-500/30 text-rose-300'
+        : 'px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300';
+    }
+
+    function cambiarEjercicioActivo(nuevoAnio) {
+      ejercicioActivo = parseInt(nuevoAnio);
+      localStorage.setItem(STORAGE_EJERCICIO_ACTIVO, String(ejercicioActivo));
+      refrescarTodasLasVistas();
+    }
+
+    function abrirModalEjercicios() {
+      document.getElementById('nuevo-ejercicio-anio').value = String(ejercicioActivo + 1);
+      renderizarTablaModalEjercicios();
+      document.getElementById('modal-ejercicios').classList.remove('hidden');
+    }
+
+    function cerrarModalEjercicios() {
+      document.getElementById('modal-ejercicios').classList.add('hidden');
+    }
+
+    function crearNuevoEjercicio() {
+      const anio = parseInt(document.getElementById('nuevo-ejercicio-anio').value);
+      if (!anio || anio < 2000 || anio > 2100) return alert('Introduce un año válido (ej. 2025 o 2027).');
+      if (ejercicios.some(e => e.anio === anio)) {
+        cambiarEjercicioActivo(anio);
+        return alert(`El ejercicio ${anio} ya existía. Se ha activado en pantalla.`);
+      }
+
+      ejercicios.push({ anio, estado: 'Abierto', fechaCierre: '' });
+      ejercicios.sort((a, b) => a.anio - b.anio);
+      localStorage.setItem(STORAGE_EJERCICIOS, JSON.stringify(ejercicios));
+      cambiarEjercicioActivo(anio);
+      if (ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Apertura de ejercicio contable ${anio}`);
+      alert(`✓ Ejercicio ${anio} creado y activado con libros y balances independientes.`);
+    }
+
+    function alternarEstadoEjercicio(anio) {
+      const ej = ejercicios.find(e => e.anio === anio);
+      if (!ej) return;
+      const nuevoEstado = ej.estado === 'Cerrado' ? 'Abierto' : 'Cerrado';
+      if (!confirm(`¿Deseas marcar el ejercicio ${anio} como "${nuevoEstado}"?`)) return;
+      ej.estado = nuevoEstado;
+      ej.fechaCierre = nuevoEstado === 'Cerrado' ? `${anio}-12-31` : '';
+      localStorage.setItem(STORAGE_EJERCICIOS, JSON.stringify(ejercicios));
+      refrescarTodasLasVistas();
+      if (ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Cambio estado ejercicio ${anio}: ${nuevoEstado}`);
+    }
+
+    // PASO A: Asiento de Regularización de Pérdidas y Ganancias (31/12/AAAA)
+    function ejecutarAsientoRegularizacion() {
+      const asientosEj = obtenerAsientosEjercicioActivo();
+      if (asientosEj.some(a => a.tipoAsiento === 'Regularizacion')) {
+        return alert(`⚠️ Ya existe un Asiento de Regularización en el ejercicio ${ejercicioActivo}. Si deseas regenerarlo, anula primero el anterior en el Libro Diario.`);
+      }
+
+      const mapaMayor = calcularDatosMayorPorFechas('', '', ejercicioActivo, false);
+      const apuntesReg = [];
+      let totalGastos = 0;
+      let totalIngresos = 0;
+
+      Object.values(mapaMayor).forEach(ficha => {
+        if (Math.abs(ficha.saldoNeto) < 0.005) return;
+        const esGrupo6 = ficha.codigo.startsWith('6') || ficha.tipo === 'Gasto';
+        const esGrupo7 = ficha.codigo.startsWith('7') || ficha.tipo === 'Ingreso';
+
+        if (esGrupo6 || esGrupo7) {
+          if (ficha.saldoNeto > 0) {
+            // Saldo deudor (habitual en gastos): se abona al Haber para dejarla a 0
+            apuntesReg.push({
+              cuenta: ficha.codigo,
+              nombreCuenta: ficha.nombre,
+              detalleApunte: `Regularización ${ficha.codigo}`,
+              debe: 0,
+              haber: ficha.saldoNeto,
+              punteado: true
+            });
+            totalGastos = Math.round((totalGastos + ficha.saldoNeto) * 100) / 100;
+          } else if (ficha.saldoNeto < 0) {
+            // Saldo acreedor (habitual en ingresos): se carga al Debe para dejarla a 0
+            const imp = Math.abs(ficha.saldoNeto);
+            apuntesReg.push({
+              cuenta: ficha.codigo,
+              nombreCuenta: ficha.nombre,
+              detalleApunte: `Regularización ${ficha.codigo}`,
+              debe: imp,
+              haber: 0,
+              punteado: true
+            });
+            totalIngresos = Math.round((totalIngresos + imp) * 100) / 100;
+          }
+        }
+      });
+
+      if (apuntesReg.length === 0) {
+        return alert(`No hay saldos pendientes en cuentas de Gastos (Grupo 6) ni Ingresos (Grupo 7) en el ejercicio ${ejercicioActivo}.`);
+      }
+
+      const resultado = Math.round((totalIngresos - totalGastos) * 100) / 100;
+      const cuenta129 = cuentas.find(c => c.codigo === '12900000') || { codigo: '12900000', nombre: 'Resultado del Ejercicio' };
+
+      if (resultado > 0) {
+        // Beneficio: 12900000 al Haber
+        apuntesReg.push({
+          cuenta: '12900000',
+          nombreCuenta: cuenta129.nombre,
+          detalleApunte: `Beneficio del Ejercicio ${ejercicioActivo}`,
+          debe: 0,
+          haber: resultado,
+          punteado: true
+        });
+      } else if (resultado < 0) {
+        // Pérdida: 12900000 al Debe
+        apuntesReg.push({
+          cuenta: '12900000',
+          nombreCuenta: cuenta129.nombre,
+          detalleApunte: `Pérdida del Ejercicio ${ejercicioActivo}`,
+          debe: Math.abs(resultado),
+          haber: 0,
+          punteado: true
+        });
+      }
+
+      if (!confirm(`Se va a generar el Asiento de Regularización de PyG a fecha 31/12/${ejercicioActivo}:\n• Total Ingresos saldados: ${formatearMoneda(totalIngresos)}\n• Total Gastos saldados: ${formatearMoneda(totalGastos)}\n• Resultado llevado a cuenta 12900000: ${formatearMoneda(resultado)}\n\n¿Confirmar?`)) return;
+
+      const proximoNumero = asientosEj.length > 0 ? Math.max(...asientosEj.map(a => a.numero)) + 1 : 1;
+      asientos.push({
+        id: Date.now(),
+        ejercicio: ejercicioActivo,
+        numero: proximoNumero,
+        tipoAsiento: 'Regularizacion',
+        fecha: `${ejercicioActivo}-12-31`,
+        concepto: `Asiento de Regularización de Pérdidas y Ganancias ${ejercicioActivo}`,
+        referencia: `REG-${ejercicioActivo}`,
+        apuntes: apuntesReg
+      });
+
+      localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
+      refrescarTodasLasVistas();
+      if (ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Asiento Regularización ${ejercicioActivo}`);
+      alert(`✓ Asiento de Regularización #${proximoNumero} contabilizado en ${ejercicioActivo}. Ahora puedes ejecutar el Paso B (Asiento de Cierre).`);
+    }
+
+    // PASO B: Asiento de Cierre del Ejercicio (31/12/AAAA)
+    function ejecutarAsientoCierre() {
+      const asientosEj = obtenerAsientosEjercicioActivo();
+      if (!asientosEj.some(a => a.tipoAsiento === 'Regularizacion')) {
+        if (!confirm(`⚠️ Aún no has ejecutado el Paso A (Regularización de Grupos 6 y 7) en ${ejercicioActivo}. Es recomendable regularizar antes de cerrar para que el resultado pase a la cuenta 12900000.\n\n¿Deseas continuar de todos modos?`)) return;
+      }
+      if (asientosEj.some(a => a.tipoAsiento === 'Cierre')) {
+        return alert(`⚠️ El ejercicio ${ejercicioActivo} ya tiene un Asiento de Cierre contabilizado.`);
+      }
+
+      const mapaMayor = calcularDatosMayorPorFechas('', '', ejercicioActivo, false);
+      const apuntesCierre = [];
+      let sumaDebeCierre = 0;
+      let sumaHaberCierre = 0;
+
+      Object.values(mapaMayor)
+        .sort((a, b) => a.codigo.localeCompare(b.codigo))
+        .forEach(ficha => {
+          if (Math.abs(ficha.saldoNeto) < 0.005) return;
+          if (ficha.saldoNeto > 0) {
+            // Cuentas con saldo Deudor (Activo): se abonan al Haber para saldarlas a 0
+            apuntesCierre.push({
+              cuenta: ficha.codigo,
+              nombreCuenta: ficha.nombre,
+              detalleApunte: `Cierre saldo deudor ${ficha.codigo}`,
+              debe: 0,
+              haber: ficha.saldoNeto,
+              punteado: true
+            });
+            sumaHaberCierre = Math.round((sumaHaberCierre + ficha.saldoNeto) * 100) / 100;
+          } else {
+            // Cuentas con saldo Acreedor (Patrimonio Neto y Pasivo): se cargan al Debe para saldarlas a 0
+            const imp = Math.abs(ficha.saldoNeto);
+            apuntesCierre.push({
+              cuenta: ficha.codigo,
+              nombreCuenta: ficha.nombre,
+              detalleApunte: `Cierre saldo acreedor ${ficha.codigo}`,
+              debe: imp,
+              haber: 0,
+              punteado: true
+            });
+            sumaDebeCierre = Math.round((sumaDebeCierre + imp) * 100) / 100;
+          }
+        });
+
+      if (apuntesCierre.length < 2) {
+        return alert(`No hay saldos patrimoniales abiertos para cerrar en el ejercicio ${ejercicioActivo}.`);
+      }
+
+      if (!confirm(`Se va a contabilizar el Asiento de Cierre de ${ejercicioActivo} a fecha 31/12/${ejercicioActivo} por importe de ${formatearMoneda(sumaDebeCierre)} y se marcará el ejercicio como CERRADO.\n\n¿Confirmar cierre oficial?`)) return;
+
+      const proximoNumero = asientosEj.length > 0 ? Math.max(...asientosEj.map(a => a.numero)) + 1 : 1;
+      asientos.push({
+        id: Date.now(),
+        ejercicio: ejercicioActivo,
+        numero: proximoNumero,
+        tipoAsiento: 'Cierre',
+        fecha: `${ejercicioActivo}-12-31`,
+        concepto: `Asiento de Cierre del Ejercicio ${ejercicioActivo}`,
+        referencia: `CIERRE-${ejercicioActivo}`,
+        apuntes: apuntesCierre
+      });
+
+      const objEj = obtenerObjEjercicioActivo();
+      objEj.estado = 'Cerrado';
+      objEj.fechaCierre = `${ejercicioActivo}-12-31`;
+
+      localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
+      localStorage.setItem(STORAGE_EJERCICIOS, JSON.stringify(ejercicios));
+      refrescarTodasLasVistas();
+      if (ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Cierre oficial ejercicio ${ejercicioActivo}`);
+      alert(`✓ Ejercicio ${ejercicioActivo} cerrado correctamente. Ahora puedes pulsar el Paso C para generar el Asiento de Apertura en ${ejercicioActivo + 1}.`);
+    }
+
+    // PASO C: Asiento de Apertura en el Ejercicio Siguiente (01/01/AAAA+1)
+    function ejecutarAsientoAperturaSiguiente() {
+      const anioDestino = ejercicioActivo + 1;
+      const asientosOrigen = obtenerAsientosEjercicioActivo();
+      const asientoCierre = asientosOrigen.find(a => a.tipoAsiento === 'Cierre');
+
+      // Calculamos los saldos patrimoniales (excluyendo el propio asiento de cierre para obtener los saldos reales al cierre)
+      const mapaMayor = calcularDatosMayorPorFechas('', '', ejercicioActivo, true);
+      const apuntesApertura = [];
+      let totalDebeAp = 0;
+
+      Object.values(mapaMayor)
+        .sort((a, b) => a.codigo.localeCompare(b.codigo))
+        .forEach(ficha => {
+          if (ficha.codigo.startsWith('6') || ficha.codigo.startsWith('7')) return;
+          if (Math.abs(ficha.saldoNeto) < 0.005) return;
+
+          if (ficha.saldoNeto > 0) {
+            // Activo: entra al Debe en la apertura
+            apuntesApertura.push({
+              cuenta: ficha.codigo,
+              nombreCuenta: ficha.nombre,
+              detalleApunte: `Apertura saldo inicial ${ficha.codigo}`,
+              debe: ficha.saldoNeto,
+              haber: 0,
+              punteado: false
+            });
+            totalDebeAp = Math.round((totalDebeAp + ficha.saldoNeto) * 100) / 100;
+          } else {
+            // Patrimonio Neto y Pasivo: entra al Haber en la apertura
+            const imp = Math.abs(ficha.saldoNeto);
+            apuntesApertura.push({
+              cuenta: ficha.codigo,
+              nombreCuenta: ficha.nombre,
+              detalleApunte: `Apertura saldo inicial ${ficha.codigo}`,
+              debe: 0,
+              haber: imp,
+              punteado: false
+            });
+          }
+        });
+
+      if (apuntesApertura.length < 2) {
+        return alert(`No se encontraron saldos patrimoniales en ${ejercicioActivo} para trasladar a ${anioDestino}.`);
+      }
+
+      if (!asientoCierre) {
+        if (!confirm(`Aviso: El ejercicio ${ejercicioActivo} aún no tiene Asiento de Cierre formal, pero se trasladarán sus saldos patrimoniales actuales a fecha 01/01/${anioDestino}.\n\n¿Continuar?`)) return;
+      }
+
+      // Crear el ejercicio destino si aún no existe
+      if (!ejercicios.some(e => e.anio === anioDestino)) {
+        ejercicios.push({ anio: anioDestino, estado: 'Abierto', fechaCierre: '' });
+        ejercicios.sort((a, b) => a.anio - b.anio);
+        localStorage.setItem(STORAGE_EJERCICIOS, JSON.stringify(ejercicios));
+      }
+
+      const asientosDestino = asientos.filter(a => a.ejercicio === anioDestino);
+      if (asientosDestino.some(a => a.tipoAsiento === 'Apertura')) {
+        return alert(`⚠️ El ejercicio ${anioDestino} ya tiene un Asiento de Apertura registrado.`);
+      }
+
+      // Insertar como Asiento Nº 1 en el nuevo ejercicio y desplazar numeración si ya había otros
+      asientosDestino.forEach(a => { a.numero += 1; });
+
+      asientos.push({
+        id: Date.now(),
+        ejercicio: anioDestino,
+        numero: 1,
+        tipoAsiento: 'Apertura',
+        fecha: `${anioDestino}-01-01`,
+        concepto: `Asiento de Apertura Ejercicio ${anioDestino} (Procedente de ${ejercicioActivo})`,
+        referencia: `APERTURA-${anioDestino}`,
+        apuntes: apuntesApertura
+      });
+
+      localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
+      cerrarModalEjercicios();
+      cambiarEjercicioActivo(anioDestino);
+      if (ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Asiento de Apertura ${anioDestino}`);
+      alert(`✓ ¡Ejercicio ${anioDestino} abierto con éxito! Se ha registrado el Asiento de Apertura #1 por ${formatearMoneda(totalDebeAp)}.`);
+    }
+
+    function renderizarTablaModalEjercicios() {
+      const tbody = document.getElementById('tabla-lista-ejercicios');
+      if (!tbody) return;
+      const ordenados = [...ejercicios].sort((a, b) => a.anio - b.anio);
+
+      tbody.innerHTML = ordenados.map(e => {
+        const asEj = asientos.filter(a => a.ejercicio === e.anio);
+        const tieneAp = asEj.some(a => a.tipoAsiento === 'Apertura');
+        const tieneReg = asEj.some(a => a.tipoAsiento === 'Regularizacion');
+        const tieneCie = asEj.some(a => a.tipoAsiento === 'Cierre');
+        const esActivo = e.anio === ejercicioActivo;
+
+        return `
+          <tr class="${esActivo ? 'bg-amber-50/70 font-semibold' : 'hover:bg-slate-50'}">
+            <td class="py-2.5 px-3 mono-num font-bold text-slate-900">
+              ${e.anio} ${esActivo ? '<span class="text-[10px] bg-amber-500 text-slate-950 px-1.5 py-0.5 rounded ml-1">ACTIVO</span>' : ''}
+            </td>
+            <td class="py-2.5 px-3">
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${e.estado === 'Cerrado' ? 'bg-rose-100 text-rose-800' : 'bg-emerald-100 text-emerald-800'}">
+                ${e.estado.toUpperCase()}
+              </span>
+            </td>
+            <td class="py-2.5 px-3 text-center mono-num">${asEj.length}</td>
+            <td class="py-2.5 px-3 text-center text-[11px] space-x-1">
+              <span class="${tieneAp ? 'text-emerald-700 font-bold' : 'text-slate-300'}">Apertura</span> ·
+              <span class="${tieneReg ? 'text-amber-700 font-bold' : 'text-slate-300'}">Regul.</span> ·
+              <span class="${tieneCie ? 'text-rose-700 font-bold' : 'text-slate-300'}">Cierre</span>
+            </td>
+            <td class="py-2.5 px-3 text-right space-x-2">
+              <button onclick="cambiarEjercicioActivo(${e.anio}); cerrarModalEjercicios();" class="text-indigo-700 hover:underline font-bold">Seleccionar</button>
+              <button onclick="alternarEstadoEjercicio(${e.anio})" class="text-slate-500 hover:text-slate-900 underline">
+                ${e.estado === 'Cerrado' ? 'Reabrir' : 'Bloquear'}
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
     }
 
     // ================= FUNCIÓN DE PUNTEO SINCRONIZADO (DIARIO <-> MAYOR) =================
@@ -1518,7 +2060,6 @@
       asiento.apuntes[indiceApunte].punteado = Boolean(marcado);
       localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
 
-      // Actualizar tanto el Libro Diario como el Libro Mayor inmediatamente
       renderizarLibroDiario();
       renderizarModuloMayor();
 
@@ -1532,17 +2073,18 @@
     function imprimirInformeEspecifico(tituloInforme) {
       document.body.classList.remove('modo-impresion-factura');
       document.getElementById('pdf-subtitulo-informe').textContent = tituloInforme;
+      document.getElementById('pdf-ejercicio-activo').textContent = String(ejercicioActivo);
       document.getElementById('pdf-fecha-emision').textContent = new Date().toLocaleDateString('es-ES');
       window.print();
     }
 
     function imprimirPestanaActualPDF() {
       const titulosPorTab = {
-        'diario': 'Libro Diario Oficial — CiRcA by R.B.',
-        'facturacion': 'Libro Registro de Facturas y Documentos (FV / FC / FR / FA)',
-        'mayor': 'Libro Mayor y Balance de Sumas y Saldos — CiRcA by R.B.',
-        'pyg': 'Cuenta de Pérdidas y Ganancias Oficial — CiRcA by R.B.',
-        'balance': 'Balance de Situación Oficial — Ágata Michi, S.L.U.',
+        'diario': `Libro Diario Oficial — Ejercicio ${ejercicioActivo}`,
+        'facturacion': `Libro Registro de Facturas — Ejercicio ${ejercicioActivo}`,
+        'mayor': `Libro Mayor y Sumas y Saldos — Ejercicio ${ejercicioActivo}`,
+        'pyg': `Cuenta de Pérdidas y Ganancias — Ejercicio ${ejercicioActivo}`,
+        'balance': `Balance de Situación Oficial — Ejercicio ${ejercicioActivo}`,
         'terceros': 'Directorio Fiscal de Proveedores, Acreedores y Clientes',
         'inventario': 'Inventario y Libro Registro Oficial REBU — CiRcA by R.B.',
         'cuentas': 'Cuadro de Cuentas PGC (8 Dígitos) — Ágata Michi, S.L.U.'
@@ -1643,16 +2185,13 @@
       const autoSync = document.getElementById('gh-autosync').checked;
 
       document.getElementById('gh-repo').value = repo;
-
-      if (!owner || !repo || !token) {
-        return mostrarFeedbackModal('⚠️ Rellena tu Usuario de GitHub, el Nombre del Repositorio y el Token (PAT).', true);
-      }
+      if (!owner || !repo || !token) return mostrarFeedbackModal('⚠️ Rellena Usuario, Repositorio y Token.', true);
 
       ghConfig = { owner, repo, branch, path, token, autoSync };
       localStorage.setItem(STORAGE_GH_CONFIG, JSON.stringify(ghConfig));
       document.getElementById('btn-sync-ahora').classList.remove('hidden');
 
-      mostrarFeedbackModal('⏳ Verificando credenciales y permisos del repositorio en GitHub...', false);
+      mostrarFeedbackModal('⏳ Verificando credenciales y permisos en GitHub...', false);
 
       try {
         const repoCheck = await fetch(`https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}`, {
@@ -1680,7 +2219,7 @@
 
       const exito = await sincronizarDesdeGitHub(true);
       if (exito) {
-        mostrarFeedbackModal('✓ ¡Conexión verificada y datos sincronizados con GitHub en tiempo real!', false);
+        mostrarFeedbackModal('✓ ¡Conexión verificada y ejercicios sincronizados con GitHub!', false);
         setTimeout(() => cerrarModalGitHub(), 1400);
       }
     }
@@ -1710,9 +2249,8 @@
 
         if (resp.status === 404) {
           sincronizando = false;
-          return await subirDatosAGitHub('Inicialización ERP CiRcA by R.B.');
+          return await subirDatosAGitHub('Inicialización ERP Multi-Ejercicio CiRcA');
         }
-
         if (!resp.ok) {
           const errData = await resp.json().catch(() => ({}));
           throw new Error(`HTTP ${resp.status}: ${errData.message || 'Error al leer el archivo'}`);
@@ -1727,9 +2265,15 @@
           if (Array.isArray(contenido.asientos)) {
             asientos = contenido.asientos.map(a => ({
               ...a,
+              ejercicio: a.ejercicio ? parseInt(a.ejercicio) : (a.fecha ? parseInt(a.fecha.slice(0, 4)) : 2026),
+              tipoAsiento: a.tipoAsiento || 'Normal',
               apuntes: (a.apuntes || []).map(ap => ({ ...ap, punteado: Boolean(ap.punteado) }))
             }));
             localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
+          }
+          if (Array.isArray(contenido.ejercicios)) {
+            ejercicios = contenido.ejercicios;
+            localStorage.setItem(STORAGE_EJERCICIOS, JSON.stringify(ejercicios));
           }
           if (Array.isArray(contenido.terceros)) { terceros = contenido.terceros; localStorage.setItem(STORAGE_TERCEROS, JSON.stringify(terceros)); }
           if (Array.isArray(contenido.inventario)) { inventario = contenido.inventario; localStorage.setItem(STORAGE_INVENTARIO, JSON.stringify(inventario)); }
@@ -1775,6 +2319,7 @@
         const payloadDatos = {
           empresa: 'Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.',
           ultimaModificacion: new Date().toISOString(),
+          ejercicios,
           cuentas,
           asientos,
           terceros,
@@ -1854,7 +2399,7 @@
       else if (tab === 'inventario') renderizarModuloInventario();
     }
 
-    // ================= LIBRO DIARIO + IMPORTADOR EXCEL + CASILLAS PUNTEO =================
+    // ================= LIBRO DIARIO (AISLADO POR EJERCICIO ACTIVO) =================
 
     function obtenerOpcionesCuentasHTML(seleccionada = '') {
       const ordenadas = [...cuentas].sort((a, b) => a.codigo.localeCompare(b.codigo));
@@ -1944,12 +2489,16 @@
       agregarLineaApunte();
       agregarLineaApunte();
 
-      const proximoNumero = asientos.length > 0 ? Math.max(...asientos.map(a => a.numero)) + 1 : 1;
-      document.getElementById('badge-proximo-asiento').textContent = `Asiento Nº ${proximoNumero}`;
+      const asientosEj = obtenerAsientosEjercicioActivo();
+      const proximoNumero = asientosEj.length > 0 ? Math.max(...asientosEj.map(a => a.numero)) + 1 : 1;
+      document.getElementById('badge-proximo-asiento').textContent = `Asiento Nº ${proximoNumero} (${ejercicioActivo})`;
       recalcularTotalesAsiento();
     }
 
     function editarAsiento(id) {
+      if (obtenerObjEjercicioActivo().estado === 'Cerrado') {
+        return alert(`⚠️ El ejercicio ${ejercicioActivo} está CERRADO. Reábrelo primero desde "📅 Cierre / Apertura" si necesitas editar este asiento.`);
+      }
       const asiento = asientos.find(a => a.id === id);
       if (!asiento) return;
 
@@ -1978,12 +2527,20 @@
     }
 
     function guardarAsiento() {
+      if (obtenerObjEjercicioActivo().estado === 'Cerrado') {
+        return mostrarError(`El ejercicio ${ejercicioActivo} está CERRADO. Reábrelo desde "📅 Cierre / Apertura" para registrar asientos.`);
+      }
+
       const editandoId = parseInt(document.getElementById('asiento-editando-id').value) || null;
       const fecha = document.getElementById('asiento-fecha').value;
       const concepto = document.getElementById('asiento-concepto').value.trim();
       const referencia = document.getElementById('asiento-ref').value.trim();
 
       if (!fecha) return mostrarError('Indica la fecha del asiento.');
+      const anioFecha = parseInt(fecha.slice(0, 4));
+      if (anioFecha !== ejercicioActivo) {
+        return mostrarError(`La fecha (${fecha}) pertenece al año ${anioFecha}, pero estás trabajando en el Ejercicio ${ejercicioActivo}. Cambia la fecha o selecciona el ejercicio ${anioFecha} arriba.`);
+      }
       if (!concepto) return mostrarError('Escribe un concepto descriptivo.');
 
       const asientoPrevio = editandoId ? asientos.find(a => a.id === editandoId) : null;
@@ -2021,13 +2578,14 @@
       if (editandoId) {
         const idx = asientos.findIndex(a => a.id === editandoId);
         if (idx !== -1) {
-          asientos[idx] = { ...asientos[idx], fecha, concepto, referencia, apuntes };
-          mensajeCommit = `Edición Asiento #${asientos[idx].numero}: ${concepto}`;
+          asientos[idx] = { ...asientos[idx], ejercicio: ejercicioActivo, fecha, concepto, referencia, apuntes };
+          mensajeCommit = `Edición Asiento #${asientos[idx].numero} (${ejercicioActivo})`;
         }
       } else {
-        const proximoNumero = asientos.length > 0 ? Math.max(...asientos.map(a => a.numero)) + 1 : 1;
-        asientos.push({ id: Date.now(), numero: proximoNumero, fecha, concepto, referencia, apuntes });
-        mensajeCommit = `Asiento #${proximoNumero}: ${concepto}`;
+        const asientosEj = obtenerAsientosEjercicioActivo();
+        const proximoNumero = asientosEj.length > 0 ? Math.max(...asientosEj.map(a => a.numero)) + 1 : 1;
+        asientos.push({ id: Date.now(), ejercicio: ejercicioActivo, numero: proximoNumero, tipoAsiento: 'Normal', fecha, concepto, referencia, apuntes });
+        mensajeCommit = `Asiento #${proximoNumero} (${ejercicioActivo}): ${concepto}`;
       }
 
       localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
@@ -2036,29 +2594,36 @@
     }
 
     function eliminarAsiento(id) {
+      if (obtenerObjEjercicioActivo().estado === 'Cerrado') {
+        return alert(`⚠️ El ejercicio ${ejercicioActivo} está CERRADO. Reábrelo primero si necesitas anular un asiento.`);
+      }
       const asiento = asientos.find(a => a.id === id);
       if (!asiento) return;
-      if (!confirm(`¿Seguro que deseas eliminar el Asiento #${asiento.numero} ("${asiento.concepto}")?`)) return;
+      if (!confirm(`¿Seguro que deseas eliminar el Asiento #${asiento.numero} ("${asiento.concepto}") del ejercicio ${ejercicioActivo}?`)) return;
 
       asientos = asientos.filter(a => a.id !== id);
       localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
       refrescarTodasLasVistas();
-      if (ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Eliminación Asiento #${asiento.numero}`);
+      if (ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Eliminación Asiento #${asiento.numero} (${ejercicioActivo})`);
     }
 
     function renumerarLibroDiarioPorFecha() {
-      if (asientos.length === 0) return alert('No hay asientos en el Libro Diario para renumerar.');
-      if (!confirm('¿Ordenar todos los asientos por fecha (de más antiguo a más actual) y renumerarlos correlativamente como 1, 2, 3...?')) return;
+      if (obtenerObjEjercicioActivo().estado === 'Cerrado') {
+        return alert(`⚠️ El ejercicio ${ejercicioActivo} está CERRADO.`);
+      }
+      const asientosEj = obtenerAsientosEjercicioActivo();
+      if (asientosEj.length === 0) return alert(`No hay asientos en el ejercicio ${ejercicioActivo} para renumerar.`);
+      if (!confirm(`¿Ordenar todos los asientos del ejercicio ${ejercicioActivo} por fecha (de más antiguo a más actual) y renumerarlos correlativamente como 1, 2, 3...?`)) return;
 
-      asientos.sort((a, b) => a.fecha.localeCompare(b.fecha) || a.numero - b.numero || a.id - b.id);
-      asientos.forEach((asiento, index) => {
+      asientosEj.sort((a, b) => a.fecha.localeCompare(b.fecha) || a.numero - b.numero || a.id - b.id);
+      asientosEj.forEach((asiento, index) => {
         asiento.numero = index + 1;
       });
 
       localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
       refrescarTodasLasVistas();
-      if (ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub('Renumeración cronológica del Libro Diario');
-      alert('✓ Libro Diario renumerado correctamente por orden de fecha.');
+      if (ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Renumeración Diario ${ejercicioActivo}`);
+      alert(`✓ Libro Diario ${ejercicioActivo} renumerado correctamente por orden de fecha.`);
     }
 
     function renderizarLibroDiario() {
@@ -2066,14 +2631,16 @@
       const filtroPunteo = document.getElementById('filtro-punteo-diario')?.value || 'TODOS';
       let acumuladoDebe = 0, acumuladoHaber = 0;
 
-      if (asientos.length === 0) {
-        contenedor.innerHTML = `<div class="text-center py-10 bg-slate-50 rounded-lg border border-dashed border-slate-300 text-slate-500 text-sm">Todavía no hay asientos contabilizados en el Libro Diario.</div>`;
+      const asientosEj = obtenerAsientosEjercicioActivo();
+
+      if (asientosEj.length === 0) {
+        contenedor.innerHTML = `<div class="text-center py-10 bg-slate-50 rounded-lg border border-dashed border-slate-300 text-slate-500 text-sm">Todavía no hay asientos contabilizados en el Ejercicio <strong>${ejercicioActivo}</strong>.</div>`;
         document.getElementById('diario-acumulado-debe').textContent = '0,00 €';
         document.getElementById('diario-acumulado-haber').textContent = '0,00 €';
         return;
       }
 
-      let asientosOrdenados = [...asientos].sort((a, b) => a.fecha.localeCompare(b.fecha) || a.numero - b.numero);
+      let asientosOrdenados = [...asientosEj].sort((a, b) => a.fecha.localeCompare(b.fecha) || a.numero - b.numero);
 
       if (filtroPunteo === 'SIN_PUNTEAR') {
         asientosOrdenados = asientosOrdenados.filter(a => a.apuntes.some(ap => !ap.punteado));
@@ -2082,18 +2649,24 @@
       }
 
       if (asientosOrdenados.length === 0) {
-        contenedor.innerHTML = `<div class="text-center py-8 bg-slate-50 rounded-lg border border-dashed border-slate-300 text-slate-500 text-xs">No hay asientos que coincidan con el filtro de punteo seleccionado.</div>`;
+        contenedor.innerHTML = `<div class="text-center py-8 bg-slate-50 rounded-lg border border-dashed border-slate-300 text-slate-500 text-xs">No hay asientos que coincidan con el filtro de punteo en ${ejercicioActivo}.</div>`;
         return;
       }
 
+      const badgesTipoAsiento = {
+        'Apertura': '<span class="bg-emerald-700 text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase">Apertura</span>',
+        'Regularizacion': '<span class="bg-amber-600 text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase">Regularización PyG</span>',
+        'Cierre': '<span class="bg-rose-700 text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase">Cierre Ejercicio</span>'
+      };
+
       contenedor.innerHTML = asientosOrdenados.map(asiento => {
         const todoPunteado = asiento.apuntes.every(ap => ap.punteado);
+        const badgeTipo = badgesTipoAsiento[asiento.tipoAsiento] || '';
 
         const filasHTML = asiento.apuntes.map((ap, idxApunte) => {
           acumuladoDebe += ap.debe;
           acumuladoHaber += ap.haber;
 
-          // Marca visual al principio de la línea (cerca del código de cuenta) cuando está sin puntear
           const marcaSinPuntear = !ap.punteado
             ? `<span class="inline-flex items-center gap-1 bg-amber-100 text-amber-800 border border-amber-300 text-[10px] font-bold px-1.5 py-0.5 rounded mr-2" title="Partida pendiente de puntear">● Sin puntear</span>`
             : '';
@@ -2121,8 +2694,9 @@
         return `
           <div class="border ${todoPunteado ? 'border-emerald-200' : 'border-slate-200'} rounded-lg overflow-hidden shadow-xs">
             <div class="${todoPunteado ? 'bg-emerald-50/80' : 'bg-slate-100'} px-4 py-2.5 flex flex-wrap justify-between items-center text-xs border-b border-slate-200 gap-2">
-              <div class="flex flex-wrap items-center gap-2.5">
-                ${!todoPunteado ? `<span class="bg-amber-500 text-slate-950 text-[10px] font-extrabold px-2 py-0.5 rounded uppercase" title="Tiene partidas sin puntear">! Pendiente</span>` : `<span class="bg-emerald-600 text-white text-[10px] font-bold px-2 py-0.5 rounded">✓ Punteado</span>`}
+              <div class="flex flex-wrap items-center gap-2">
+                ${badgeTipo}
+                ${!todoPunteado ? `<span class="bg-amber-500 text-slate-950 text-[10px] font-extrabold px-2 py-0.5 rounded uppercase">! Pendiente</span>` : `<span class="bg-emerald-600 text-white text-[10px] font-bold px-2 py-0.5 rounded">✓ Punteado</span>`}
                 <span class="bg-slate-900 text-white font-bold px-2.5 py-0.5 rounded">Asiento #${asiento.numero}</span>
                 <span class="font-semibold text-slate-700 mono-num">${asiento.fecha}</span>
                 <span class="text-slate-900 font-bold">${asiento.concepto}</span>
@@ -2145,9 +2719,10 @@
     }
 
     function exportarDiarioExcel() {
-      if (asientos.length === 0) return alert('No hay asientos en el Libro Diario para exportar.');
+      const asientosEj = obtenerAsientosEjercicioActivo();
+      if (asientosEj.length === 0) return alert(`No hay asientos en el ejercicio ${ejercicioActivo} para exportar.`);
       const filas = [];
-      const ordenados = [...asientos].sort((a, b) => a.fecha.localeCompare(b.fecha) || a.numero - b.numero);
+      const ordenados = [...asientosEj].sort((a, b) => a.fecha.localeCompare(b.fecha) || a.numero - b.numero);
       ordenados.forEach(a => {
         a.apuntes.forEach(ap => {
           filas.push({
@@ -2166,8 +2741,8 @@
 
       const ws = XLSX.utils.json_to_sheet(filas);
       const wb = XLSX.utils.book_new();
-      XLSX.utils.book_append_sheet(wb, ws, 'Hoja1');
-      XLSX.writeFile(wb, `Libro_Diario_CiRcA_${new Date().toISOString().slice(0, 10)}.xlsx`);
+      XLSX.utils.book_append_sheet(wb, ws, `Diario_${ejercicioActivo}`);
+      XLSX.writeFile(wb, `Libro_Diario_${ejercicioActivo}_CiRcA.xlsx`);
     }
 
     function parsearImporteExcel(valor) {
@@ -2189,10 +2764,8 @@
     }
 
     function convertirFechaExcel(valor) {
-      if (!valor) return new Date().toISOString().slice(0, 10);
-      if (valor instanceof Date && !isNaN(valor)) {
-        return valor.toISOString().slice(0, 10);
-      }
+      if (!valor) return `${ejercicioActivo}-01-01`;
+      if (valor instanceof Date && !isNaN(valor)) return valor.toISOString().slice(0, 10);
       if (typeof valor === 'number') {
         const d = new Date(Math.round((valor - 25569) * 86400 * 1000));
         return d.toISOString().slice(0, 10);
@@ -2201,7 +2774,7 @@
       if (/^\d{4}-\d{2}-\d{2}/.test(str)) return str.slice(0, 10);
       const m = str.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
       if (m) return `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
-      return new Date().toISOString().slice(0, 10);
+      return `${ejercicioActivo}-01-01`;
     }
 
     function importarDiarioExcel(event) {
@@ -2240,7 +2813,7 @@
 
           const gruposAsientos = {};
           let ultimoNumAsiento = null;
-          let ultimaFecha = new Date().toISOString().slice(0, 10);
+          let ultimaFecha = `${ejercicioActivo}-01-01`;
           let cuentasNuevasCreadas = 0;
 
           for (let i = 1; i < matrix.length; i++) {
@@ -2284,6 +2857,7 @@
               gruposAsientos[claveGrupo] = {
                 numeroOriginal: parseInt(ultimoNumAsiento) || 1,
                 fecha: ultimaFecha,
+                ejercicio: parseInt(ultimaFecha.slice(0, 4)) || ejercicioActivo,
                 conceptoPrincipal: conceptoLinea || `Asiento ${ultimoNumAsiento}`,
                 referencia: referenciaLinea,
                 apuntes: []
@@ -2304,22 +2878,28 @@
             });
           }
 
-          if (cuentasNuevasCreadas > 0) {
-            localStorage.setItem(STORAGE_CUENTAS, JSON.stringify(cuentas));
-          }
+          if (cuentasNuevasCreadas > 0) localStorage.setItem(STORAGE_CUENTAS, JSON.stringify(cuentas));
 
           const listaGrupos = Object.values(gruposAsientos);
           let importados = 0;
           const erroresDetalle = [];
+          const aniosAfectados = new Set();
 
           listaGrupos.forEach((g, idx) => {
             const sD = Math.round(g.apuntes.reduce((acc, x) => acc + x.debe, 0) * 100) / 100;
             const sH = Math.round(g.apuntes.reduce((acc, x) => acc + x.haber, 0) * 100) / 100;
 
             if (g.apuntes.length >= 2 && Math.abs(sD - sH) < 0.02) {
+              if (!ejercicios.some(e => e.anio === g.ejercicio)) {
+                ejercicios.push({ anio: g.ejercicio, estado: 'Abierto', fechaCierre: '' });
+              }
+              aniosAfectados.add(g.ejercicio);
+
               asientos.push({
                 id: Date.now() + idx,
+                ejercicio: g.ejercicio,
                 numero: g.numeroOriginal,
+                tipoAsiento: 'Normal',
                 fecha: g.fecha,
                 concepto: g.conceptoPrincipal,
                 referencia: g.referencia,
@@ -2331,9 +2911,15 @@
             }
           });
 
-          asientos.sort((a, b) => a.fecha.localeCompare(b.fecha) || a.numero - b.numero || a.id - b.id);
-          asientos.forEach((a, index) => { a.numero = index + 1; });
+          // Renumerar por separado cada ejercicio afectado
+          aniosAfectados.forEach(anio => {
+            const delAnio = asientos.filter(a => a.ejercicio === anio);
+            delAnio.sort((a, b) => a.fecha.localeCompare(b.fecha) || a.numero - b.numero || a.id - b.id);
+            delAnio.forEach((a, index) => { a.numero = index + 1; });
+          });
 
+          ejercicios.sort((a, b) => a.anio - b.anio);
+          localStorage.setItem(STORAGE_EJERCICIOS, JSON.stringify(ejercicios));
           localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
           refrescarTodasLasVistas();
 
@@ -2341,7 +2927,7 @@
             await subirDatosAGitHub(`Importación Excel Diario (${importados} asientos)`);
           }
 
-          let resumen = `✓ Importación completada con éxito:\n• ${importados} asientos cuadrados importados y renumerados.\n• ${cuentasNuevasCreadas} subcuentas nuevas de 8 dígitos registradas en el PGC.`;
+          let resumen = `✓ Importación completada:\n• ${importados} asientos cuadrados importados en sus respectivos ejercicios.\n• ${cuentasNuevasCreadas} subcuentas nuevas de 8 dígitos registradas en el PGC.`;
           if (erroresDetalle.length > 0) {
             resumen += `\n\n⚠️ Se omitieron ${erroresDetalle.length} asientos por estar descuadrados:\n` + erroresDetalle.slice(0, 10).join('\n');
           }
@@ -2505,7 +3091,7 @@
           localStorage.setItem(STORAGE_CUENTAS, JSON.stringify(cuentas));
           refrescarTodasLasVistas();
           if (ghConfig && ghConfig.token && ghConfig.autoSync) await subirDatosAGitHub(`Importación Plan de Cuentas (${agregadas} nuevas)`);
-          alert(`✓ Plan de Cuentas actualizado: ${agregadas} cuentas nuevas y ${actualizadas} actualizadas (formato 8 dígitos).`);
+          alert(`✓ Plan de Cuentas actualizado: ${agregadas} cuentas nuevas y ${actualizadas} actualizadas.`);
         } catch (err) {
           alert('Error al leer Excel de cuentas: ' + err.message);
         }
@@ -2741,7 +3327,7 @@
               refFacturaCompra,
               descripcion,
               estado,
-              fechaCompra: idxExistente !== -1 ? inventario[idxExistente].fechaCompra : new Date().toISOString().slice(0, 10),
+              fechaCompra: idxExistente !== -1 ? inventario[idxExistente].fechaCompra : `${ejercicioActivo}-01-01`,
               precioVentaReal: idxExistente !== -1 ? inventario[idxExistente].precioVentaReal : 0,
               fechaVenta: idxExistente !== -1 ? inventario[idxExistente].fechaVenta : ''
             };
@@ -2941,10 +3527,10 @@
       calcularPreviewGasto();
     }
 
-    // ================= FACTURACIÓN (FV / FC / FR / FA) =================
+    // ================= FACTURACIÓN (FV / FC / FR / FA) POR EJERCICIO =================
 
     function obtenerSiguienteNumeroDocumento(serie, fechaStr) {
-      const anio = fechaStr ? parseInt(fechaStr.slice(0, 4)) : new Date().getFullYear();
+      const anio = fechaStr ? parseInt(fechaStr.slice(0, 4)) : ejercicioActivo;
       const docsSerieAnio = documentos.filter(d => d.serie === serie && d.ejercicio === anio);
       const maxSecuencia = docsSerieAnio.length > 0 ? Math.max(...docsSerieAnio.map(d => d.secuencia || 0)) : 0;
       const siguienteSecuencia = maxSecuencia + 1;
@@ -2959,7 +3545,7 @@
     function actualizarPreviewNumeracionFactura() {
       const editId = document.getElementById('fact-editando-id').value;
       const serie = document.getElementById('fact-serie').value;
-      const fecha = document.getElementById('fact-fecha').value;
+      const fecha = document.getElementById('fact-fecha').value || `${ejercicioActivo}-01-01`;
 
       if (!editId) {
         const { codigoFormateado } = obtenerSiguienteNumeroDocumento(serie, fecha);
@@ -3117,9 +3703,18 @@
     }
 
     function emitirYContabilizarDocumento() {
+      if (obtenerObjEjercicioActivo().estado === 'Cerrado') {
+        return alert(`⚠️ El ejercicio ${ejercicioActivo} está CERRADO. Reábrelo primero desde "📅 Cierre / Apertura".`);
+      }
+
       const editandoId = parseInt(document.getElementById('fact-editando-id').value) || null;
       const serie = document.getElementById('fact-serie').value;
-      const fecha = document.getElementById('fact-fecha').value || new Date().toISOString().slice(0, 10);
+      const fecha = document.getElementById('fact-fecha').value || `${ejercicioActivo}-01-01`;
+      const anioFecha = parseInt(fecha.slice(0, 4));
+
+      if (anioFecha !== ejercicioActivo) {
+        return alert(`La fecha (${fecha}) pertenece al año ${anioFecha}, pero tienes activo el Ejercicio ${ejercicioActivo}.`);
+      }
 
       let anio, secuencia, codigoFormateado, docExistente = null;
       if (editandoId) {
@@ -3205,12 +3800,13 @@
         asientoId = docExistente.asientoIdVinculado;
         const idxAsiento = asientos.findIndex(a => a.id === asientoId);
         if (idxAsiento !== -1) {
-          asientos[idxAsiento] = { ...asientos[idxAsiento], fecha, concepto: conceptoAsientoDiario, referencia: codigoFormateado, apuntes: apuntesFormateados };
+          asientos[idxAsiento] = { ...asientos[idxAsiento], ejercicio: anio, fecha, concepto: conceptoAsientoDiario, referencia: codigoFormateado, apuntes: apuntesFormateados };
         }
       } else {
-        const proximoNumeroAsiento = asientos.length > 0 ? Math.max(...asientos.map(a => a.numero)) + 1 : 1;
+        const asientosEj = obtenerAsientosEjercicioActivo();
+        const proximoNumeroAsiento = asientosEj.length > 0 ? Math.max(...asientosEj.map(a => a.numero)) + 1 : 1;
         asientoId = Date.now();
-        asientos.push({ id: asientoId, numero: proximoNumeroAsiento, fecha, concepto: conceptoAsientoDiario, referencia: codigoFormateado, apuntes: apuntesFormateados });
+        asientos.push({ id: asientoId, ejercicio: anio, numero: proximoNumeroAsiento, tipoAsiento: 'Normal', fecha, concepto: conceptoAsientoDiario, referencia: codigoFormateado, apuntes: apuntesFormateados });
       }
 
       const objDoc = {
@@ -3258,11 +3854,12 @@
       const filtroSerie = document.getElementById('filtro-serie-tabla').value || 'TODAS';
       const tbody = document.getElementById('tabla-documentos-facturacion');
 
-      const docsFiltrados = (filtroSerie === 'TODAS' ? documentos : documentos.filter(d => d.serie === filtroSerie))
+      const docsEj = obtenerDocumentosEjercicioActivo();
+      const docsFiltrados = (filtroSerie === 'TODAS' ? docsEj : docsEj.filter(d => d.serie === filtroSerie))
         .slice().sort((a, b) => b.id - a.id);
 
       if (docsFiltrados.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="8" class="py-8 text-center text-slate-400">No hay documentos emitidos en esta serie.</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="8" class="py-8 text-center text-slate-400">No hay documentos emitidos en el ejercicio ${ejercicioActivo}.</td></tr>`;
         return;
       }
 
@@ -3488,7 +4085,7 @@
         if (pieza) {
           pieza.estado = 'Vendido';
           pieza.precioVentaReal = precioVenta;
-          pieza.fechaVenta = document.getElementById('asiento-fecha').value || new Date().toISOString().slice(0, 10);
+          pieza.fechaVenta = document.getElementById('asiento-fecha').value || `${ejercicioActivo}-01-01`;
           localStorage.setItem(STORAGE_INVENTARIO, JSON.stringify(inventario));
         }
       }
@@ -3528,7 +4125,7 @@
           coste: importe,
           pvpEstimado: Math.round(importe * 2.2 * 100) / 100,
           estado: 'En Stock',
-          fechaCompra: document.getElementById('asiento-fecha').value || new Date().toISOString().slice(0, 10)
+          fechaCompra: document.getElementById('asiento-fecha').value || `${ejercicioActivo}-01-01`
         });
         localStorage.setItem(STORAGE_INVENTARIO, JSON.stringify(inventario));
       }
@@ -3599,7 +4196,7 @@
       if (guardarDirecto) guardarAsiento();
     }
 
-    // ================= LIBRO MAYOR CON CASILLAS DE PUNTEO SINCRONIZADAS =================
+    // ================= LIBRO MAYOR, PYG Y BALANCE (AISLADOS POR EJERCICIO) =================
 
     function actualizarSelectorFiltroMayor() {
       const select = document.getElementById('filtro-mayor-cuenta');
@@ -3624,14 +4221,20 @@
       document.getElementById('contenedor-fichas-mayor').scrollIntoView({ behavior: 'smooth' });
     }
 
-    function calcularDatosMayorPorFechas(desde = '', hasta = '') {
+    // Calcula el Mayor únicamente para el ejercicio indicado
+    // excluirCierreYReg = true sirve para obtener la foto de PyG y Balance antes de dejar todo a cero en el asiento de cierre
+    function calcularDatosMayorPorFechas(desde = '', hasta = '', anioObjetivo = ejercicioActivo, excluirCierreYReg = false) {
       const mapaMayor = {};
       cuentas.forEach(c => {
         mapaMayor[c.codigo] = { codigo: c.codigo, nombre: c.nombre, tipo: c.tipo, sumaDebe: 0, sumaHaber: 0, saldoNeto: 0, saldoDeudor: 0, saldoAcreedor: 0, movimientos: [] };
       });
 
-      const asientosOrdenados = [...asientos].sort((a, b) => a.fecha.localeCompare(b.fecha) || a.numero - b.numero);
+      const asientosOrdenados = asientos
+        .filter(a => a.ejercicio === anioObjetivo)
+        .sort((a, b) => a.fecha.localeCompare(b.fecha) || a.numero - b.numero);
+
       asientosOrdenados.forEach(asiento => {
+        if (excluirCierreYReg && (asiento.tipoAsiento === 'Regularizacion' || asiento.tipoAsiento === 'Cierre')) return;
         if (desde && asiento.fecha < desde) return;
         if (hasta && asiento.fecha > hasta) return;
 
@@ -3666,7 +4269,7 @@
     }
 
     function calcularDatosMayor() {
-      return calcularDatosMayorPorFechas(document.getElementById('filtro-mayor-desde').value, document.getElementById('filtro-mayor-hasta').value);
+      return calcularDatosMayorPorFechas(document.getElementById('filtro-mayor-desde').value, document.getElementById('filtro-mayor-hasta').value, ejercicioActivo, false);
     }
 
     function generarAsientoLiquidacionIVA() {
@@ -3677,7 +4280,7 @@
       const s472_ISP = m['47200321'] ? m['47200321'].saldoDeudor : 0;
 
       if (s477_1 === 0 && s477_ISP === 0 && s472_21 === 0 && s472_ISP === 0) {
-        return alert('Las cuentas de IVA ya están saldadas.');
+        return alert(`Las cuentas de IVA ya están saldadas en el ejercicio ${ejercicioActivo}.`);
       }
 
       const lineas = [];
@@ -3691,7 +4294,7 @@
       else if (diferencia < 0) lineas.push({ cuenta: '47000001', debe: Math.abs(diferencia), haber: 0 });
 
       cambiarTab('diario');
-      aplicarAsientoDesdeAsistente('Liquidación Trimestral IVA (Modelo 303)', 'Mod. 303', lineas, false);
+      aplicarAsientoDesdeAsistente(`Liquidación Trimestral IVA (${ejercicioActivo})`, 'Mod. 303', lineas, false);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -3727,7 +4330,7 @@
       const tfootSumas = document.getElementById('pie-sumas-saldos');
 
       if (cuentasConMovimientos.length === 0) {
-        tbodySumas.innerHTML = `<tr><td colspan="7" class="py-8 text-center text-slate-400">No hay movimientos contabilizados.</td></tr>`;
+        tbodySumas.innerHTML = `<tr><td colspan="7" class="py-8 text-center text-slate-400">No hay movimientos contabilizados en el ejercicio ${ejercicioActivo}.</td></tr>`;
         tfootSumas.innerHTML = '';
       } else {
         let tDebe = 0, tHaber = 0, tDeudor = 0, tAcreedor = 0;
@@ -3748,7 +4351,7 @@
 
         tfootSumas.innerHTML = `
           <tr>
-            <td colspan="3" class="py-3 px-3 text-right uppercase text-slate-600">Totales de Comprobación:</td>
+            <td colspan="3" class="py-3 px-3 text-right uppercase text-slate-600">Totales de Comprobación (${ejercicioActivo}):</td>
             <td class="py-3 px-3 text-right mono-num">${formatearMoneda(tDebe)}</td>
             <td class="py-3 px-3 text-right mono-num border-r border-slate-300">${formatearMoneda(tHaber)}</td>
             <td class="py-3 px-3 text-right mono-num text-blue-900 bg-blue-100/50">${formatearMoneda(tDeudor)}</td>
@@ -3789,7 +4392,7 @@
               <td class="py-2 px-3 text-right mono-num">${mov.haber > 0 ? formatearMoneda(mov.haber) : '-'}</td>
               <td class="py-2 px-3 text-right mono-num font-bold bg-slate-50/70">${formatearMoneda(Math.abs(mov.saldoAcumulado))}</td>
               <td class="py-2 px-3 text-center w-24 no-print">
-                <label class="inline-flex items-center justify-center gap-1 cursor-pointer select-none" title="${mov.punteado ? 'Punteado (clic para desmarcar)' : 'Marcar como punteado'}">
+                <label class="inline-flex items-center justify-center gap-1 cursor-pointer select-none">
                   <input type="checkbox" ${mov.punteado ? 'checked' : ''} onchange="alternarPunteoApunte(${mov.asientoId}, ${mov.indiceApunte}, this.checked)" class="w-4 h-4 accent-emerald-600 rounded cursor-pointer">
                   <span class="text-[10px] font-semibold ${mov.punteado ? 'text-emerald-700' : 'text-slate-400'}">${mov.punteado ? 'OK' : ''}</span>
                 </label>
@@ -3834,6 +4437,7 @@
       const activas = Object.values(calcularDatosMayor()).filter(c => c.movimientos.length > 0);
       if (activas.length === 0) return alert('Sin datos para exportar.');
       const filas = activas.map(c => ({
+        'EJERCICIO': ejercicioActivo,
         'CUENTA_8D': c.codigo,
         'SUBCUENTA': c.nombre,
         'MASA': c.tipo,
@@ -3844,12 +4448,13 @@
       }));
       const ws = XLSX.utils.json_to_sheet(filas);
       const wb = XLSX.utils.book_new();
-      XLSX.utils.book_append_sheet(wb, ws, 'Sumas_y_Saldos');
-      XLSX.writeFile(wb, `Sumas_y_Saldos_CiRcA_${new Date().toISOString().slice(0,10)}.xlsx`);
+      XLSX.utils.book_append_sheet(wb, ws, `Sumas_Saldos_${ejercicioActivo}`);
+      XLSX.writeFile(wb, `Sumas_y_Saldos_${ejercicioActivo}_CiRcA.xlsx`);
     }
 
-    function calcularDatosPyGPorFechas(desde = '', hasta = '', tasaImpuesto = 0) {
-      const mapaMayor = calcularDatosMayorPorFechas(desde, hasta);
+    // PyG se calcula siempre excluyendo el asiento de Regularización/Cierre para mostrar los ingresos y gastos reales del ejercicio
+    function calcularDatosPyGPorFechas(desde = '', hasta = '', tasaImpuesto = 0, anioObjetivo = ejercicioActivo) {
+      const mapaMayor = calcularDatosMayorPorFechas(desde, hasta, anioObjetivo, true);
       const cuentasCifraNegocios = [], cuentasOtrosIngresos = [], cuentasAprovisionamientos = [], cuentasGastosOperativos = [];
       let totalCifraNegocios = 0, totalOtrosIngresos = 0, totalAprovisionamientos = 0, totalGastosOperativos = 0;
 
@@ -3879,7 +4484,7 @@
     }
 
     function calcularDatosPyG() {
-      return calcularDatosPyGPorFechas(document.getElementById('pyg-desde').value, document.getElementById('pyg-hasta').value, parseFloat(document.getElementById('pyg-tasa-impuesto').value) || 0);
+      return calcularDatosPyGPorFechas(document.getElementById('pyg-desde').value, document.getElementById('pyg-hasta').value, parseFloat(document.getElementById('pyg-tasa-impuesto').value) || 0, ejercicioActivo);
     }
 
     function formatearPorcentajePyG(valor, baseVentas) {
@@ -3898,6 +4503,18 @@
       document.getElementById('kpi-pyg-resultado-neto').textContent = formatearMoneda(datos.resultadoEjercicio129);
       document.getElementById('kpi-pyg-rentabilidad').textContent = `Rentabilidad neta: ${formatearPorcentajePyG(datos.resultadoEjercicio129, baseRef)}`;
 
+      const badgePyG = document.getElementById('badge-pyg-estado');
+      if (datos.resultadoEjercicio129 > 0) {
+        badgePyG.textContent = `Beneficio: ${formatearMoneda(datos.resultadoEjercicio129)}`;
+        badgePyG.className = 'text-xs px-3 py-1 rounded-full bg-emerald-500 text-slate-950 font-bold';
+      } else if (datos.resultadoEjercicio129 < 0) {
+        badgePyG.textContent = `Pérdida: ${formatearMoneda(datos.resultadoEjercicio129)}`;
+        badgePyG.className = 'text-xs px-3 py-1 rounded-full bg-rose-500 text-white font-bold';
+      } else {
+        badgePyG.textContent = 'Sin resultado';
+        badgePyG.className = 'text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-300 font-bold';
+      }
+
       const renderSub = (lista, esGasto = false) => lista.map(c => {
         const val = esGasto ? -c.importePyG : c.importePyG;
         return `<tr class="text-xs"><td class="py-2 pl-10 pr-6"><span class="font-bold mono-num mr-2">${c.codigo}</span>${c.nombre}</td><td class="py-2 px-6 text-right mono-num">${formatearPorcentajePyG(val, baseRef)}</td><td class="py-2 px-6 text-right mono-num font-medium">${formatearMoneda(val)}</td></tr>`;
@@ -3912,32 +4529,32 @@
         <tr class="bg-slate-50 font-bold"><td class="py-3 px-6">7. Otros gastos de explotación</td><td class="py-3 px-6 text-right mono-num">${formatearPorcentajePyG(-datos.totalGastosOperativos, baseRef)}</td><td class="py-3 px-6 text-right mono-num text-rose-700">${formatearMoneda(-datos.totalGastosOperativos)}</td></tr>
         ${renderSub(datos.cuentasGastosOperativos, true)}
         <tr class="bg-slate-100 font-bold"><td class="py-3.5 px-6">A) RESULTADO DE EXPLOTACIÓN (EBITDA)</td><td class="py-3.5 px-6 text-right mono-num">${formatearPorcentajePyG(datos.resultadoExplotacion, baseRef)}</td><td class="py-3.5 px-6 text-right mono-num">${formatearMoneda(datos.resultadoExplotacion)}</td></tr>
-        <tr class="bg-slate-900 text-white font-bold"><td class="py-4 px-6">D) RESULTADO DEL EJERCICIO (12900000)</td><td class="py-4 px-6 text-right mono-num text-amber-400">${formatearPorcentajePyG(datos.resultadoEjercicio129, baseRef)}</td><td class="py-4 px-6 text-right mono-num">${formatearMoneda(datos.resultadoEjercicio129)}</td></tr>
+        <tr class="bg-slate-900 text-white font-bold"><td class="py-4 px-6">D) RESULTADO DEL EJERCICIO ${ejercicioActivo} (12900000)</td><td class="py-4 px-6 text-right mono-num text-amber-400">${formatearPorcentajePyG(datos.resultadoEjercicio129, baseRef)}</td><td class="py-4 px-6 text-right mono-num">${formatearMoneda(datos.resultadoEjercicio129)}</td></tr>
       `;
     }
 
     function exportarPyGExcel() {
       const d = calcularDatosPyG();
       const filas = [
-        { 'EPIGRAFE_PGC': '1. Importe neto de la cifra de negocios', 'IMPORTE_EUR': d.totalCifraNegocios },
-        { 'EPIGRAFE_PGC': '4. Aprovisionamientos', 'IMPORTE_EUR': -d.totalAprovisionamientos },
-        { 'EPIGRAFE_PGC': 'MARGEN BRUTO COMERCIAL', 'IMPORTE_EUR': d.margenBrutoComercial },
-        { 'EPIGRAFE_PGC': '5. Otros ingresos de explotación', 'IMPORTE_EUR': d.totalOtrosIngresos },
-        { 'EPIGRAFE_PGC': '7. Otros gastos de explotación', 'IMPORTE_EUR': -d.totalGastosOperativos },
-        { 'EPIGRAFE_PGC': 'A) RESULTADO DE EXPLOTACIÓN', 'IMPORTE_EUR': d.resultadoExplotacion },
-        { 'EPIGRAFE_PGC': `Impuesto Sociedades (${d.tasaImpuesto}%)`, 'IMPORTE_EUR': -d.impuestoSociedades },
-        { 'EPIGRAFE_PGC': 'D) RESULTADO DEL EJERCICIO (12900000)', 'IMPORTE_EUR': d.resultadoEjercicio129 }
+        { 'EJERCICIO': ejercicioActivo, 'EPIGRAFE_PGC': '1. Importe neto de la cifra de negocios', 'IMPORTE_EUR': d.totalCifraNegocios },
+        { 'EJERCICIO': ejercicioActivo, 'EPIGRAFE_PGC': '4. Aprovisionamientos', 'IMPORTE_EUR': -d.totalAprovisionamientos },
+        { 'EJERCICIO': ejercicioActivo, 'EPIGRAFE_PGC': 'MARGEN BRUTO COMERCIAL', 'IMPORTE_EUR': d.margenBrutoComercial },
+        { 'EJERCICIO': ejercicioActivo, 'EPIGRAFE_PGC': '5. Otros ingresos de explotación', 'IMPORTE_EUR': d.totalOtrosIngresos },
+        { 'EJERCICIO': ejercicioActivo, 'EPIGRAFE_PGC': '7. Otros gastos de explotación', 'IMPORTE_EUR': -d.totalGastosOperativos },
+        { 'EJERCICIO': ejercicioActivo, 'EPIGRAFE_PGC': 'A) RESULTADO DE EXPLOTACIÓN', 'IMPORTE_EUR': d.resultadoExplotacion },
+        { 'EJERCICIO': ejercicioActivo, 'EPIGRAFE_PGC': `Impuesto Sociedades (${d.tasaImpuesto}%)`, 'IMPORTE_EUR': -d.impuestoSociedades },
+        { 'EJERCICIO': ejercicioActivo, 'EPIGRAFE_PGC': 'D) RESULTADO DEL EJERCICIO (12900000)', 'IMPORTE_EUR': d.resultadoEjercicio129 }
       ];
       const ws = XLSX.utils.json_to_sheet(filas);
       const wb = XLSX.utils.book_new();
-      XLSX.utils.book_append_sheet(wb, ws, 'Perdidas_y_Ganancias');
-      XLSX.writeFile(wb, `PyG_CiRcA_${new Date().toISOString().slice(0,10)}.xlsx`);
+      XLSX.utils.book_append_sheet(wb, ws, `PyG_${ejercicioActivo}`);
+      XLSX.writeFile(wb, `PyG_${ejercicioActivo}_CiRcA.xlsx`);
     }
 
     function calcularDatosBalance() {
       const fechaCorte = document.getElementById('balance-fecha-corte').value || '';
-      const mapaMayor = calcularDatosMayorPorFechas('', fechaCorte);
-      const datosPyG = calcularDatosPyGPorFechas('', fechaCorte, 0);
+      const mapaMayor = calcularDatosMayorPorFechas('', fechaCorte, ejercicioActivo, true);
+      const datosPyG = calcularDatosPyGPorFechas('', fechaCorte, 0, ejercicioActivo);
 
       const inmovilizado = [], existencias = [], deudores = [], tesoreria = [], fondosPropios = [], pasivoExigible = [];
       let sumInmovilizado = 0, sumExistencias = 0, sumDeudores = 0, sumTesoreria = 0, sumFondosPropios = 0, sumPasivoExigible = 0;
@@ -3988,33 +4605,33 @@
         ${renderFilas(b.existencias)}
         ${renderFilas(b.deudores)}
         ${renderFilas(b.tesoreria)}
-        <tr class="bg-blue-950 text-white font-bold"><td class="py-3.5 px-4">TOTAL ACTIVO</td><td class="py-3.5 px-4 text-right mono-num text-blue-300">${formatearMoneda(b.totalActivo)}</td></tr>
+        <tr class="bg-blue-950 text-white font-bold"><td class="py-3.5 px-4">TOTAL ACTIVO (${ejercicioActivo})</td><td class="py-3.5 px-4 text-right mono-num text-blue-300">${formatearMoneda(b.totalActivo)}</td></tr>
       `;
 
       document.getElementById('tabla-balance-pn-pasivo').innerHTML = `
         <tr class="bg-slate-100 font-bold"><td class="py-3 px-4">A) PATRIMONIO NETO</td><td class="py-3 px-4 text-right mono-num">${formatearMoneda(b.sumFondosPropios)}</td></tr>
         ${renderFilas(b.fondosPropios)}
-        <tr class="bg-amber-50 font-semibold"><td class="py-2.5 pl-8 pr-4"><span class="font-bold mono-num mr-1.5">12900000</span>Resultado del ejercicio en curso</td><td class="py-2.5 px-4 text-right mono-num font-bold">${formatearMoneda(b.resultadoVivo129)}</td></tr>
+        <tr class="bg-amber-50 font-semibold"><td class="py-2.5 pl-8 pr-4"><span class="font-bold mono-num mr-1.5">12900000</span>Resultado del ejercicio ${ejercicioActivo}</td><td class="py-2.5 px-4 text-right mono-num font-bold">${formatearMoneda(b.resultadoVivo129)}</td></tr>
         <tr class="bg-slate-100 font-bold"><td class="py-3 px-4">B) PASIVO EXIGIBLE</td><td class="py-3 px-4 text-right mono-num">${formatearMoneda(b.sumPasivoExigible)}</td></tr>
         ${renderFilas(b.pasivoExigible)}
-        <tr class="bg-slate-900 text-white font-bold"><td class="py-3.5 px-4">TOTAL PATRIMONIO NETO Y PASIVO</td><td class="py-3.5 px-4 text-right mono-num text-amber-400">${formatearMoneda(b.totalPatrimonioYPasivo)}</td></tr>
+        <tr class="bg-slate-900 text-white font-bold"><td class="py-3.5 px-4">TOTAL PATRIMONIO NETO Y PASIVO (${ejercicioActivo})</td><td class="py-3.5 px-4 text-right mono-num text-amber-400">${formatearMoneda(b.totalPatrimonioYPasivo)}</td></tr>
       `;
     }
 
     function exportarBalanceExcel() {
       const b = calcularDatosBalance();
       const filas = [
-        { 'MASA_PATRIMONIAL': 'A) ACTIVO NO CORRIENTE', 'IMPORTE_EUR': b.sumInmovilizado },
-        { 'MASA_PATRIMONIAL': 'B) ACTIVO CORRIENTE', 'IMPORTE_EUR': b.totalActivoCorriente },
-        { 'MASA_PATRIMONIAL': 'TOTAL ACTIVO', 'IMPORTE_EUR': b.totalActivo },
-        { 'MASA_PATRIMONIAL': 'A) PATRIMONIO NETO', 'IMPORTE_EUR': b.sumFondosPropios },
-        { 'MASA_PATRIMONIAL': 'B) PASIVO EXIGIBLE', 'IMPORTE_EUR': b.sumPasivoExigible },
-        { 'MASA_PATRIMONIAL': 'TOTAL PATRIMONIO NETO Y PASIVO', 'IMPORTE_EUR': b.totalPatrimonioYPasivo }
+        { 'EJERCICIO': ejercicioActivo, 'MASA_PATRIMONIAL': 'A) ACTIVO NO CORRIENTE', 'IMPORTE_EUR': b.sumInmovilizado },
+        { 'EJERCICIO': ejercicioActivo, 'MASA_PATRIMONIAL': 'B) ACTIVO CORRIENTE', 'IMPORTE_EUR': b.totalActivoCorriente },
+        { 'EJERCICIO': ejercicioActivo, 'MASA_PATRIMONIAL': 'TOTAL ACTIVO', 'IMPORTE_EUR': b.totalActivo },
+        { 'EJERCICIO': ejercicioActivo, 'MASA_PATRIMONIAL': 'A) PATRIMONIO NETO', 'IMPORTE_EUR': b.sumFondosPropios },
+        { 'EJERCICIO': ejercicioActivo, 'MASA_PATRIMONIAL': 'B) PASIVO EXIGIBLE', 'IMPORTE_EUR': b.sumPasivoExigible },
+        { 'EJERCICIO': ejercicioActivo, 'MASA_PATRIMONIAL': 'TOTAL PATRIMONIO NETO Y PASIVO', 'IMPORTE_EUR': b.totalPatrimonioYPasivo }
       ];
       const ws = XLSX.utils.json_to_sheet(filas);
       const wb = XLSX.utils.book_new();
-      XLSX.utils.book_append_sheet(wb, ws, 'Balance_Situacion');
-      XLSX.writeFile(wb, `Balance_Situacion_CiRcA_${new Date().toISOString().slice(0,10)}.xlsx`);
+      XLSX.utils.book_append_sheet(wb, ws, `Balance_${ejercicioActivo}`);
+      XLSX.writeFile(wb, `Balance_Situacion_${ejercicioActivo}_CiRcA.xlsx`);
     }
 
     function formatearMoneda(valor) {
@@ -4022,7 +4639,7 @@
     }
 
     function exportarBackupJSON() {
-      const data = { empresa: 'Ágata Michi, S.L.U. (ESB24796625) - CiRcA by R.B.', fechaExportacion: new Date().toISOString(), cuentas, asientos, terceros, inventario, documentos };
+      const data = { empresa: 'Ágata Michi, S.L.U. (ESB24796625) - CiRcA by R.B.', fechaExportacion: new Date().toISOString(), ejercicios, cuentas, asientos, terceros, inventario, documentos };
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
       a.download = `backup_erp_circa_${new Date().toISOString().slice(0,10)}.json`;
@@ -4036,18 +4653,28 @@
       reader.onload = async (e) => {
         try {
           const c = JSON.parse(e.target.result);
+          if (Array.isArray(c.ejercicios)) ejercicios = c.ejercicios;
           if (Array.isArray(c.cuentas)) cuentas = c.cuentas.map(x => ({ ...x, codigo: normalizarCodigo8Digitos(x.codigo) }));
-          if (Array.isArray(c.asientos)) asientos = c.asientos;
+          if (Array.isArray(c.asientos)) {
+            asientos = c.asientos.map(a => ({
+              ...a,
+              ejercicio: a.ejercicio ? parseInt(a.ejercicio) : (a.fecha ? parseInt(a.fecha.slice(0, 4)) : 2026),
+              tipoAsiento: a.tipoAsiento || 'Normal',
+              apuntes: (a.apuntes || []).map(ap => ({ ...ap, punteado: Boolean(ap.punteado) }))
+            }));
+          }
           if (Array.isArray(c.terceros)) terceros = c.terceros;
           if (Array.isArray(c.inventario)) inventario = c.inventario;
           if (Array.isArray(c.documentos)) documentos = c.documentos;
+
+          localStorage.setItem(STORAGE_EJERCICIOS, JSON.stringify(ejercicios));
           localStorage.setItem(STORAGE_CUENTAS, JSON.stringify(cuentas));
           localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
           localStorage.setItem(STORAGE_TERCEROS, JSON.stringify(terceros));
           localStorage.setItem(STORAGE_INVENTARIO, JSON.stringify(inventario));
           localStorage.setItem(STORAGE_DOCUMENTOS, JSON.stringify(documentos));
           refrescarTodasLasVistas();
-          if (ghConfig && ghConfig.token && ghConfig.autoSync) await subirDatosAGitHub('Restauración Backup JSON');
+          if (ghConfig && ghConfig.token && ghConfig.autoSync) await subirDatosAGitHub('Restauración Backup JSON Multi-Ejercicio');
           alert('✓ Copia de seguridad restaurada.');
         } catch (err) { alert('Archivo JSON inválido.'); }
       };
