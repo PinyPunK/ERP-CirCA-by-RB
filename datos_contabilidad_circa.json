@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:12:18.137Z",
+  "ultimaModificacion": "2026-12-01T00:12:50.496Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8293,6 +8293,33 @@
           "nombreCuenta": "Hacienda Pública, por Retenciones practicadas, IRPF",
           "debe": 0,
           "haber": 71,
+          "punteado": true
+        }
+      ]
+    },
+    {
+      "id": 1796083967472,
+      "ejercicio": 2025,
+      "numero": 13,
+      "tipoAsiento": "Regularizacion",
+      "fecha": "2025-12-31",
+      "concepto": "Asiento de Regularización de Pérdidas y Ganancias 2025",
+      "referencia": "REG-2025",
+      "apuntes": [
+        {
+          "cuenta": "62300000",
+          "nombreCuenta": "Servicios profesionales",
+          "detalleApunte": "Regularización 62300000",
+          "debe": 0,
+          "haber": 51.27,
+          "punteado": true
+        },
+        {
+          "cuenta": "12900000",
+          "nombreCuenta": "Resultado del Ejercicio",
+          "detalleApunte": "Pérdida del Ejercicio 2025",
+          "debe": 51.27,
+          "haber": 0,
           "punteado": true
         }
       ]
