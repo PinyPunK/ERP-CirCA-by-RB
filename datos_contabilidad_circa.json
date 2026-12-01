@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:27:23.793Z",
+  "ultimaModificacion": "2026-12-01T00:27:34.238Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -347,7 +347,7 @@
     {
       "codigo": "60800000",
       "nombre": "Devolución de mercaderías",
-      "tipo": "Activo"
+      "tipo": "Gasto"
     },
     {
       "codigo": "62300000",
