@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:33:28.151Z",
+  "ultimaModificacion": "2026-12-01T00:33:44.043Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -45,7 +45,7 @@
       "tipo": "Activo"
     },
     {
-      "codigo": "40000001",
+      "codigo": "40300001",
       "nombre": "Proveedores -Rocío Borrell Sanjuán",
       "tipo": "Pasivo"
     },
@@ -737,7 +737,7 @@
           "punteado": true
         },
         {
-          "cuenta": "40000001",
+          "cuenta": "40300001",
           "nombreCuenta": "Proveedores -Rocío Borrell Sanjuán",
           "debe": 0,
           "haber": 15310.36,
@@ -755,7 +755,7 @@
       "referencia": "FC2026/00004",
       "apuntes": [
         {
-          "cuenta": "40000001",
+          "cuenta": "40300001",
           "nombreCuenta": "Proveedores -Rocío Borrell Sanjuán",
           "debe": 15310.36,
           "haber": 0,
