@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:06:28.323Z",
+  "ultimaModificacion": "2026-12-01T00:08:02.667Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8212,6 +8212,31 @@
           "debe": 0,
           "haber": 29.04,
           "punteado": true
+        }
+      ]
+    },
+    {
+      "id": 1796083681950,
+      "ejercicio": 2025,
+      "numero": 10,
+      "tipoAsiento": "Normal",
+      "fecha": "2025-12-31",
+      "concepto": "Regularización",
+      "referencia": "",
+      "apuntes": [
+        {
+          "cuenta": "11300000",
+          "nombreCuenta": "Reservas voluntarias",
+          "debe": 565.14,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "62300000",
+          "nombreCuenta": "Servicios profesionales",
+          "debe": 0,
+          "haber": 565.14,
+          "punteado": false
         }
       ]
     }
