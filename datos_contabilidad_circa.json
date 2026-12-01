@@ -1,11 +1,11 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:12:50.496Z",
+  "ultimaModificacion": "2026-12-01T00:13:03.594Z",
   "ejercicios": [
     {
       "anio": 2025,
-      "estado": "Abierto",
-      "fechaCierre": ""
+      "estado": "Cerrado",
+      "fechaCierre": "2025-12-31"
     },
     {
       "anio": 2026,
@@ -8320,6 +8320,73 @@
           "detalleApunte": "Pérdida del Ejercicio 2025",
           "debe": 51.27,
           "haber": 0,
+          "punteado": true
+        }
+      ]
+    },
+    {
+      "id": 1796083980819,
+      "ejercicio": 2025,
+      "numero": 14,
+      "tipoAsiento": "Cierre",
+      "fecha": "2025-12-31",
+      "concepto": "Asiento de Cierre del Ejercicio 2025",
+      "referencia": "CIERRE-2025",
+      "apuntes": [
+        {
+          "cuenta": "10000000",
+          "nombreCuenta": "Capital Social (Ágata Michi, S.L.U.)",
+          "detalleApunte": "Cierre saldo acreedor 10000000",
+          "debe": 3100,
+          "haber": 0,
+          "punteado": true
+        },
+        {
+          "cuenta": "11300000",
+          "nombreCuenta": "Reservas voluntarias",
+          "detalleApunte": "Cierre saldo deudor 11300000",
+          "debe": 0,
+          "haber": 565.14,
+          "punteado": true
+        },
+        {
+          "cuenta": "12900000",
+          "nombreCuenta": "Resultado del Ejercicio",
+          "detalleApunte": "Cierre saldo deudor 12900000",
+          "debe": 0,
+          "haber": 51.27,
+          "punteado": true
+        },
+        {
+          "cuenta": "47000000",
+          "nombreCuenta": "H.P. Deudora por IVA (A compensar)",
+          "detalleApunte": "Cierre saldo deudor 47000000",
+          "debe": 0,
+          "haber": 104.44,
+          "punteado": true
+        },
+        {
+          "cuenta": "47510000",
+          "nombreCuenta": "Hacienda Pública, por Retenciones practicadas, IRPF",
+          "detalleApunte": "Cierre saldo acreedor 47510000",
+          "debe": 71,
+          "haber": 0,
+          "punteado": true
+        },
+        {
+          "cuenta": "55100000",
+          "nombreCuenta": "Cuenta corriente con socios y administradores",
+          "detalleApunte": "Cierre saldo acreedor 55100000",
+          "debe": 649.85,
+          "haber": 0,
+          "punteado": true
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "detalleApunte": "Cierre saldo deudor 57200001",
+          "debe": 0,
+          "haber": 3100,
           "punteado": true
         }
       ]
