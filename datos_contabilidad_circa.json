@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-11-30T23:58:30.667Z",
+  "ultimaModificacion": "2026-12-01T00:00:52.308Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8083,6 +8083,52 @@
           "nombreCuenta": "Cuenta corriente con socios y administradores",
           "debe": 0,
           "haber": 364.4,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1796083251653,
+      "ejercicio": 2025,
+      "numero": 6,
+      "tipoAsiento": "Normal",
+      "fecha": "2025-12-10",
+      "concepto": "Registro Mercantil de Huesca - Registro Constitución Sociedad",
+      "referencia": "DOC/2025/1696",
+      "apuntes": [
+        {
+          "cuenta": "62300000",
+          "nombreCuenta": "Servicios profesionales",
+          "debe": 134.68,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200021",
+          "nombreCuenta": "H.P. IVA Soportado Deducible Régimen General (21%)",
+          "debe": 28.28,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "62300000",
+          "nombreCuenta": "Servicios profesionales",
+          "debe": 59.11,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47510001",
+          "nombreCuenta": "Retenciones Profesionales",
+          "debe": 0,
+          "haber": 20.2,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000005",
+          "nombreCuenta": "Acreedores - Constitución (Notaría, Registro)",
+          "debe": 0,
+          "haber": 201.87,
           "punteado": false
         }
       ]
