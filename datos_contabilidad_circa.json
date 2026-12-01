@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:14:21.951Z",
+  "ultimaModificacion": "2026-12-01T00:15:00.642Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8343,7 +8343,6 @@
         {
           "cuenta": "10000000",
           "nombreCuenta": "Capital Social (Ágata Michi, S.L.U.)",
-          "detalleApunte": "Apertura saldo inicial 10000000",
           "debe": 0,
           "haber": 3100,
           "punteado": true
@@ -8351,7 +8350,6 @@
         {
           "cuenta": "11300000",
           "nombreCuenta": "Reservas voluntarias",
-          "detalleApunte": "Apertura saldo inicial 11300000",
           "debe": 565.14,
           "haber": 0,
           "punteado": true
@@ -8359,7 +8357,6 @@
         {
           "cuenta": "47000000",
           "nombreCuenta": "H.P. Deudora por IVA (A compensar)",
-          "detalleApunte": "Apertura saldo inicial 47000000",
           "debe": 104.44,
           "haber": 0,
           "punteado": true
@@ -8367,7 +8364,6 @@
         {
           "cuenta": "47510000",
           "nombreCuenta": "Hacienda Pública, por Retenciones practicadas, IRPF",
-          "detalleApunte": "Apertura saldo inicial 47510000",
           "debe": 0,
           "haber": 71,
           "punteado": true
@@ -8375,7 +8371,6 @@
         {
           "cuenta": "55100000",
           "nombreCuenta": "Cuenta corriente con socios y administradores",
-          "detalleApunte": "Apertura saldo inicial 55100000",
           "debe": 0,
           "haber": 649.85,
           "punteado": true
@@ -8383,10 +8378,16 @@
         {
           "cuenta": "57200001",
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
-          "detalleApunte": "Apertura saldo inicial 57200001",
           "debe": 3100,
           "haber": 0,
           "punteado": true
+        },
+        {
+          "cuenta": "12100000",
+          "nombreCuenta": "Resultados negativos de ejercicios anteriores",
+          "debe": 51.27,
+          "haber": 0,
+          "punteado": false
         }
       ]
     }
