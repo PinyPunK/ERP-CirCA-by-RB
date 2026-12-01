@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:23:22.486Z",
+  "ultimaModificacion": "2026-12-01T00:26:26.102Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -292,7 +292,7 @@
     {
       "codigo": "12100001",
       "nombre": "Resultados negativos de ejercicios anteriores (2025)",
-      "tipo": "Activo"
+      "tipo": "Patrimonio Neto"
     },
     {
       "codigo": "40000002",
