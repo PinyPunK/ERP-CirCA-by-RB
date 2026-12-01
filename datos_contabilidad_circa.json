@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:15:07.401Z",
+  "ultimaModificacion": "2026-12-01T00:15:12.132Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -363,7 +363,7 @@
   "asientos": [
     {
       "id": 1795593095986,
-      "numero": 3,
+      "numero": 2,
       "fecha": "2026-01-01",
       "concepto": "Reclasificación contable Resultado ejercicio 2025",
       "referencia": "EJERCICIO 2025",
@@ -388,7 +388,7 @@
     },
     {
       "id": 1795593170508,
-      "numero": 4,
+      "numero": 3,
       "fecha": "2026-01-05",
       "concepto": "Suscripción anual Power Director",
       "referencia": "1581753800175247-4",
@@ -413,7 +413,7 @@
     },
     {
       "id": 1795593553317,
-      "numero": 5,
+      "numero": 4,
       "fecha": "2026-01-07",
       "concepto": "Regularización cuenta Plataforma Etsy Ireland UC antes de la sociedad",
       "referencia": "EJERCICIO 2025",
@@ -438,7 +438,7 @@
     },
     {
       "id": 1795593620064,
-      "numero": 6,
+      "numero": 5,
       "fecha": "2026-01-07",
       "concepto": "Suscripción mensual APP Stock Inventory",
       "referencia": "4203188658524938-30",
@@ -463,7 +463,7 @@
     },
     {
       "id": 1795593694438,
-      "numero": 7,
+      "numero": 6,
       "fecha": "2026-01-07",
       "concepto": "Gastos de embalajes",
       "referencia": "GRAN BAZAR ORIENTAL",
@@ -488,7 +488,7 @@
     },
     {
       "id": 1795593753972,
-      "numero": 8,
+      "numero": 7,
       "fecha": "2026-01-09",
       "concepto": "Pago factura Notaría",
       "referencia": "A2/01954",
@@ -513,7 +513,7 @@
     },
     {
       "id": 1795594056734,
-      "numero": 9,
+      "numero": 8,
       "fecha": "2026-01-09",
       "concepto": "FC/2026/00001 — Zoconet, S.L. ART00481",
       "referencia": "FC/2026/00001",
@@ -545,7 +545,7 @@
     },
     {
       "id": 1795594422205,
-      "numero": 10,
+      "numero": 9,
       "fecha": "2026-01-12",
       "concepto": "Regularización cuenta Etsy Ireland UC antes de sociedad",
       "referencia": "EJERCICIO 2025",
@@ -570,7 +570,7 @@
     },
     {
       "id": 1795594552142,
-      "numero": 11,
+      "numero": 10,
       "fecha": "2026-01-15",
       "concepto": "Suscripción mensual Shopify International Limited Mi Tienda",
       "referencia": "474183816",
@@ -609,7 +609,7 @@
     },
     {
       "id": 1795594608781,
-      "numero": 12,
+      "numero": 11,
       "fecha": "2026-01-15",
       "concepto": "Pago factura Shopify International Limited",
       "referencia": "474183816",
@@ -634,7 +634,7 @@
     },
     {
       "id": 1795595022949,
-      "numero": 13,
+      "numero": 12,
       "fecha": "2026-01-17",
       "concepto": "FC/2026/00002 — Vinted ([ART00482] Revistero de Metal Mid Century)",
       "referencia": "FC/2026/00002",
@@ -659,7 +659,7 @@
     },
     {
       "id": 1795594730331,
-      "numero": 14,
+      "numero": 13,
       "fecha": "2026-01-19",
       "concepto": "Suscripción mensual Pamono GmbH",
       "referencia": "983FE488-0056",
@@ -684,7 +684,7 @@
     },
     {
       "id": 1795595235120,
-      "numero": 15,
+      "numero": 14,
       "fecha": "2026-01-20",
       "concepto": "Liquidación trimestral IRPF (Recaudación 111-369) EJERCICIO 2025",
       "referencia": "(IRPF) CUARTO TRIMESTRE 2025",
@@ -709,7 +709,7 @@
     },
     {
       "id": 1795595466099,
-      "numero": 16,
+      "numero": 15,
       "fecha": "2026-01-20",
       "concepto": "FC/2026/00003 — Usuario Vinted ([ART00484] Perchero de Pared Space Age)",
       "referencia": "FC/2026/00003",
@@ -734,7 +734,7 @@
     },
     {
       "id": 1795595586306,
-      "numero": 17,
+      "numero": 16,
       "fecha": "2026-01-21",
       "concepto": "FC/2026/00004 — Rocío Borrell Sanjuán (STOCK INICIAL)",
       "referencia": "FC/2026/00004",
@@ -759,7 +759,7 @@
     },
     {
       "id": 1795595836469,
-      "numero": 18,
+      "numero": 17,
       "fecha": "2026-01-21",
       "concepto": "Contrato de compraventa stock inicial con pago a crédito",
       "referencia": "FC2026/00004",
@@ -791,7 +791,7 @@
     },
     {
       "id": 1795596029394,
-      "numero": 19,
+      "numero": 18,
       "fecha": "2026-01-22",
       "concepto": "FC/2026/00005 — Usuario Vinted ([ART00485] Perchero de Pared Art Deco)",
       "referencia": "FC/2026/00005",
@@ -816,7 +816,7 @@
     },
     {
       "id": 1795596179348,
-      "numero": 20,
+      "numero": 19,
       "fecha": "2026-01-23",
       "concepto": "Hosting Web HOSTINGER",
       "referencia": "HCY-21205303",
@@ -855,7 +855,7 @@
     },
     {
       "id": 1795596223643,
-      "numero": 21,
+      "numero": 20,
       "fecha": "2026-01-23",
       "concepto": "Pago factura Hostinger",
       "referencia": "HCY-21205303",
@@ -880,7 +880,7 @@
     },
     {
       "id": 1795914601673,
-      "numero": 22,
+      "numero": 21,
       "fecha": "2026-01-24",
       "concepto": "Compra de mercaderías TRANSACCIÓN VINTED: 17677902564",
       "referencia": "FC2026/00006",
@@ -905,7 +905,7 @@
     },
     {
       "id": 1795592120409,
-      "numero": 23,
+      "numero": 22,
       "fecha": "2026-01-25",
       "concepto": "FV/2026/00001 — Hannu Vormisto ([ART00167] Auxiliar de Asiento Space Age)",
       "referencia": "FV/2026/00001",
@@ -937,7 +937,7 @@
     },
     {
       "id": 1795596332262,
-      "numero": 24,
+      "numero": 23,
       "fecha": "2026-01-25",
       "concepto": "Gastos de envío",
       "referencia": "ES26FS00057654",
@@ -962,7 +962,7 @@
     },
     {
       "id": 1795592323051,
-      "numero": 25,
+      "numero": 24,
       "fecha": "2026-01-26",
       "concepto": "FV/2026/00002 — Pamono GmbH ([ART00206] Deco Animal Mid Century)",
       "referencia": "FV/2026/00002",
@@ -994,7 +994,7 @@
     },
     {
       "id": 1795596434349,
-      "numero": 26,
+      "numero": 25,
       "fecha": "2026-01-26",
       "concepto": "Cobro Etsy Ireland UC venta",
       "referencia": "FV2026/00001",
@@ -1026,7 +1026,7 @@
     },
     {
       "id": 1795596602066,
-      "numero": 27,
+      "numero": 26,
       "fecha": "2026-01-26",
       "concepto": "Usuario Vinted ([ART00486] TRANSACCIÓN VINTED: 17721033487",
       "referencia": "FC/2026/00007",
@@ -1051,7 +1051,7 @@
     },
     {
       "id": 1795596709525,
-      "numero": 28,
+      "numero": 27,
       "fecha": "2026-01-27",
       "concepto": "Suscripción mensual Microsoft One Drive",
       "referencia": "2243542775424764-37",
@@ -1076,7 +1076,7 @@
     },
     {
       "id": 1795596927096,
-      "numero": 29,
+      "numero": 28,
       "fecha": "2026-01-28",
       "concepto": "Retribución Administradora Única",
       "referencia": "ENERO",
@@ -1108,7 +1108,7 @@
     },
     {
       "id": 1795597078549,
-      "numero": 30,
+      "numero": 29,
       "fecha": "2026-01-31",
       "concepto": "Usuario Vinted ([ART00487] TRANSACCIÓN VINTED: 17815037244",
       "referencia": "FC/2026/00008",
@@ -1133,7 +1133,7 @@
     },
     {
       "id": 1795597236363,
-      "numero": 31,
+      "numero": 30,
       "fecha": "2026-01-31",
       "concepto": "Factura mensual comisiones Etsy Ireland UC",
       "referencia": "889094669",
@@ -1172,7 +1172,7 @@
     },
     {
       "id": 1795597288223,
-      "numero": 32,
+      "numero": 31,
       "fecha": "2026-01-31",
       "concepto": "Pago Factura Etsy Ireland UC Enero",
       "referencia": "889094669",
@@ -1204,7 +1204,7 @@
     },
     {
       "id": 1795914724488,
-      "numero": 33,
+      "numero": 32,
       "fecha": "2026-02-01",
       "concepto": "Devolución de compra de mercaderías FC2026/00006",
       "referencia": "FD2026/00001",
@@ -1229,7 +1229,7 @@
     },
     {
       "id": 1795622265524,
-      "numero": 34,
+      "numero": 33,
       "fecha": "2026-02-03",
       "concepto": "GASTOS DE ENVÍO ART00403",
       "referencia": "ES26FS00078875",
@@ -1254,7 +1254,7 @@
     },
     {
       "id": 1795622265525,
-      "numero": 35,
+      "numero": 34,
       "fecha": "2026-02-05",
       "concepto": "COMISIÓN VENTA PEDIDO 45405728",
       "referencia": "202600977622",
@@ -1297,7 +1297,7 @@
     },
     {
       "id": 1795622265526,
-      "numero": 36,
+      "numero": 35,
       "fecha": "2026-02-06",
       "concepto": "SUSCRIPCIÓN STOCK & INVENTORY",
       "referencia": "4203188658524938-31",
@@ -1324,7 +1324,7 @@
     },
     {
       "id": 1795622265527,
-      "numero": 37,
+      "numero": 36,
       "fecha": "2026-02-07",
       "concepto": "VENTA PLATAFORMA CATAWIKI PEDIDO 45405728",
       "referencia": "FV2026/00003",
@@ -1356,7 +1356,7 @@
     },
     {
       "id": 1795622265528,
-      "numero": 38,
+      "numero": 37,
       "fecha": "2026-02-08",
       "concepto": "COMISIÓN VENTA CATAWIKI PEDIDO 45429921",
       "referencia": "202601067337",
@@ -1399,7 +1399,7 @@
     },
     {
       "id": 1795622265529,
-      "numero": 39,
+      "numero": 38,
       "fecha": "2026-02-09",
       "concepto": "GASTOS DE ENVÍO ESPRO0000393818  CORREOS EXPRESS",
       "referencia": "ES26FS00093202",
@@ -1426,7 +1426,7 @@
     },
     {
       "id": 1795622265530,
-      "numero": 40,
+      "numero": 39,
       "fecha": "2026-02-09",
       "concepto": "CRÉDITOS PIXVERSE GOOGLE PLAY",
       "referencia": "395263810576040-1",
@@ -1453,7 +1453,7 @@
     },
     {
       "id": 1795622265531,
-      "numero": 41,
+      "numero": 40,
       "fecha": "2026-02-09",
       "concepto": "VENTA PLATAFORMA CATAWIKI ART00477",
       "referencia": "FV2026/00004",
@@ -1485,7 +1485,7 @@
     },
     {
       "id": 1795622265532,
-      "numero": 42,
+      "numero": 41,
       "fecha": "2026-02-09",
       "concepto": "GASTOS DE ENVÍO SEUR CLASSIC S2D ES2026PRO00003933",
       "referencia": "ES26FS00093319",
@@ -1512,7 +1512,7 @@
     },
     {
       "id": 1795622265533,
-      "numero": 43,
+      "numero": 42,
       "fecha": "2026-02-09",
       "concepto": "CUOTA MENSUAL PAMONO FEBRERO",
       "referencia": "983FE488-0057",
@@ -1537,7 +1537,7 @@
     },
     {
       "id": 1795622265534,
-      "numero": 44,
+      "numero": 43,
       "fecha": "2026-02-16",
       "concepto": "GASTOS DE ENVÍO SEUR CLASSIC S2D ES2026PRO00004544",
       "referencia": "ES26FS00106899",
@@ -1564,7 +1564,7 @@
     },
     {
       "id": 1795622265535,
-      "numero": 45,
+      "numero": 44,
       "fecha": "2026-02-16",
       "concepto": "OTROS SERVICIOS - SHOPIFY FEBRERO",
       "referencia": "488604653",
@@ -1607,7 +1607,7 @@
     },
     {
       "id": 1795622265536,
-      "numero": 46,
+      "numero": 45,
       "fecha": "2026-02-16",
       "concepto": "PAGO FACTURA 488604653",
       "referencia": "488604653",
@@ -1632,7 +1632,7 @@
     },
     {
       "id": 1795622265537,
-      "numero": 47,
+      "numero": 46,
       "fecha": "2026-02-19",
       "concepto": "COBRO FRA. COBRO FACTURA FV2026/00002",
       "referencia": "PAMONO FV2026/00002",
@@ -1657,7 +1657,7 @@
     },
     {
       "id": 1795622265538,
-      "numero": 48,
+      "numero": 47,
       "fecha": "2026-02-20",
       "concepto": "PEDIDO PAMONO ORD3039214",
       "referencia": "FV2026/00005",
@@ -1689,7 +1689,7 @@
     },
     {
       "id": 1795622265539,
-      "numero": 49,
+      "numero": 48,
       "fecha": "2026-02-20",
       "concepto": "ITP POR FACTURA FC2026/00004",
       "referencia": "IMP. TRANSM. PAT.",
@@ -1716,7 +1716,7 @@
     },
     {
       "id": 1795622265540,
-      "numero": 50,
+      "numero": 49,
       "fecha": "2026-02-20",
       "concepto": "APLAZAMIENTO ITP FC2026/00004",
       "referencia": "APLAZAMIENTO ITP",
@@ -1743,7 +1743,7 @@
     },
     {
       "id": 1795622265542,
-      "numero": 51,
+      "numero": 50,
       "fecha": "2026-02-22",
       "concepto": "COMPRA DE MERCADERÍAS ART00488 TRANSACCIÓN VINTED: 18205718266",
       "referencia": "FC2026/00009",
@@ -1768,7 +1768,7 @@
     },
     {
       "id": 1795915486802,
-      "numero": 52,
+      "numero": 51,
       "fecha": "2026-02-22",
       "concepto": "COMPRA DE MERCADERÍAS TRANSACCIÓN VINTED: 18283569235",
       "referencia": "FC2026/00010",
@@ -1793,7 +1793,7 @@
     },
     {
       "id": 1795622265543,
-      "numero": 53,
+      "numero": 52,
       "fecha": "2026-02-23",
       "concepto": "PAGO S/FRA. CUOTA 1/120 - ROCÍO BORRELL SANJUÁN",
       "referencia": "CUOTA 1/120",
@@ -1828,7 +1828,7 @@
     },
     {
       "id": 1795622265544,
-      "numero": 54,
+      "numero": 53,
       "fecha": "2026-02-26",
       "concepto": "SUELDOS Y SALARIOS ADM.ÚNICA FEBRERO",
       "referencia": "FEBRERO",
@@ -1860,7 +1860,7 @@
     },
     {
       "id": 1795622265545,
-      "numero": 55,
+      "numero": 54,
       "fecha": "2026-02-26",
       "concepto": "PEDIDO ETSY 3988459439",
       "referencia": "FV2026/00006",
@@ -1895,7 +1895,7 @@
     },
     {
       "id": 1795622265546,
-      "numero": 56,
+      "numero": 55,
       "fecha": "2026-02-26",
       "concepto": "UPS STANDARD ACCESS POINT ES2026PRO0000559591",
       "referencia": "ES26FS00132042",
@@ -1922,7 +1922,7 @@
     },
     {
       "id": 1795622265547,
-      "numero": 57,
+      "numero": 56,
       "fecha": "2026-02-27",
       "concepto": "SUSCRIPCIÓN ONE DRIVE GOOGLE PLAY",
       "referencia": "2243542775424764-38",
@@ -1949,7 +1949,7 @@
     },
     {
       "id": 1795622265548,
-      "numero": 58,
+      "numero": 57,
       "fecha": "2026-02-27",
       "concepto": "COBRO PEDIDO ETSY 3988459439",
       "referencia": "ETSY FV2026/00006",
@@ -1984,7 +1984,7 @@
     },
     {
       "id": 1795622265549,
-      "numero": 59,
+      "numero": 58,
       "fecha": "2026-02-28",
       "concepto": "FACTURA FEBRERO ETSY 909948138",
       "referencia": "909948138",
@@ -2027,7 +2027,7 @@
     },
     {
       "id": 1795622265550,
-      "numero": 60,
+      "numero": 59,
       "fecha": "2026-02-28",
       "concepto": "PAGO S/FRA. PAGO FACTURA ETSY - ACREEDORES - ETSY",
       "referencia": "ETSY 909948138",
@@ -2054,7 +2054,7 @@
     },
     {
       "id": 1795622265551,
-      "numero": 61,
+      "numero": 60,
       "fecha": "2026-03-04",
       "concepto": "VENTA ETSY IRELAND UC PEDIDO 3994616327",
       "referencia": "FV2026/00007",
@@ -2097,7 +2097,7 @@
     },
     {
       "id": 1795622265552,
-      "numero": 62,
+      "numero": 61,
       "fecha": "2026-03-05",
       "concepto": "COBRO FRA. FV2026/00007",
       "referencia": "ETSY  FV2026/00007",
@@ -2132,7 +2132,7 @@
     },
     {
       "id": 1795622265553,
-      "numero": 63,
+      "numero": 62,
       "fecha": "2026-03-06",
       "concepto": "GASTOS ENVÍO",
       "referencia": "FRA. AUCTANE ES26FS00148750",
@@ -2159,7 +2159,7 @@
     },
     {
       "id": 1795622265554,
-      "numero": 64,
+      "numero": 63,
       "fecha": "2026-03-06",
       "concepto": "SUSCRIPCIÓN GOOGLE PLAY",
       "referencia": "4203188658524938-32",
@@ -2186,7 +2186,7 @@
     },
     {
       "id": 1795622265555,
-      "numero": 65,
+      "numero": 64,
       "fecha": "2026-03-06",
       "concepto": "Compra de mercaderías ART00489 - TRANSACCIÓN VINTED: 18434953529",
       "referencia": "FC2026/00011",
@@ -2211,7 +2211,7 @@
     },
     {
       "id": 1795622265556,
-      "numero": 66,
+      "numero": 65,
       "fecha": "2026-03-09",
       "concepto": "COBRO FV2026/00003",
       "referencia": "COBRO FV2026/00003",
@@ -2243,7 +2243,7 @@
     },
     {
       "id": 1795622265557,
-      "numero": 67,
+      "numero": 66,
       "fecha": "2026-03-09",
       "concepto": "FACTURA MARZO 2026",
       "referencia": "983",
@@ -2282,7 +2282,7 @@
     },
     {
       "id": 1795622265558,
-      "numero": 68,
+      "numero": 67,
       "fecha": "2026-03-09",
       "concepto": "Compra de mercaderías ART00TRANSACCIÓN VINTED: 18490939297",
       "referencia": "FC2026/00012",
@@ -2307,7 +2307,7 @@
     },
     {
       "id": 1795622265559,
-      "numero": 69,
+      "numero": 68,
       "fecha": "2026-03-11",
       "concepto": "PAGO S/FRA. PAGO FRA. 983FE488-0058 - PAMONO GmbH",
       "referencia": "PAGO FRA. 983FE488-0058",
@@ -2334,7 +2334,7 @@
     },
     {
       "id": 1795622265560,
-      "numero": 70,
+      "numero": 69,
       "fecha": "2026-03-12",
       "concepto": "INTERESES Y COMISIONES",
       "referencia": "INTERESES Y COMISIONES",
@@ -2361,7 +2361,7 @@
     },
     {
       "id": 1795915574021,
-      "numero": 71,
+      "numero": 70,
       "fecha": "2026-03-13",
       "concepto": "Devolución de mercaderías FC2026/00010",
       "referencia": "FD2026/00002",
@@ -2386,7 +2386,7 @@
     },
     {
       "id": 1795916064446,
-      "numero": 72,
+      "numero": 71,
       "fecha": "2026-03-13",
       "concepto": "Compra de mercaderías TRANSACCIÓN VINTED: 18563149905",
       "referencia": "FC2026/00013",
@@ -2411,7 +2411,7 @@
     },
     {
       "id": 1795916399693,
-      "numero": 73,
+      "numero": 72,
       "fecha": "2026-03-13",
       "concepto": "Devolución de compra de mercaderías FC2026/00013",
       "referencia": "FD2026/00003",
@@ -2436,7 +2436,7 @@
     },
     {
       "id": 1795622265561,
-      "numero": 74,
+      "numero": 73,
       "fecha": "2026-03-15",
       "concepto": "PEDIDO ETSY 4004369403",
       "referencia": "FV2026/00008",
@@ -2471,7 +2471,7 @@
     },
     {
       "id": 1795622265562,
-      "numero": 75,
+      "numero": 74,
       "fecha": "2026-03-16",
       "concepto": "Compra de mercaderías TRANSACCIÓN VINTED: 18573620283",
       "referencia": "PEDIDO FC2026/00014",
@@ -2496,7 +2496,7 @@
     },
     {
       "id": 1795622265564,
-      "numero": 76,
+      "numero": 75,
       "fecha": "2026-03-16",
       "concepto": "COBRO FRA. FV2026/00008",
       "referencia": "COBRO FV2026/00008",
@@ -2531,7 +2531,7 @@
     },
     {
       "id": 1795734439432,
-      "numero": 77,
+      "numero": 76,
       "fecha": "2026-03-16",
       "concepto": "Suscripción Google Créditos Pixverse",
       "referencia": "757207225217133-1",
@@ -2556,7 +2556,7 @@
     },
     {
       "id": 1795622265565,
-      "numero": 78,
+      "numero": 77,
       "fecha": "2026-03-17",
       "concepto": "COBRO FRA. FV2026/00005",
       "referencia": "COBRO FV2026/00005",
@@ -2581,7 +2581,7 @@
     },
     {
       "id": 1795622265566,
-      "numero": 79,
+      "numero": 78,
       "fecha": "2026-03-17",
       "concepto": "COBRO FRA. COBRO FV2026/00004- CLIENTES VARIOS",
       "referencia": "COBRO FV2026/00004",
@@ -2613,7 +2613,7 @@
     },
     {
       "id": 1795622265567,
-      "numero": 80,
+      "numero": 79,
       "fecha": "2026-03-18",
       "concepto": "GASTOS DE ENVÍO",
       "referencia": "ES26FS00179129",
@@ -2640,7 +2640,7 @@
     },
     {
       "id": 1795622265568,
-      "numero": 81,
+      "numero": 80,
       "fecha": "2026-03-20",
       "concepto": "COMPRA MATERIAL EMBALAJE",
       "referencia": "MATERIAL EMBALAJE",
@@ -2667,7 +2667,7 @@
     },
     {
       "id": 1795622265569,
-      "numero": 82,
+      "numero": 81,
       "fecha": "2026-03-20",
       "concepto": "COMPRA MATERIAL EMBALAJE",
       "referencia": "ROUTE 88",
@@ -2694,7 +2694,7 @@
     },
     {
       "id": 1795622265570,
-      "numero": 83,
+      "numero": 82,
       "fecha": "2026-03-21",
       "concepto": "PEDIDO 18724242570",
       "referencia": "PED 18724242570",
@@ -2721,7 +2721,7 @@
     },
     {
       "id": 1795622265571,
-      "numero": 84,
+      "numero": 83,
       "fecha": "2026-03-21",
       "concepto": "PAGO CUOTA 2/120 STOCK INICIAL",
       "referencia": "CUOTA 2/120",
@@ -2756,7 +2756,7 @@
     },
     {
       "id": 1795622265572,
-      "numero": 85,
+      "numero": 84,
       "fecha": "2026-03-21",
       "concepto": "Compra de mercaderías ART00490 - TRANSACCIÓN VINTED: 18724716643",
       "referencia": "FC2026/00017",
@@ -2781,7 +2781,7 @@
     },
     {
       "id": 1795622265573,
-      "numero": 86,
+      "numero": 85,
       "fecha": "2026-03-23",
       "concepto": "Compra de mercaderías ART00491 - TRANSACCIÓN VINTED: 18751159979",
       "referencia": "FC2026/00015",
@@ -2806,7 +2806,7 @@
     },
     {
       "id": 1795622265574,
-      "numero": 87,
+      "numero": 86,
       "fecha": "2026-03-23",
       "concepto": "Compra de mercaderías ART00492 - TRANSACCIÓN VINTED: 18765223805",
       "referencia": "FC2026/00016",
@@ -2831,7 +2831,7 @@
     },
     {
       "id": 1795622265575,
-      "numero": 88,
+      "numero": 87,
       "fecha": "2026-03-25",
       "concepto": "ES26FS00192845",
       "referencia": "ES26FS00192845",
@@ -2858,7 +2858,7 @@
     },
     {
       "id": 1795622265576,
-      "numero": 89,
+      "numero": 88,
       "fecha": "2026-03-27",
       "concepto": "SUSCRIPCIÓN ONE DRIVE GOOGLE PLAY",
       "referencia": "SUSCRIPCIÓN ONE DRIVE",
@@ -2885,7 +2885,7 @@
     },
     {
       "id": 1795622265577,
-      "numero": 90,
+      "numero": 89,
       "fecha": "2026-03-27",
       "concepto": "SUELDOS Y SALARIOS MARZO",
       "referencia": "RETRIB. ADMIN. ÚNICA MARZO",
@@ -2917,7 +2917,7 @@
     },
     {
       "id": 1795917085130,
-      "numero": 91,
+      "numero": 90,
       "fecha": "2026-03-28",
       "concepto": "Compra de mercaderías TRANSACCIÓN VINTED. 18847325781",
       "referencia": "FC2026/00018",
@@ -2942,7 +2942,7 @@
     },
     {
       "id": 1795917167231,
-      "numero": 92,
+      "numero": 91,
       "fecha": "2026-03-30",
       "concepto": "Devolución de compra de mercaderías FC2026/00018",
       "referencia": "FD2026/00004",
@@ -2967,7 +2967,7 @@
     },
     {
       "id": 1795917315360,
-      "numero": 93,
+      "numero": 92,
       "fecha": "2026-03-30",
       "concepto": "Compra de mercaderías TRANSACCIÓN VINTED: 18902750534",
       "referencia": "FC2026/00019",
@@ -2992,7 +2992,7 @@
     },
     {
       "id": 1795622265578,
-      "numero": 94,
+      "numero": 93,
       "fecha": "2026-03-31",
       "concepto": "FACTURA 932118514",
       "referencia": "FACTURA 932118514",
@@ -3035,7 +3035,7 @@
     },
     {
       "id": 1795622265579,
-      "numero": 95,
+      "numero": 94,
       "fecha": "2026-03-31",
       "concepto": "LIQUIDACIÓN IRPF 1T 2026",
       "referencia": "REGULARIZACIÓN IRPF",
@@ -3060,7 +3060,7 @@
     },
     {
       "id": 1795622265580,
-      "numero": 96,
+      "numero": 95,
       "fecha": "2026-03-31",
       "concepto": "PAGO S/FRA. PAGO FACTURA MARZO - ACREEDORES - ETSY",
       "referencia": "PAGO FACTURA MARZO",
@@ -3085,7 +3085,7 @@
     },
     {
       "id": 1795734960264,
-      "numero": 97,
+      "numero": 96,
       "fecha": "2026-03-31",
       "concepto": "Liquidación Trimestral IVA (Modelo 303)",
       "referencia": "Mod. 303",
@@ -3131,7 +3131,7 @@
     },
     {
       "id": 1795917369570,
-      "numero": 98,
+      "numero": 97,
       "fecha": "2026-04-03",
       "concepto": "Devolución de compra de mercaderías FC2026/00019",
       "referencia": "FD2026/00005",
@@ -3156,7 +3156,7 @@
     },
     {
       "id": 1795622265582,
-      "numero": 99,
+      "numero": 98,
       "fecha": "2026-04-06",
       "concepto": "SUSCRIPCIÓN APP STOCK ABRIL",
       "referencia": "SUSCR. APP STOCK ABRIL",
@@ -3183,7 +3183,7 @@
     },
     {
       "id": 1795622265583,
-      "numero": 100,
+      "numero": 99,
       "fecha": "2026-04-06",
       "concepto": "PAGO A CUENTA ETSY FACTURA ABRIL",
       "referencia": "PAGOS A CUENTA ETSY",
@@ -3210,7 +3210,7 @@
     },
     {
       "id": 1795622265584,
-      "numero": 101,
+      "numero": 100,
       "fecha": "2026-04-09",
       "concepto": "CUOTA ABRIL",
       "referencia": "983FE488-0059",
@@ -3249,7 +3249,7 @@
     },
     {
       "id": 1795622265585,
-      "numero": 102,
+      "numero": 101,
       "fecha": "2026-04-13",
       "concepto": "PAGO S/FRA. PAGO FRA 983FE488-0059 - PAMONO GmbH",
       "referencia": "PAGO FRA 983FE488-0059",
@@ -3276,7 +3276,7 @@
     },
     {
       "id": 1795917540481,
-      "numero": 103,
+      "numero": 102,
       "fecha": "2026-04-13",
       "concepto": "Compra de mercaderías TRANSACCIÓN VINTED: 19188804935",
       "referencia": "FC2026/00020",
@@ -3301,7 +3301,7 @@
     },
     {
       "id": 1795917590318,
-      "numero": 104,
+      "numero": 103,
       "fecha": "2026-04-14",
       "concepto": "Devolución de compra de mercaderías FC2026/00020",
       "referencia": "FD2026/00006",
@@ -3326,7 +3326,7 @@
     },
     {
       "id": 1795622265586,
-      "numero": 105,
+      "numero": 104,
       "fecha": "2026-04-15",
       "concepto": "CUOTA SUSCRIPCIÓN ABRIL",
       "referencia": "FRA 516230953",
@@ -3369,7 +3369,7 @@
     },
     {
       "id": 1795622265587,
-      "numero": 106,
+      "numero": 105,
       "fecha": "2026-04-15",
       "concepto": "PAGO S/FRA. PAGO FRA. 516230953 - ACREEDORES - SHO",
       "referencia": "PAGO FRA. 516230953",
@@ -3396,7 +3396,7 @@
     },
     {
       "id": 1795622265589,
-      "numero": 107,
+      "numero": 106,
       "fecha": "2026-04-16",
       "concepto": "CORREOS PAQQ LIGHT OFICINA DOMICILIO",
       "referencia": "ES26FC02328085",
@@ -3431,7 +3431,7 @@
     },
     {
       "id": 1795622265590,
-      "numero": 108,
+      "numero": 107,
       "fecha": "2026-04-16",
       "concepto": "PAGO S/FRA. PAGO FRA. ES26FC0232 - AUCTANE S.L.",
       "referencia": "PAGO FRA. ES26FC0232",
@@ -3458,7 +3458,7 @@
     },
     {
       "id": 1795917668472,
-      "numero": 109,
+      "numero": 108,
       "fecha": "2026-04-16",
       "concepto": "Compra de mercaderías TRANSACCIÓN ETSY: 19246834381",
       "referencia": "FC2026/00021",
@@ -3483,7 +3483,7 @@
     },
     {
       "id": 1795622265591,
-      "numero": 110,
+      "numero": 109,
       "fecha": "2026-04-20",
       "concepto": "PAGO S/FRA. PAGO LIQUIDACIÓN IRPF - LIQUIDACIÓN TR",
       "referencia": "PAGO LIQUIDACIÓN IRPF",
@@ -3510,7 +3510,7 @@
     },
     {
       "id": 1795622265592,
-      "numero": 111,
+      "numero": 110,
       "fecha": "2026-04-20",
       "concepto": "RECAUDACIÓN 303-369",
       "referencia": "PAGO LIQUIDACIÓN 1T IVA",
@@ -3537,7 +3537,7 @@
     },
     {
       "id": 1795622265593,
-      "numero": 112,
+      "numero": 111,
       "fecha": "2026-04-21",
       "concepto": "PAGO S/FRA. CUOTA 3/120 STOCK - OTRAS DEUDAS A C/P",
       "referencia": "CUOTA 3/120 STOCK",
@@ -3572,7 +3572,7 @@
     },
     {
       "id": 1795622265594,
-      "numero": 113,
+      "numero": 112,
       "fecha": "2026-04-27",
       "concepto": "SUSCRIPCIÓN ABRIL ONE DRIVE",
       "referencia": "GOOGLE ONE DRIVE",
@@ -3599,7 +3599,7 @@
     },
     {
       "id": 1795917717860,
-      "numero": 114,
+      "numero": 113,
       "fecha": "2026-04-27",
       "concepto": "Devolución de compra de mercaderías FC2026/00021",
       "referencia": "FD2026/00007",
@@ -3624,7 +3624,7 @@
     },
     {
       "id": 1795622265595,
-      "numero": 115,
+      "numero": 114,
       "fecha": "2026-04-29",
       "concepto": "SALARIO ABRIL",
       "referencia": "NÓMINA ABRIL",
@@ -3656,7 +3656,7 @@
     },
     {
       "id": 1795622265596,
-      "numero": 116,
+      "numero": 115,
       "fecha": "2026-04-30",
       "concepto": "FACTURA ETSY ABRIL 955725604",
       "referencia": "FRA. ETSY955725604",
@@ -3699,7 +3699,7 @@
     },
     {
       "id": 1795622265597,
-      "numero": 117,
+      "numero": 116,
       "fecha": "2026-05-01",
       "concepto": "PAGO S/FRA. PAGO FRA. 955725604 - ACREEDORES - ETS",
       "referencia": "PAGO FRA. 955725604",
@@ -3724,7 +3724,7 @@
     },
     {
       "id": 1795622265598,
-      "numero": 118,
+      "numero": 117,
       "fecha": "2026-05-01",
       "concepto": "MANTENIMIENTO C.L.NET EMPRESAS MAYO",
       "referencia": "MANTENIMIENTO C.L.NET EMPRESA",
@@ -3751,7 +3751,7 @@
     },
     {
       "id": 1795622265599,
-      "numero": 119,
+      "numero": 118,
       "fecha": "2026-05-01",
       "concepto": "A CUENTA FACTURA ETSY",
       "referencia": "A CUENTA FACTURA ETSY",
@@ -3778,7 +3778,7 @@
     },
     {
       "id": 1795917851092,
-      "numero": 120,
+      "numero": 119,
       "fecha": "2026-05-01",
       "concepto": "Compra de mercaderías TRANSACCIÓN VINTED: 19549631952",
       "referencia": "FC2026/00022",
@@ -3803,7 +3803,7 @@
     },
     {
       "id": 1795622265601,
-      "numero": 121,
+      "numero": 120,
       "fecha": "2026-05-06",
       "concepto": "SUSCRIPCIÓN MAYO APP INVENTORY",
       "referencia": "SUSCRIPCIÓN APP INVENTORY",
@@ -3830,7 +3830,7 @@
     },
     {
       "id": 1795622265602,
-      "numero": 122,
+      "numero": 121,
       "fecha": "2026-05-12",
       "concepto": "CUOTA MAYO PAMONO",
       "referencia": "FACTURA PAMONO MAYO",
@@ -3869,7 +3869,7 @@
     },
     {
       "id": 1795622265603,
-      "numero": 123,
+      "numero": 122,
       "fecha": "2026-05-12",
       "concepto": "PAGO S/FRA. PAGO FRA. - PAMONO GmbH",
       "referencia": "PAGO FRA.",
@@ -3896,7 +3896,7 @@
     },
     {
       "id": 1795622265604,
-      "numero": 124,
+      "numero": 123,
       "fecha": "2026-05-15",
       "concepto": "SUSCRIPCIÓN SHOPIFY FRA. 530131992",
       "referencia": "SHOPIFY 530131992",
@@ -3939,7 +3939,7 @@
     },
     {
       "id": 1795622265605,
-      "numero": 125,
+      "numero": 124,
       "fecha": "2026-05-15",
       "concepto": "PAGO S/FRA. PAGO FRA. 530131992 - ACREEDORES - SHO",
       "referencia": "SHOPIFY 530131992",
@@ -3966,7 +3966,7 @@
     },
     {
       "id": 1795622265607,
-      "numero": 126,
+      "numero": 125,
       "fecha": "2026-05-15",
       "concepto": "VENTA PLATAFORMA ETSY UC PEDIDO 4063988617",
       "referencia": "FV2026/00009",
@@ -4001,7 +4001,7 @@
     },
     {
       "id": 1795917924234,
-      "numero": 127,
+      "numero": 126,
       "fecha": "2026-05-15",
       "concepto": "Compra de mercaderías TRANSACCIÓN VINTED: 19822604614",
       "referencia": "FC2026/00023",
@@ -4026,7 +4026,7 @@
     },
     {
       "id": 1795622265608,
-      "numero": 128,
+      "numero": 127,
       "fecha": "2026-05-18",
       "concepto": "COBRO FRA. ETSY FV2026/00009 - CLIENTES VARIOS-PLA",
       "referencia": "ETSY FV2026/00009",
@@ -4061,7 +4061,7 @@
     },
     {
       "id": 1795622265609,
-      "numero": 129,
+      "numero": 128,
       "fecha": "2026-05-20",
       "concepto": "STARPACK TERRESTRE ES2026PRO0001432157",
       "referencia": "ES26FC03107623",
@@ -4096,7 +4096,7 @@
     },
     {
       "id": 1795622265610,
-      "numero": 130,
+      "numero": 129,
       "fecha": "2026-05-20",
       "concepto": "PAGO S/FRA. PAGO ES26FC03107623 - AUCTANE S.L.",
       "referencia": "AUCTANE ES26FC03107623",
@@ -4123,7 +4123,7 @@
     },
     {
       "id": 1795622265611,
-      "numero": 131,
+      "numero": 130,
       "fecha": "2026-05-21",
       "concepto": "PAGO CUOTA 4/120 STOCK INICIAL",
       "referencia": "CUOTA 4/120 STOCK",
@@ -4158,7 +4158,7 @@
     },
     {
       "id": 1795622265612,
-      "numero": 132,
+      "numero": 131,
       "fecha": "2026-05-27",
       "concepto": "CUOTA MAYO SUSCRIPCIÓN GOOGLE ONE DRIVE",
       "referencia": "SUSCRIPCIÓN ONE DRIVE",
@@ -4185,7 +4185,7 @@
     },
     {
       "id": 1795622265613,
-      "numero": 133,
+      "numero": 132,
       "fecha": "2026-05-27",
       "concepto": "VENTA PLATAFORMA ETSY IRELAND UC PEDIDO  406941140",
       "referencia": "FV2026/00010",
@@ -4212,7 +4212,7 @@
     },
     {
       "id": 1795622265614,
-      "numero": 134,
+      "numero": 133,
       "fecha": "2026-05-27",
       "concepto": "VENTA PLATAFORMA ETSY IRELAND UC PEDIDO 4074689667",
       "referencia": "FV2026/00011",
@@ -4239,7 +4239,7 @@
     },
     {
       "id": 1795622265615,
-      "numero": 135,
+      "numero": 134,
       "fecha": "2026-05-28",
       "concepto": "COBRO FRA. COBRO ETSY FV2026/00010 Y 11 - CLIENTES",
       "referencia": "ETSY FV2026/00010 Y 11",
@@ -4274,7 +4274,7 @@
     },
     {
       "id": 1795622265616,
-      "numero": 136,
+      "numero": 135,
       "fecha": "2026-05-31",
       "concepto": "FACTURA ETSY MAYO",
       "referencia": "977731456",
@@ -4317,7 +4317,7 @@
     },
     {
       "id": 1795622265617,
-      "numero": 137,
+      "numero": 136,
       "fecha": "2026-05-31",
       "concepto": "PAGO S/FRA. ETSY 977731456 - ACREEDORES - ETSY IRE",
       "referencia": "ETSY 977731456",
@@ -4344,7 +4344,7 @@
     },
     {
       "id": 1795622265618,
-      "numero": 138,
+      "numero": 137,
       "fecha": "2026-06-01",
       "concepto": "TRANSPORTE ART00371",
       "referencia": "FRA. ES26FC0332428",
@@ -4371,7 +4371,7 @@
     },
     {
       "id": 1795622265619,
-      "numero": 139,
+      "numero": 138,
       "fecha": "2026-06-01",
       "concepto": "PAGO S/FRA. PAGO ES26FC033242 - AUCTANE S.L.",
       "referencia": "PAGO ES26FC033242",
@@ -4398,7 +4398,7 @@
     },
     {
       "id": 1795622265620,
-      "numero": 140,
+      "numero": 139,
       "fecha": "2026-06-01",
       "concepto": "ZELERIS GLOBAL AÉREO ES2026PRO0001542367",
       "referencia": "FRA. ES26FC0332428",
@@ -4425,7 +4425,7 @@
     },
     {
       "id": 1795622265621,
-      "numero": 141,
+      "numero": 140,
       "fecha": "2026-06-01",
       "concepto": "PAGO S/FRA. PAGO 26FC0332428 - AUCTANE S.L.",
       "referencia": "PAGO 26FC0332428",
@@ -4452,7 +4452,7 @@
     },
     {
       "id": 1795622265622,
-      "numero": 142,
+      "numero": 141,
       "fecha": "2026-06-01",
       "concepto": "A CUENTA FACTURA ETSY",
       "referencia": "ETSY",
@@ -4479,7 +4479,7 @@
     },
     {
       "id": 1795622265623,
-      "numero": 143,
+      "numero": 142,
       "fecha": "2026-06-02",
       "concepto": "MANTENIMIENTO HOSTINGER",
       "referencia": "HOSTINGER.COM",
@@ -4506,7 +4506,7 @@
     },
     {
       "id": 1795622265624,
-      "numero": 144,
+      "numero": 143,
       "fecha": "2026-06-03",
       "concepto": "VENTA PLATAFORMA ETSY IRELAND UC PEDIDO 4080642833",
       "referencia": "FV2026/00012",
@@ -4541,7 +4541,7 @@
     },
     {
       "id": 1795622265628,
-      "numero": 145,
+      "numero": 144,
       "fecha": "2026-06-05",
       "concepto": "TRANSPORTE FRA. ES26FC03453634",
       "referencia": "AUCTANE ES26FC03453634",
@@ -4568,7 +4568,7 @@
     },
     {
       "id": 1795622265629,
-      "numero": 146,
+      "numero": 145,
       "fecha": "2026-06-05",
       "concepto": "PAGO S/FRA. ES26FC03453634 - AUCTANE S.L.",
       "referencia": "ES26FC03453634",
@@ -4595,7 +4595,7 @@
     },
     {
       "id": 1795622265630,
-      "numero": 147,
+      "numero": 146,
       "fecha": "2026-06-07",
       "concepto": "VENTA PLATAFORMA ETSY IRELAND UC PEDIDO 4085113677",
       "referencia": "FV2026/00013",
@@ -4622,7 +4622,7 @@
     },
     {
       "id": 1795622265631,
-      "numero": 148,
+      "numero": 147,
       "fecha": "2026-06-08",
       "concepto": "SUSCRIPCIÓN APP INVENTORY",
       "referencia": "SUSCRIPCIÓN APP INVENTORY",
@@ -4649,7 +4649,7 @@
     },
     {
       "id": 1795622265632,
-      "numero": 149,
+      "numero": 148,
       "fecha": "2026-06-08",
       "concepto": "GATOS DE ENVÍO ART00131",
       "referencia": "ES26FC03517016",
@@ -4684,7 +4684,7 @@
     },
     {
       "id": 1795622265633,
-      "numero": 150,
+      "numero": 149,
       "fecha": "2026-06-08",
       "concepto": "PAGO S/FRA. PAGO ES26FC03517016 - AUCTANE S.L.",
       "referencia": "PAGO ES26FC03517016",
@@ -4711,7 +4711,7 @@
     },
     {
       "id": 1795622265634,
-      "numero": 151,
+      "numero": 150,
       "fecha": "2026-06-08",
       "concepto": "COBRO FRA. ETSY FV2026/00012 -",
       "referencia": "ETSY FV2026/00012",
@@ -4746,7 +4746,7 @@
     },
     {
       "id": 1795622265635,
-      "numero": 152,
+      "numero": 151,
       "fecha": "2026-06-08",
       "concepto": "DEVOLUCIÓN ART00380 FV2026/00009",
       "referencia": "FR2026/00001",
@@ -4781,7 +4781,7 @@
     },
     {
       "id": 1795622265636,
-      "numero": 153,
+      "numero": 152,
       "fecha": "2026-06-08",
       "concepto": "PAGO S/FRA. ETSY FR2026/00001 - CLIENTES VARIOS-PL",
       "referencia": "ETSY FR2026/00001",
@@ -4808,7 +4808,7 @@
     },
     {
       "id": 1795622265637,
-      "numero": 154,
+      "numero": 153,
       "fecha": "2026-06-08",
       "concepto": "COBRO FRA. ETSY FV2026/00013 - CLIENTES VARIOS-PLA",
       "referencia": "ETSY FV2026/00013",
@@ -4843,7 +4843,7 @@
     },
     {
       "id": 1795622265638,
-      "numero": 155,
+      "numero": 154,
       "fecha": "2026-06-09",
       "concepto": "CUOTA MENSUAL PAMONO 983FE488-0061",
       "referencia": "983FE488-0061",
@@ -4882,7 +4882,7 @@
     },
     {
       "id": 1795622265639,
-      "numero": 156,
+      "numero": 155,
       "fecha": "2026-06-09",
       "concepto": "PAGO S/FRA. PAGO 983FE488-006 - PAMONO GmbH",
       "referencia": "PAGO 983FE488-006",
@@ -4909,7 +4909,7 @@
     },
     {
       "id": 1795622265640,
-      "numero": 157,
+      "numero": 156,
       "fecha": "2026-06-09",
       "concepto": "SUSCRIPCIÓN JUNIO GOOGLE ONE DRIVE",
       "referencia": "SUSCRIPCIÓN GOOGLE ONE DRIVE",
@@ -4936,7 +4936,7 @@
     },
     {
       "id": 1795622265641,
-      "numero": 158,
+      "numero": 157,
       "fecha": "2026-06-09",
       "concepto": "COBRO FRA. FR2026/00001 - ACREEDORES - ETSY IRELAN",
       "referencia": "FR2026/00001",
@@ -4963,7 +4963,7 @@
     },
     {
       "id": 1795622265642,
-      "numero": 159,
+      "numero": 158,
       "fecha": "2026-06-10",
       "concepto": "INTERESES Y COMISIONES",
       "referencia": "BANCO INTERESES Y COMISIONES",
@@ -4990,7 +4990,7 @@
     },
     {
       "id": 1795622265643,
-      "numero": 160,
+      "numero": 159,
       "fecha": "2026-06-10",
       "concepto": "BAZAR RONG EMBALAJES",
       "referencia": "COMPRA EMBALAJES",
@@ -5015,7 +5015,7 @@
     },
     {
       "id": 1795622265644,
-      "numero": 161,
+      "numero": 160,
       "fecha": "2026-06-11",
       "concepto": "TRANSPORTE CORREOS EXPRESS EEUU",
       "referencia": "FRA. 26FC0364833",
@@ -5040,7 +5040,7 @@
     },
     {
       "id": 1795622265645,
-      "numero": 162,
+      "numero": 161,
       "fecha": "2026-06-12",
       "concepto": "PAGO S/FRA. PAGO 26FC0364833 - AUCTANE S.L.",
       "referencia": "PAGO 26FC0364833",
@@ -5067,7 +5067,7 @@
     },
     {
       "id": 1795622265646,
-      "numero": 163,
+      "numero": 162,
       "fecha": "2026-06-15",
       "concepto": "CUOTA JUNIO SHOPIFY",
       "referencia": "FRA. 544079456",
@@ -5110,7 +5110,7 @@
     },
     {
       "id": 1795622265647,
-      "numero": 164,
+      "numero": 163,
       "fecha": "2026-06-15",
       "concepto": "PAGO S/FRA. PAGO 544079456 - ACREEDORES - SHOPIFY",
       "referencia": "PAGO 544079456",
@@ -5137,7 +5137,7 @@
     },
     {
       "id": 1795622265648,
-      "numero": 165,
+      "numero": 164,
       "fecha": "2026-06-16",
       "concepto": "UPS-STANDARD ACCESS POINT",
       "referencia": "FRA. 26FC03714359",
@@ -5172,7 +5172,7 @@
     },
     {
       "id": 1795622265649,
-      "numero": 166,
+      "numero": 165,
       "fecha": "2026-06-16",
       "concepto": "MONDIAL RELAY-INPOST-",
       "referencia": "ES26FC03683097",
@@ -5207,7 +5207,7 @@
     },
     {
       "id": 1795622265650,
-      "numero": 167,
+      "numero": 166,
       "fecha": "2026-06-16",
       "concepto": "PAGO S/FRA. PAGO FRA. ES26FC03683097 - AUCTANE S.L",
       "referencia": "PAGO FRA. ES26FC03683097",
@@ -5234,7 +5234,7 @@
     },
     {
       "id": 1795622265651,
-      "numero": 168,
+      "numero": 167,
       "fecha": "2026-06-16",
       "concepto": "PAGO S/FRA. ES26FC03714359 - AUCTANE S.L.",
       "referencia": "ES26FC03714359",
@@ -5261,7 +5261,7 @@
     },
     {
       "id": 1795622265652,
-      "numero": 169,
+      "numero": 168,
       "fecha": "2026-06-16",
       "concepto": "VENTA PLATAFORMA ETSY PEDIDO",
       "referencia": "FV2026/00014",
@@ -5296,7 +5296,7 @@
     },
     {
       "id": 1795622265653,
-      "numero": 170,
+      "numero": 169,
       "fecha": "2026-06-17",
       "concepto": "COBRO FRA. ETSY FV2026/00014 - CLIENTES VARIOS-PLA",
       "referencia": "ETSY FV2026/00014",
@@ -5331,7 +5331,7 @@
     },
     {
       "id": 1795622265654,
-      "numero": 171,
+      "numero": 170,
       "fecha": "2026-06-22",
       "concepto": "VENTA PLATAFORNA ETSY PEDIDO",
       "referencia": "FV2026/00015",
@@ -5358,7 +5358,7 @@
     },
     {
       "id": 1795622265655,
-      "numero": 172,
+      "numero": 171,
       "fecha": "2026-06-22",
       "concepto": "PAGO S/FRA. CUOTA 5/120 STOCK INICIAL - OTRAS DEUD",
       "referencia": "CUOTA 5/120 STOCK INICIAL",
@@ -5393,7 +5393,7 @@
     },
     {
       "id": 1795622265656,
-      "numero": 173,
+      "numero": 172,
       "fecha": "2026-06-22",
       "concepto": "COMPRA MERCADERÍAS ART00495 TRANSACCIÓN VINTED: 20536292654",
       "referencia": "FC2026/00024",
@@ -5418,7 +5418,7 @@
     },
     {
       "id": 1795622265657,
-      "numero": 174,
+      "numero": 173,
       "fecha": "2026-06-23",
       "concepto": "COBRO FRA. ETSY FV2026/00015 -",
       "referencia": "ETSY FV2026/00015",
@@ -5453,7 +5453,7 @@
     },
     {
       "id": 1795622265658,
-      "numero": 175,
+      "numero": 174,
       "fecha": "2026-06-25",
       "concepto": "CORREOS EXPRESS-INTERNACIONAL EXPRESS",
       "referencia": "ES26FC03915261",
@@ -5480,7 +5480,7 @@
     },
     {
       "id": 1795622265659,
-      "numero": 176,
+      "numero": 175,
       "fecha": "2026-06-25",
       "concepto": "PAGO S/FRA. PAGO ES25FC039152 - AUCTANE S.L.",
       "referencia": "PAGO ES25FC039152",
@@ -5507,7 +5507,7 @@
     },
     {
       "id": 1795622265660,
-      "numero": 177,
+      "numero": 176,
       "fecha": "2026-06-30",
       "concepto": "FACTURA ETSY IRELAND UC JUNIO",
       "referencia": "1000790627",
@@ -5550,7 +5550,7 @@
     },
     {
       "id": 1795622265661,
-      "numero": 178,
+      "numero": 177,
       "fecha": "2026-06-30",
       "concepto": "PAGO S/FRA. ETSY 1000700627 - ACREEDORES - ETSY IR",
       "referencia": "ETSY 1000700627",
@@ -5582,7 +5582,7 @@
     },
     {
       "id": 1795741075270,
-      "numero": 179,
+      "numero": 178,
       "fecha": "2026-06-30",
       "concepto": "Liquidación Trimestral IVA (Modelo 303)",
       "referencia": "Mod. 303",
@@ -5628,7 +5628,7 @@
     },
     {
       "id": 1795622265663,
-      "numero": 180,
+      "numero": 179,
       "fecha": "2026-07-01",
       "concepto": "Asiento 169",
       "referencia": "FACTURA JUNIO",
@@ -5655,7 +5655,7 @@
     },
     {
       "id": 1795622265664,
-      "numero": 181,
+      "numero": 180,
       "fecha": "2026-07-01",
       "concepto": "MANTENIMIENTO C.L. NET EMPRESAS",
       "referencia": "MANTENIMIENTO C.L.NET EMPRESAS",
@@ -5682,7 +5682,7 @@
     },
     {
       "id": 1795622265665,
-      "numero": 182,
+      "numero": 181,
       "fecha": "2026-07-03",
       "concepto": "PAGO S/FRA. PRIMER PLAZO ITP DGA - HP ACREEDORA PO",
       "referencia": "PRIMER PLAZO ITP DGA",
@@ -5707,7 +5707,7 @@
     },
     {
       "id": 1795622265666,
-      "numero": 183,
+      "numero": 182,
       "fecha": "2026-07-06",
       "concepto": "SUSCRIPCIÓN MENSUAL STOCK INVENTORY",
       "referencia": "420318865852493836",
@@ -5734,7 +5734,7 @@
     },
     {
       "id": 1795622265667,
-      "numero": 184,
+      "numero": 183,
       "fecha": "2026-07-13",
       "concepto": "CUOTA MENSUAL PAMONO GMBH JULIO",
       "referencia": "983FE488-0062",
@@ -5773,7 +5773,7 @@
     },
     {
       "id": 1795622265668,
-      "numero": 185,
+      "numero": 184,
       "fecha": "2026-07-13",
       "concepto": "PAGO S/FRA. PAMONO 983FE488-0062 - PAMONO GmbH",
       "referencia": "PAMONO 983FE488-0062",
@@ -5800,7 +5800,7 @@
     },
     {
       "id": 1795622265669,
-      "numero": 186,
+      "numero": 185,
       "fecha": "2026-07-14",
       "concepto": "CUOTA SHOPIFY JULIO",
       "referencia": "558091704",
@@ -5843,7 +5843,7 @@
     },
     {
       "id": 1795622265670,
-      "numero": 187,
+      "numero": 186,
       "fecha": "2026-07-14",
       "concepto": "PAGO S/FRA. SHOPIFY 558091704 - ACREEDORES - SHOPI",
       "referencia": "SHOPIFY 558091704",
@@ -5870,7 +5870,7 @@
     },
     {
       "id": 1795622265671,
-      "numero": 188,
+      "numero": 187,
       "fecha": "2026-07-20",
       "concepto": "LIQUIDACIÓN 2T IRPF",
       "referencia": "LIQUIDACIÓN TRIMESTRAL IRPF 2T",
@@ -5895,7 +5895,7 @@
     },
     {
       "id": 1795979438944,
-      "numero": 189,
+      "numero": 188,
       "fecha": "2026-07-20",
       "concepto": "Liquidación 2T IRPF",
       "referencia": "2T IRPF",
@@ -5920,7 +5920,7 @@
     },
     {
       "id": 1795622265672,
-      "numero": 190,
+      "numero": 189,
       "fecha": "2026-07-21",
       "concepto": "PAGO S/FRA. CUOTA 6/120  STOCK INICIAL - OTRAS DEU",
       "referencia": "CUOTA 6/120  STOCK INICIAL",
@@ -5955,7 +5955,7 @@
     },
     {
       "id": 1795622265673,
-      "numero": 191,
+      "numero": 190,
       "fecha": "2026-07-27",
       "concepto": "SUSCRIPCIÓN ONE DRIVE MICROSOFT JULIO",
       "referencia": "2243542775424764-43",
@@ -5982,7 +5982,7 @@
     },
     {
       "id": 1795622265674,
-      "numero": 192,
+      "numero": 191,
       "fecha": "2026-07-31",
       "concepto": "FACTURA PLATAFORMA ETSY IRELAND UC 102898573",
       "referencia": "1022898573",
@@ -6025,7 +6025,7 @@
     },
     {
       "id": 1795622265675,
-      "numero": 193,
+      "numero": 192,
       "fecha": "2026-08-03",
       "concepto": "PAGO S/FRA. ETSY 1022898573 - ACREEDORES - ETSY IR",
       "referencia": "ETSY 1022898573",
@@ -6052,7 +6052,7 @@
     },
     {
       "id": 1795820586594,
-      "numero": 194,
+      "numero": 193,
       "fecha": "2026-08-04",
       "concepto": "Gastos de envío Seur Shop2Shop ES2026PRO0002239259",
       "referencia": "ES26FC04767151",
@@ -6084,7 +6084,7 @@
     },
     {
       "id": 1795820644989,
-      "numero": 195,
+      "numero": 194,
       "fecha": "2026-08-04",
       "concepto": "Pago factura Auctane",
       "referencia": "ES26FC04767151",
@@ -6109,7 +6109,7 @@
     },
     {
       "id": 1795979486924,
-      "numero": 196,
+      "numero": 195,
       "fecha": "2026-08-04",
       "concepto": "Gasto material embalajes Route 88",
       "referencia": "",
@@ -6134,7 +6134,7 @@
     },
     {
       "id": 1795622265676,
-      "numero": 197,
+      "numero": 196,
       "fecha": "2026-08-06",
       "concepto": "SUSCRIPCIÓN STOCK INVENTORY AGOSTO",
       "referencia": "4203188658524938-37",
@@ -6161,7 +6161,7 @@
     },
     {
       "id": 1795622265677,
-      "numero": 198,
+      "numero": 197,
       "fecha": "2026-08-11",
       "concepto": "FACTURA AGOSTO",
       "referencia": "983FE488-0063",
@@ -6200,7 +6200,7 @@
     },
     {
       "id": 1795622265678,
-      "numero": 199,
+      "numero": 198,
       "fecha": "2026-08-11",
       "concepto": "PAGO S/FRA. PAMONO 983FE488-0063 - PAMONO GmbH",
       "referencia": "PAMONO 983FE488-0063",
@@ -6227,7 +6227,7 @@
     },
     {
       "id": 1795622265679,
-      "numero": 200,
+      "numero": 199,
       "fecha": "2026-08-13",
       "concepto": "MENSUALIDAD AGOSTO",
       "referencia": "572675714",
@@ -6270,7 +6270,7 @@
     },
     {
       "id": 1795622265680,
-      "numero": 201,
+      "numero": 200,
       "fecha": "2026-08-13",
       "concepto": "PAGO S/FRA. SHOPIFY  572675714 - ACREEDORES - SHOP",
       "referencia": "SHOPIFY  572675714",
@@ -6297,7 +6297,7 @@
     },
     {
       "id": 1795622265681,
-      "numero": 202,
+      "numero": 201,
       "fecha": "2026-08-17",
       "concepto": "VENTA ETSY IRELAND UC PEDIDO 4147738376",
       "referencia": "FV2026/00016",
@@ -6324,7 +6324,7 @@
     },
     {
       "id": 1795622265682,
-      "numero": 203,
+      "numero": 202,
       "fecha": "2026-08-18",
       "concepto": "COBRO FRA. ETSY FV2026/00016 - CLIENTES VARIOS-PLA",
       "referencia": "ETSY FV2026/00016",
@@ -6359,7 +6359,7 @@
     },
     {
       "id": 1795622265683,
-      "numero": 204,
+      "numero": 203,
       "fecha": "2026-08-21",
       "concepto": "PAGO S/FRA. CUOTA 7/120 STOCK - OTRAS DEUDAS A C/P",
       "referencia": "CUOTA 7/120 STOCK",
@@ -6394,7 +6394,7 @@
     },
     {
       "id": 1795622265684,
-      "numero": 205,
+      "numero": 204,
       "fecha": "2026-08-27",
       "concepto": "SUSCRIPCIÓN MICROSOFT ONE DRIVE AGOSTO",
       "referencia": "2243542775424764-44",
@@ -6421,7 +6421,7 @@
     },
     {
       "id": 1795622265685,
-      "numero": 206,
+      "numero": 205,
       "fecha": "2026-08-31",
       "concepto": "FACTURA AGOSTO ETSY IRELAND UC",
       "referencia": "1047595284",
@@ -6464,7 +6464,7 @@
     },
     {
       "id": 1795622265686,
-      "numero": 207,
+      "numero": 206,
       "fecha": "2026-08-31",
       "concepto": "PAGO S/FRA. ETSY 1047595284 - ACREEDORES - ETSY IR",
       "referencia": "ETSY 1047595284",
@@ -6489,7 +6489,7 @@
     },
     {
       "id": 1795622265687,
-      "numero": 208,
+      "numero": 207,
       "fecha": "2026-09-01",
       "concepto": "PAGO S/FRA. ETSY 1047595284 - ACREEDORES - ETSY IR",
       "referencia": "ETSY 1047595284",
@@ -6514,7 +6514,7 @@
     },
     {
       "id": 1795979521982,
-      "numero": 209,
+      "numero": 208,
       "fecha": "2026-09-01",
       "concepto": "A cuenta factura Etsy",
       "referencia": "",
@@ -6539,7 +6539,7 @@
     },
     {
       "id": 1795622265689,
-      "numero": 210,
+      "numero": 209,
       "fecha": "2026-09-06",
       "concepto": "SUSCRIPCIÓN STOCK INVENTORY SEPTIEMBRE",
       "referencia": "4203188658524938-38",
@@ -6566,7 +6566,7 @@
     },
     {
       "id": 1795622265688,
-      "numero": 211,
+      "numero": 210,
       "fecha": "2026-09-07",
       "concepto": "VENTA PLATAFORMA ETSY IRELAND UC PEDIDO 4167520465",
       "referencia": "FV2026/00017",
@@ -6591,7 +6591,7 @@
     },
     {
       "id": 1795622265690,
-      "numero": 212,
+      "numero": 211,
       "fecha": "2026-09-08",
       "concepto": "COBRO FRA. ETSY FV2026/00017 - CLIENTES VARIOS-PLA",
       "referencia": "ETSY FV2026/00017",
@@ -6623,7 +6623,7 @@
     },
     {
       "id": 1795622265691,
-      "numero": 213,
+      "numero": 212,
       "fecha": "2026-09-10",
       "concepto": "LIQUIDACIÓN INTERESES Y COMISIONES",
       "referencia": "LIQUIDACIÓN INTERESES Y COMISS",
@@ -6650,7 +6650,7 @@
     },
     {
       "id": 1795622265692,
-      "numero": 214,
+      "numero": 213,
       "fecha": "2026-09-10",
       "concepto": "PAQ. STANDARD INTERNACIONAL",
       "referencia": "F260548433",
@@ -6677,7 +6677,7 @@
     },
     {
       "id": 1795622265693,
-      "numero": 215,
+      "numero": 214,
       "fecha": "2026-09-10",
       "concepto": "PAGO S/FRA. CORREOS F260548433",
       "referencia": "CORREOS F260548433",
@@ -6704,7 +6704,7 @@
     },
     {
       "id": 1795622265694,
-      "numero": 216,
+      "numero": 215,
       "fecha": "2026-09-11",
       "concepto": "CUOTA MENSUAL SEPTIEMBRE",
       "referencia": "983FE488-0064",
@@ -6743,7 +6743,7 @@
     },
     {
       "id": 1795622265695,
-      "numero": 217,
+      "numero": 216,
       "fecha": "2026-09-11",
       "concepto": "PAGO S/FRA. PAMONO 983FE488-0 - PAMONO GmbH",
       "referencia": "PAMONO 983FE488-0",
@@ -6770,7 +6770,7 @@
     },
     {
       "id": 1795622265696,
-      "numero": 218,
+      "numero": 217,
       "fecha": "2026-09-14",
       "concepto": "CUOTA MENSUAL SEPTIEMBRE SHOPIFY",
       "referencia": "587746597",
@@ -6813,7 +6813,7 @@
     },
     {
       "id": 1795622265697,
-      "numero": 219,
+      "numero": 218,
       "fecha": "2026-09-14",
       "concepto": "PAGO S/FRA. SHOPIFY 587746597 - ACREEDORES - SHOPI",
       "referencia": "SHOPIFY 587746597",
@@ -6840,7 +6840,7 @@
     },
     {
       "id": 1795622265698,
-      "numero": 220,
+      "numero": 219,
       "fecha": "2026-09-21",
       "concepto": "PAGO S/FRA. CUOTA 8/120 STOCK INICIAL - OTRAS DEUD",
       "referencia": "CUOTA 8/120 STOCK INICIAL",
@@ -6875,7 +6875,7 @@
     },
     {
       "id": 1795622265699,
-      "numero": 221,
+      "numero": 220,
       "fecha": "2026-09-25",
       "concepto": "VENTA PLATAFORMA ETSY IRELAND UC PEDIDO 4184808976",
       "referencia": "FV2026/00018",
@@ -6900,7 +6900,7 @@
     },
     {
       "id": 1795622265700,
-      "numero": 222,
+      "numero": 221,
       "fecha": "2026-09-27",
       "concepto": "SUSCRIPCIÓN MICROSOFT ONE DRIVE SEPTIEMBRE",
       "referencia": "2243542775424764-45",
@@ -6927,7 +6927,7 @@
     },
     {
       "id": 1795622265701,
-      "numero": 223,
+      "numero": 222,
       "fecha": "2026-09-28",
       "concepto": "PACK LIGHT  INTERNACIONAL",
       "referencia": "F260458612",
@@ -6954,7 +6954,7 @@
     },
     {
       "id": 1795622265702,
-      "numero": 224,
+      "numero": 223,
       "fecha": "2026-09-28",
       "concepto": "PAGO S/FRA. CORREOS F260458612 - ACREEDORES - SOCI",
       "referencia": "CORREOS F260458612",
@@ -6981,7 +6981,7 @@
     },
     {
       "id": 1795622265703,
-      "numero": 225,
+      "numero": 224,
       "fecha": "2026-09-28",
       "concepto": "COBRO FRA. ETSY FV2026/00018 - CLIENTES VARIOS-PLA",
       "referencia": "ETSY FV2026/00018",
@@ -7016,7 +7016,7 @@
     },
     {
       "id": 1795622265704,
-      "numero": 226,
+      "numero": 225,
       "fecha": "2026-09-29",
       "concepto": "CORREOS EXPRESS INTERNATIONAL STANDARD",
       "referencia": "ES26FC05833543",
@@ -7043,7 +7043,7 @@
     },
     {
       "id": 1795622265705,
-      "numero": 227,
+      "numero": 226,
       "fecha": "2026-09-29",
       "concepto": "PAGO S/FRA. AUCTANE ES26FC0583 - AUCTANE S.L.",
       "referencia": "AUCTANE ES26FC0583",
@@ -7070,7 +7070,7 @@
     },
     {
       "id": 1795622265706,
-      "numero": 228,
+      "numero": 227,
       "fecha": "2026-09-30",
       "concepto": "FACTURA ETSY SEPTIEMBRE",
       "referencia": "1069979144",
@@ -7113,7 +7113,7 @@
     },
     {
       "id": 1795622265707,
-      "numero": 229,
+      "numero": 228,
       "fecha": "2026-09-30",
       "concepto": "PAGO S/FRA. ETSY 1069979144 - ACREEDORES - ETSY IR",
       "referencia": "ETSY 1069979144",
@@ -7138,7 +7138,7 @@
     },
     {
       "id": 1795918480979,
-      "numero": 230,
+      "numero": 229,
       "fecha": "2026-10-01",
       "concepto": "A cuenta Factura Etsy Ireland UC",
       "referencia": "",
@@ -7163,7 +7163,7 @@
     },
     {
       "id": 1795918610396,
-      "numero": 231,
+      "numero": 230,
       "fecha": "2026-10-04",
       "concepto": "Google Play Apps PhotoRoom Pro",
       "referencia": "4439527853578885-5",
@@ -7188,7 +7188,7 @@
     },
     {
       "id": 1795918691260,
-      "numero": 232,
+      "numero": 231,
       "fecha": "2026-10-06",
       "concepto": "Google APP Suscripción mensual Inventario Sto Do",
       "referencia": "4203188658524938-39",
@@ -7213,7 +7213,7 @@
     },
     {
       "id": 1795918766902,
-      "numero": 233,
+      "numero": 232,
       "fecha": "2026-10-08",
       "concepto": "Google APP Suscripción anual PixVerse",
       "referencia": "4126781218386144-2",
@@ -7238,7 +7238,7 @@
     },
     {
       "id": 1795918880238,
-      "numero": 234,
+      "numero": 233,
       "fecha": "2026-10-09",
       "concepto": "Factura mensual Pamono GmbH",
       "referencia": "983FE488-0065",
@@ -7277,7 +7277,7 @@
     },
     {
       "id": 1795919051980,
-      "numero": 235,
+      "numero": 234,
       "fecha": "2026-10-12",
       "concepto": "Factura mensual Shopify International Limited",
       "referencia": "603553091",
@@ -7316,7 +7316,7 @@
     },
     {
       "id": 1795919142474,
-      "numero": 236,
+      "numero": 235,
       "fecha": "2026-10-12",
       "concepto": "Pago Factura Shopify International Limited",
       "referencia": "603553091",
@@ -7341,7 +7341,7 @@
     },
     {
       "id": 1795919093051,
-      "numero": 237,
+      "numero": 236,
       "fecha": "2026-10-13",
       "concepto": "Pago factura Pamono GmbH",
       "referencia": "983FE488-0065",
@@ -7366,7 +7366,7 @@
     },
     {
       "id": 1795622265708,
-      "numero": 238,
+      "numero": 237,
       "fecha": "2026-10-20",
       "concepto": "SEGUNDO PLAZO ITP DGA FC2026/00004",
       "referencia": "SEGUNDO PLAZO ITP DGA",
@@ -7391,7 +7391,7 @@
     },
     {
       "id": 1795622265709,
-      "numero": 239,
+      "numero": 238,
       "fecha": "2026-10-21",
       "concepto": "PAGO S/FRA. CUOTA 9/120 - OTRAS DEUDAS A C/P CON P",
       "referencia": "CUOTA 9/120",
@@ -7426,7 +7426,7 @@
     },
     {
       "id": 1795919755601,
-      "numero": 240,
+      "numero": 239,
       "fecha": "2026-10-24",
       "concepto": "Venta de mercaderías usuario Etsy Ireland UC PEDIDO: 4209776285",
       "referencia": "FV2026/00019",
@@ -7458,7 +7458,7 @@
     },
     {
       "id": 1795919868629,
-      "numero": 241,
+      "numero": 240,
       "fecha": "2026-10-25",
       "concepto": "Cobro PEDIDO ETSY 4209776285",
       "referencia": "FV2026/00019",
@@ -7490,7 +7490,7 @@
     },
     {
       "id": 1795919976094,
-      "numero": 242,
+      "numero": 241,
       "fecha": "2026-10-26",
       "concepto": "Venta Etsy Ireland UC PEDIDO 4211617067",
       "referencia": "FV2026/00020",
@@ -7515,7 +7515,7 @@
     },
     {
       "id": 1795919445055,
-      "numero": 243,
+      "numero": 242,
       "fecha": "2026-10-27",
       "concepto": "Suscripción mensual Microsoft OneDrive",
       "referencia": "2243542775424764-46",
@@ -7540,7 +7540,7 @@
     },
     {
       "id": 1795920086607,
-      "numero": 244,
+      "numero": 243,
       "fecha": "2026-10-27",
       "concepto": "Cobro Pedido Etsy Ireland UC 4211617067",
       "referencia": "FV2026/00020",
@@ -7572,7 +7572,7 @@
     },
     {
       "id": 1795920209591,
-      "numero": 245,
+      "numero": 244,
       "fecha": "2026-10-28",
       "concepto": "Gastos de envío AUCTANE ES2026PRO0003149348",
       "referencia": "ES2026FC06435839",
@@ -7604,7 +7604,7 @@
     },
     {
       "id": 1795920277322,
-      "numero": 246,
+      "numero": 245,
       "fecha": "2026-10-28",
       "concepto": "Gastos de envío Auctane ES2026PRO0003148015",
       "referencia": "ES26FC06435141",
@@ -7629,7 +7629,7 @@
     },
     {
       "id": 1795920328876,
-      "numero": 247,
+      "numero": 246,
       "fecha": "2026-10-28",
       "concepto": "Pago Factura Auctane",
       "referencia": "ES26FC06435839",
@@ -7654,7 +7654,7 @@
     },
     {
       "id": 1795920376584,
-      "numero": 248,
+      "numero": 247,
       "fecha": "2026-10-28",
       "concepto": "Pago factura Auctane",
       "referencia": "ES26FC06435141",
@@ -7679,7 +7679,7 @@
     },
     {
       "id": 1795920472556,
-      "numero": 249,
+      "numero": 248,
       "fecha": "2026-10-31",
       "concepto": "Factura mensual Etsy Ireland UC",
       "referencia": "1094509383",
@@ -7718,7 +7718,7 @@
     },
     {
       "id": 1795920619571,
-      "numero": 250,
+      "numero": 249,
       "fecha": "2026-10-31",
       "concepto": "Pago factura Etsy Ireland UC",
       "referencia": "1094509383",
@@ -7743,7 +7743,7 @@
     },
     {
       "id": 1795622265710,
-      "numero": 251,
+      "numero": 250,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 1T",
       "referencia": "REGULARIZACIÓN IRPF 1T",
@@ -7770,7 +7770,7 @@
     },
     {
       "id": 1795622265711,
-      "numero": 252,
+      "numero": 251,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 2T",
       "referencia": "REGULARIZACIÓN IRPF 2T",
@@ -7797,7 +7797,7 @@
     },
     {
       "id": 1795622265712,
-      "numero": 253,
+      "numero": 252,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 3T",
       "referencia": "REGULARIZACIÓN IRPF 3T",
@@ -7824,7 +7824,7 @@
     },
     {
       "id": 1795622265713,
-      "numero": 254,
+      "numero": 253,
       "fecha": "2026-11-16",
       "concepto": "LIQUIDACIÓN IRPF ATRASADO 1T",
       "referencia": "LIQUIDACIÓN IRPF",
