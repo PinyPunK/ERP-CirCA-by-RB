@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:44:36.281Z",
+  "ultimaModificacion": "2026-12-01T00:50:42.010Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -13239,21 +13239,6 @@
       "fechaCompra": "2026-11-25",
       "precioVentaReal": 0,
       "fechaVenta": ""
-    },
-    {
-      "id": 1795594056736,
-      "referencia": "ART00241",
-      "sku": "ART00241",
-      "nombre": "Lámpara de Pared Mid Century",
-      "precioCoste": 94.9,
-      "itp": 0,
-      "totalCoste": 94.9,
-      "coste": 94.9,
-      "pvpEstimado": 208.78,
-      "proveedor": "Zoconet, S.L.",
-      "refFacturaCompra": "FC/2026/00001",
-      "estado": "En Stock",
-      "fechaCompra": "2026-01-09"
     },
     {
       "id": 1795594171694,
