@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:08:21.458Z",
+  "ultimaModificacion": "2026-12-01T00:09:33.945Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8236,6 +8236,31 @@
           "nombreCuenta": "Servicios profesionales",
           "debe": 0,
           "haber": 565.14,
+          "punteado": true
+        }
+      ]
+    },
+    {
+      "id": 1796083773056,
+      "ejercicio": 2025,
+      "numero": 11,
+      "tipoAsiento": "Normal",
+      "fecha": "2025-12-31",
+      "concepto": "Liquidación IVA 4T - EJERCICIO 2025",
+      "referencia": "IVA 4T - 2025",
+      "apuntes": [
+        {
+          "cuenta": "47000000",
+          "nombreCuenta": "H.P. Deudora por IVA (A compensar)",
+          "debe": 104.44,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200021",
+          "nombreCuenta": "H.P. IVA Soportado Deducible Régimen General (21%)",
+          "debe": 0,
+          "haber": 104.44,
           "punteado": false
         }
       ]
