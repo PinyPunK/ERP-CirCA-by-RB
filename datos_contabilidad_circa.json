@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:36:28.436Z",
+  "ultimaModificacion": "2026-12-01T00:36:30.743Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -6333,7 +6333,7 @@
           "detalleApunte": "A CUENTA FACTURA AGOSTO",
           "debe": 30.38,
           "haber": 0,
-          "punteado": true
+          "punteado": false
         },
         {
           "cuenta": "43000001",
@@ -6471,7 +6471,7 @@
           "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
           "debe": 0,
           "haber": 31.91,
-          "punteado": true
+          "punteado": false
         }
       ],
       "ejercicio": 2026,
