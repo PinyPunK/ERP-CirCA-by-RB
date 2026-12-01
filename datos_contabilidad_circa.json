@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:04:09.267Z",
+  "ultimaModificacion": "2026-12-01T00:04:12.640Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8129,7 +8129,7 @@
           "nombreCuenta": "Acreedores - Constitución (Notaría, Registro)",
           "debe": 0,
           "haber": 201.87,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
@@ -8154,7 +8154,7 @@
           "nombreCuenta": "Cuenta corriente con socios y administradores",
           "debe": 0,
           "haber": 201.87,
-          "punteado": false
+          "punteado": true
         }
       ]
     },
