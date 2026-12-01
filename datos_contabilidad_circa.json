@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:01:29.019Z",
+  "ultimaModificacion": "2026-12-01T00:02:49.485Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8154,6 +8154,38 @@
           "nombreCuenta": "Cuenta corriente con socios y administradores",
           "debe": 0,
           "haber": 201.87,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1796083368796,
+      "ejercicio": 2025,
+      "numero": 8,
+      "tipoAsiento": "Normal",
+      "fecha": "2025-12-30",
+      "concepto": "Certificado Digital FNMT Real Casa de Moneda y Timbre",
+      "referencia": "8251564059",
+      "apuntes": [
+        {
+          "cuenta": "62300000",
+          "nombreCuenta": "Servicios profesionales",
+          "debe": 24,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200021",
+          "nombreCuenta": "H.P. IVA Soportado Deducible Régimen General (21%)",
+          "debe": 5.04,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000005",
+          "nombreCuenta": "Acreedores - Constitución (Notaría, Registro)",
+          "debe": 0,
+          "haber": 29.04,
           "punteado": false
         }
       ]
