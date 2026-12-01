@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:03:56.568Z",
+  "ultimaModificacion": "2026-12-01T00:03:58.426Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8037,14 +8037,14 @@
           "nombreCuenta": "Otros tributos",
           "debe": 5.4,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "47200021",
           "nombreCuenta": "H.P. IVA Soportado Deducible Régimen General (21%)",
           "debe": 71.12,
           "haber": 0,
-          "punteado": false
+          "punteado": true
         },
         {
           "cuenta": "47510001",
