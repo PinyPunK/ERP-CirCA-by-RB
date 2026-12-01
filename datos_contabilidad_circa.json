@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-01T00:09:33.945Z",
+  "ultimaModificacion": "2026-12-01T00:10:19.554Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8261,6 +8261,31 @@
           "nombreCuenta": "H.P. IVA Soportado Deducible Régimen General (21%)",
           "debe": 0,
           "haber": 104.44,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1796083818823,
+      "ejercicio": 2025,
+      "numero": 12,
+      "tipoAsiento": "Normal",
+      "fecha": "2025-12-31",
+      "concepto": "LIQUIDACIÓN IRPF - 4T - EJERCICIO 2025",
+      "referencia": "IRPF - 4T - 2025",
+      "apuntes": [
+        {
+          "cuenta": "47510001",
+          "nombreCuenta": "Retenciones Profesionales",
+          "debe": 71,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47510000",
+          "nombreCuenta": "Hacienda Pública, por Retenciones practicadas, IRPF",
+          "debe": 0,
+          "haber": 71,
           "punteado": false
         }
       ]
