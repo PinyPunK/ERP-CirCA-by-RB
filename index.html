@@ -156,6 +156,7 @@
         <button onclick="cambiarTab('terceros')" id="tab-terceros" class="py-3 px-2.5 hover:text-slate-900 transition whitespace-nowrap">6. Proveedores / Clientes</button>
         <button onclick="cambiarTab('inventario')" id="tab-inventario" class="py-3 px-2.5 hover:text-slate-900 transition whitespace-nowrap">7. Inventario REBU</button>
         <button onclick="cambiarTab('cuentas')" id="tab-cuentas" class="py-3 px-2.5 hover:text-slate-900 transition whitespace-nowrap">8. Plan Cuentas (8 Dígitos)</button>
+        <button onclick="cambiarTab('fiscal')" id="tab-fiscal" class="py-3 px-2.5 hover:text-slate-900 transition whitespace-nowrap font-semibold text-indigo-700">9. Fiscal (IVA / IRPF)</button>
       </div>
     </nav>
   </header>
@@ -1444,7 +1445,11 @@
       </div>
     </section>
 
-  </main>
+  
+    <section id="vista-fiscal" class="hidden space-y-6">
+      <div id="contenedor-irpf-trimestral" class="space-y-4 pt-6 border-t border-slate-200">        <div class="bg-slate-900 text-white p-5 rounded-xl flex flex-wrap justify-between items-center gap-3">          <div>            <span class="text-[10px] uppercase tracking-widest text-purple-300 font-bold">Retenciones Trimestrales · Ejercicio <span class="lbl-anio-activo">2026</span></span>            <h3 class="text-base font-bold">Módulo Fiscal de IRPF (Mod. 111 / 115 / 123)</h3>          </div>          <button onclick="exportarIRPFCSV()" class="no-print bg-purple-600 hover:bg-purple-500 text-white text-xs font-bold px-3.5 py-2 rounded-lg">↓ Exportar CSV IRPF</button>        </div>        <div id="grid-trimestres-irpf" class="grid grid-cols-1 lg:grid-cols-2 gap-6"></div>      </div>
+    </section>
+
 
   <!-- ================= LÓGICA JAVASCRIPT COMPLETA MULTI-EJERCICIO ================= -->
   <script>
@@ -1477,6 +1482,8 @@
       { codigo: '47700321', nombre: 'H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)', tipo: 'Pasivo' },
       { codigo: '47500001', nombre: 'H.P. Acreedora por IVA (Liquidación Trimestral 303)', tipo: 'Pasivo' },
       { codigo: '47510001', nombre: 'H.P. Acreedora por retenciones practicadas IRPF (Mod. 111/115)', tipo: 'Pasivo' },
+      { codigo: '47510002', nombre: 'H.P. Acreedora por retenciones arrendamientos (Mod. 115)', tipo: 'Pasivo' },
+      { codigo: '47510003', nombre: 'H.P. Acreedora por retenciones capital mobiliario (Mod. 123)', tipo: 'Pasivo' },
       { codigo: '55100001', nombre: 'Cuenta corriente con socios y administradores', tipo: 'Pasivo' },
       { codigo: '57000001', nombre: 'Caja, euros (Efectivo mercadillos / compras particulares)', tipo: 'Activo' },
       { codigo: '57200001', nombre: 'Caja Laboral Popular / Laboral Kutxa c/c', tipo: 'Activo' },
@@ -1657,6 +1664,7 @@
     }
 
     function refrescarTodasLasVistas() {
+      if (typeof renderizarModuloIRPF === 'function') renderizarModuloIRPF();
       actualizarInterfazEjercicioActivo();
       reiniciarFormularioAsiento();
       renderizarLibroDiario();
@@ -4681,6 +4689,188 @@
       reader.readAsText(file);
       event.target.value = '';
     }
+  
+// ================= MÓDULO IRPF TRIMESTRAL (AUTO) =================
+    const CUENTAS_IRPF_8D = ['47510001', '47510002', '47510003'];
+
+    function calcularResumenIRPFTrimestre(anio, trimestre) {
+      const rangos = {
+        1: ['01-01', '03-31', '03-31'],
+        2: ['04-01', '06-30', '06-30'],
+        3: ['07-01', '09-30', '09-30'],
+        4: ['10-01', '12-31', '12-31']
+      };
+      const [d, h, fLiq] = rangos[trimestre];
+      const desde = `${anio}-${d}`, hasta = `${anio}-${h}`;
+      const desglose = { '47510001': 0, '47510002': 0, '47510003': 0 };
+
+      const listaAsientos = (typeof asientos !== 'undefined' && Array.isArray(asientos)) ? asientos : [];
+      listaAsientos
+        .filter(a => a.ejercicio === anio && a.fecha >= desde && a.fecha <= hasta && !['LiquidacionIRPF', 'PagoIRPF', 'Regularizacion', 'Cierre'].includes(a.tipoAsiento))
+        .forEach(a => (a.apuntes || []).forEach(ap => {
+          if (CUENTAS_IRPF_8D.includes(ap.cuenta)) {
+            desglose[ap.cuenta] = Math.round((desglose[ap.cuenta] + (ap.haber - ap.debe)) * 100) / 100;
+          }
+        }));
+
+      const totalRetenido = Math.round(Object.values(desglose).reduce((s, v) => s + v, 0) * 100) / 100;
+      const listaLiq = (typeof liquidacionesFiscales !== 'undefined' && Array.isArray(liquidacionesFiscales)) ? liquidacionesFiscales : [];
+      const liqActual = listaLiq.find(l => l.impuesto === 'IRPF' && l.ejercicio === anio && l.trimestre === trimestre) || null;
+      return { desde, hasta, fechaLiq: `${anio}-${fLiq}`, desglose, totalRetenido, liqActual };
+    }
+
+    function renderizarModuloIRPF() {
+      const grid = document.getElementById('grid-trimestres-irpf');
+      if (!grid) return;
+      const anio = (typeof ejercicioActivo !== 'undefined') ? ejercicioActivo : 2026;
+      const fmt = (v) => (typeof formatearMoneda === 'function') ? formatearMoneda(v) : `${(v || 0).toFixed(2)} €`;
+
+      grid.innerHTML = [1, 2, 3, 4].map(t => {
+        const r = calcularResumenIRPFTrimestre(anio, t);
+        const liq = r.liqActual;
+        const badge = !liq
+          ? '<span class="bg-slate-200 text-slate-700 text-[10px] font-bold px-2 py-0.5 rounded-full">PENDIENTE</span>'
+          : liq.estado === 'Pagado'
+            ? '<span class="bg-emerald-100 text-emerald-800 text-[10px] font-bold px-2 py-0.5 rounded-full">✓ PAGADO</span>'
+            : '<span class="bg-purple-100 text-purple-900 text-[10px] font-bold px-2 py-0.5 rounded-full">LIQUIDADO</span>';
+
+        return `
+          <div class="bg-white rounded-xl shadow-sm border ${liq ? 'border-purple-200' : 'border-slate-200'} overflow-hidden">
+            <div class="bg-slate-50 px-5 py-3 border-b flex justify-between items-center">
+              <div>
+                <h4 class="font-bold text-sm text-slate-900">${t}T — ${anio}</h4>
+                <span class="text-[11px] text-slate-500 mono-num">${r.desde} a ${r.hasta}</span>
+              </div>
+              ${badge}
+            </div>
+            <div class="p-5 space-y-3 text-xs">
+              <div class="grid grid-cols-3 gap-2 bg-slate-50 p-3 rounded-lg">
+                <div>47510001 (111): <strong class="mono-num block">${fmt(r.desglose['47510001'])}</strong></div>
+                <div>47510002 (115): <strong class="mono-num block">${fmt(r.desglose['47510002'])}</strong></div>
+                <div>47510003 (123): <strong class="mono-num block">${fmt(r.desglose['47510003'])}</strong></div>
+              </div>
+              <div class="flex justify-between pt-2 border-t text-sm">
+                <span class="font-bold">Total a ingresar IRPF:</span>
+                <strong class="mono-num text-purple-800">${fmt(r.totalRetenido)}</strong>
+              </div>
+              <div class="flex flex-wrap justify-end gap-2 pt-2 no-print">
+                ${!liq ? `
+                  <button onclick="generarLiquidacionIRPFTrimestre(${anio}, ${t})" class="bg-purple-700 hover:bg-purple-600 text-white font-bold px-3.5 py-2 rounded-lg">⚡ Liquidar IRPF ${t}T</button>
+                ` : `
+                  ${liq.estado !== 'Pagado' && liq.totalRetenido > 0 ? `
+                    <button onclick="registrarPagoIRPFTrimestre(${anio}, ${t})" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-3.5 py-2 rounded-lg">💳 Pagar (${fmt(liq.totalRetenido)})</button>
+                  ` : ''}
+                  <button onclick="anularLiquidacionIRPFTrimestre(${anio}, ${t})" class="bg-rose-50 text-rose-700 border border-rose-200 font-semibold px-3 py-2 rounded-lg">Anular</button>
+                `}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function generarLiquidacionIRPFTrimestre(anio, t) {
+      if (typeof obtenerObjEjercicioActivo === 'function' && obtenerObjEjercicioActivo().estado === 'Cerrado') return alert('Ejercicio cerrado.');
+      const r = calcularResumenIRPFTrimestre(anio, t);
+      if (r.liqActual) return alert('Ya liquidado.');
+      if (r.totalRetenido <= 0.005) return alert('No hay retenciones de IRPF pendientes en este trimestre.');
+      if (!confirm(`¿Generar asiento de liquidación IRPF ${t}T/${anio} por ${(r.totalRetenido).toFixed(2)} €?`)) return;
+
+      const apuntes = [];
+      CUENTAS_IRPF_8D.forEach(cod => {
+        const imp = r.desglose[cod];
+        if (imp > 0.005) {
+          const c = (typeof cuentas !== 'undefined') ? cuentas.find(x => x.codigo === cod) : null;
+          apuntes.push({ cuenta: cod, nombreCuenta: c ? c.nombre : cod, debe: imp, haber: 0, punteado: false });
+        }
+      });
+      const cLiq = (typeof cuentas !== 'undefined') ? cuentas.find(x => x.codigo === '47510001') : null;
+      apuntes.push({ cuenta: '47510001', nombreCuenta: cLiq ? cLiq.nombre : 'H.P. Acreedora IRPF', debe: 0, haber: r.totalRetenido, punteado: false });
+
+      const ej = asientos.filter(a => a.ejercicio === anio);
+      const id = Date.now();
+      asientos.push({
+        id,
+        ejercicio: anio,
+        numero: (ej.length ? Math.max(...ej.map(a => a.numero)) : 0) + 1,
+        tipoAsiento: 'LiquidacionIRPF',
+        fecha: r.fechaLiq,
+        concepto: `Liquidación Trimestral IRPF ${t}T/${anio}`,
+        referencia: `IRPF-${anio}-${t}T`,
+        apuntes
+      });
+      liquidacionesFiscales.push({
+        id: id + 1,
+        ejercicio: anio,
+        trimestre: t,
+        impuesto: 'IRPF',
+        desglose: r.desglose,
+        totalRetenido: r.totalRetenido,
+        estado: 'Liquidado',
+        asientoLiquidacionId: id,
+        asientoPagoId: null
+      });
+      localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
+      if (typeof STORAGE_FISCAL !== 'undefined') localStorage.setItem(STORAGE_FISCAL, JSON.stringify(liquidacionesFiscales));
+      if (typeof refrescarTodasLasVistas === 'function') refrescarTodasLasVistas();
+      if (typeof ghConfig !== 'undefined' && ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Liquidación IRPF ${t}T/${anio}`);
+    }
+
+    function registrarPagoIRPFTrimestre(anio, t) {
+      const liq = liquidacionesFiscales.find(l => l.impuesto === 'IRPF' && l.ejercicio === anio && l.trimestre === t);
+      if (!liq || liq.estado === 'Pagado' || liq.totalRetenido <= 0) return;
+      const banco = document.getElementById('fiscal-cuenta-banco')?.value || '57200001';
+      if (!confirm(`¿Registrar pago IRPF ${t}T/${anio} de ${(liq.totalRetenido).toFixed(2)} € desde ${banco}?`)) return;
+
+      const ej = asientos.filter(a => a.ejercicio === anio);
+      const id = Date.now();
+      asientos.push({
+        id,
+        ejercicio: anio,
+        numero: (ej.length ? Math.max(...ej.map(a => a.numero)) : 0) + 1,
+        tipoAsiento: 'PagoIRPF',
+        fecha: `${anio}-12-31`,
+        concepto: `Pago Hacienda IRPF ${t}T/${anio}`,
+        referencia: `PAGO-IRPF-${anio}-${t}T`,
+        apuntes: [
+          { cuenta: '47510001', nombreCuenta: 'H.P. Acreedora IRPF', debe: liq.totalRetenido, haber: 0, punteado: false },
+          { cuenta: banco, nombreCuenta: banco, debe: 0, haber: liq.totalRetenido, punteado: false }
+        ]
+      });
+      liq.estado = 'Pagado';
+      liq.asientoPagoId = id;
+      localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
+      if (typeof STORAGE_FISCAL !== 'undefined') localStorage.setItem(STORAGE_FISCAL, JSON.stringify(liquidacionesFiscales));
+      if (typeof refrescarTodasLasVistas === 'function') refrescarTodasLasVistas();
+      if (typeof ghConfig !== 'undefined' && ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Pago IRPF ${t}T/${anio}`);
+    }
+
+    function anularLiquidacionIRPFTrimestre(anio, t) {
+      const liq = liquidacionesFiscales.find(l => l.impuesto === 'IRPF' && l.ejercicio === anio && l.trimestre === t);
+      if (!liq || !confirm(`¿Anular liquidación IRPF ${t}T/${anio}?`)) return;
+      asientos = asientos.filter(a => a.id !== liq.asientoLiquidacionId && a.id !== liq.asientoPagoId);
+      liquidacionesFiscales = liquidacionesFiscales.filter(l => l.id !== liq.id);
+      localStorage.setItem(STORAGE_ASIENTOS, JSON.stringify(asientos));
+      if (typeof STORAGE_FISCAL !== 'undefined') localStorage.setItem(STORAGE_FISCAL, JSON.stringify(liquidacionesFiscales));
+      if (typeof refrescarTodasLasVistas === 'function') refrescarTodasLasVistas();
+      if (typeof ghConfig !== 'undefined' && ghConfig && ghConfig.token && ghConfig.autoSync) subirDatosAGitHub(`Anulación IRPF ${t}T/${anio}`);
+    }
+
+    function exportarIRPFCSV() {
+      const anio = (typeof ejercicioActivo !== 'undefined') ? ejercicioActivo : 2026;
+      const filas = [1, 2, 3, 4].map(t => {
+        const r = calcularResumenIRPFTrimestre(anio, t);
+        return [anio, `${t}T`, r.desglose['47510001'].toFixed(2), r.desglose['47510002'].toFixed(2), r.desglose['47510003'].toFixed(2), r.totalRetenido.toFixed(2), r.liqActual ? r.liqActual.estado : 'PENDIENTE'].join(';');
+      });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob(['EJERCICIO;TRIMESTRE;C47510001;C47510002;C47510003;TOTAL;ESTADO
+' + filas.join('
+')], { type: 'text/csv;charset=utf-8;' }));
+      a.download = `Resumen_IRPF_${anio}_CiRcA.csv`;
+      a.click();
+    }
+// ================= FIN MÓDULO IRPF TRIMESTRAL (AUTO) =================
+
   </script>
 </body>
 </html>
