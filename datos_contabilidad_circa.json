@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-22T22:21:21.132Z",
+  "ultimaModificacion": "2026-12-22T22:28:39.228Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -4744,23 +4744,20 @@
         {
           "cuenta": "70800000",
           "nombreCuenta": "Devoluciones de ventas y operaciones similares",
-          "detalleApunte": "DEVOLUCIÓN ART00380 FV2026/00009",
           "debe": 416.31,
           "haber": 0,
           "punteado": true
         },
         {
-          "cuenta": "47202121",
-          "nombreCuenta": "HP. REBU 21%",
-          "detalleApunte": "FR2026/00001",
+          "cuenta": "47702121",
+          "nombreCuenta": "H.P. IVA Repercutido sobre Margen REBU",
           "debe": 78.69,
           "haber": 0,
-          "punteado": true
+          "punteado": false
         },
         {
           "cuenta": "43000001",
           "nombreCuenta": "Clientes Plataforma Etsy Ireland UC",
-          "detalleApunte": "PLATAFORMA ETSY IRELAND UC PEDIDO 4063988617",
           "debe": 0,
           "haber": 495,
           "punteado": true
