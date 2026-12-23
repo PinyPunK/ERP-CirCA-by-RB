@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-23T21:26:43.810Z",
+  "ultimaModificacion": "2026-12-23T21:28:49.733Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -505,29 +505,22 @@
       "id": 1795594056734,
       "numero": 8,
       "fecha": "2026-01-09",
-      "concepto": "FC/2026/00001 — Zoconet, S.L. ART00481",
+      "concepto": "FC/2026/00001 — Zoconet, S.L. ([ART00481] Lámpara de Pared Mid Century)",
       "referencia": "FC/2026/00001",
       "apuntes": [
         {
-          "cuenta": "60000000",
-          "nombreCuenta": "Compras de piezas y mercaderías (REBU)",
+          "cuenta": "60000001",
+          "nombreCuenta": "Subcuenta",
           "debe": 94.9,
           "haber": 0,
-          "punteado": true
+          "punteado": false
         },
         {
           "cuenta": "57200001",
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
           "debe": 0,
-          "haber": 98.4,
-          "punteado": true
-        },
-        {
-          "cuenta": "62600000",
-          "nombreCuenta": "Comisiones y servicios bancarios",
-          "debe": 3.5,
-          "haber": 0,
-          "punteado": true
+          "haber": 94.9,
+          "punteado": false
         }
       ],
       "ejercicio": 2026,
@@ -13435,14 +13428,14 @@
       "terceroNif": "B29853264",
       "terceroDireccion": "ESPAÑA",
       "regimen": "REBU",
-      "conceptoArticulo": "Lámpara de Pared Mid Century",
-      "costeREBU": 0,
+      "conceptoArticulo": "[ART00481] Lámpara de Pared Mid Century",
+      "costeREBU": 94.9,
       "importeTotal": 94.9,
       "baseImponiblePDF": 94.9,
       "cuotaIVAPDF": 0,
       "ivaInternoContable": 0,
       "cuentaTesoreria": "57200001",
-      "piezaId": null,
+      "piezaId": 1795594171694,
       "asientoIdVinculado": 1795594056734
     },
     {
