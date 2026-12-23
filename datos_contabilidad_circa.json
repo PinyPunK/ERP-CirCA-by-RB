@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-23T21:25:46.832Z",
+  "ultimaModificacion": "2026-12-23T21:26:43.810Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8441,6 +8441,16 @@
       "nombre": "Clientes varios Plataforma Etsy Irelan UC",
       "nif": "IE9777587C",
       "cuentaPGC": "43000001",
+      "formaPago": "Transferencia Bancaria",
+      "regimenIVA": "REBU",
+      "irpf": 0
+    },
+    {
+      "id": 1798061202763,
+      "tipo": "Cliente",
+      "nombre": "Pamono GbmH",
+      "nif": "DE289341234",
+      "cuentaPGC": "43000003",
       "formaPago": "Transferencia Bancaria",
       "regimenIVA": "REBU",
       "irpf": 0
