@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-24T19:47:27.032Z",
+  "ultimaModificacion": "2026-12-24T20:05:58.749Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -226,7 +226,7 @@
     },
     {
       "codigo": "47700000",
-      "nombre": "HP, IVA Repercutido Exento por importaciones",
+      "nombre": "HP, IVA Repercutido Exento por Exportaciones",
       "tipo": "Pasivo"
     },
     {
