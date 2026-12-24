@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-24T20:15:38.872Z",
+  "ultimaModificacion": "2026-12-24T20:22:55.526Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -952,21 +952,21 @@
       "id": 1795592323051,
       "numero": 24,
       "fecha": "2026-01-26",
-      "concepto": "FV/2026/00002 — Pamono GmbH ([ART00206] Deco Animal Mid Century)",
+      "concepto": "FV/2026/00002 — Pamono GbmH ([ART00206] Deco Animal Mid Century)",
       "referencia": "FV/2026/00002",
       "apuntes": [
         {
           "cuenta": "43000003",
           "nombreCuenta": "Clientes Pamono GmbH",
-          "debe": 148,
+          "debe": 180,
           "haber": 0,
-          "punteado": true
+          "punteado": false
         },
         {
           "cuenta": "70000002",
           "nombreCuenta": "Ventas B2B (IVA Exento)",
           "debe": 0,
-          "haber": 148,
+          "haber": 180,
           "punteado": false
         }
       ],
@@ -13432,17 +13432,17 @@
       "numeroDocumento": "FV/2026/00002",
       "fecha": "2026-01-26",
       "docRectificado": "",
-      "terceroNombre": "Pamono GmbH",
+      "terceroNombre": "Pamono GbmH",
       "terceroNif": "DE289341234",
       "terceroDireccion": "Alemania",
-      "regimen": "REBU",
+      "regimen": "EXENTO",
       "conceptoArticulo": "[ART00206] Deco Animal Mid Century",
       "costeREBU": 40,
       "importeTotal": 180,
       "baseImponiblePDF": 180,
       "cuotaIVAPDF": 0,
-      "ivaInternoContable": 24.3,
-      "cuentaTesoreria": "57200002",
+      "ivaInternoContable": 0,
+      "cuentaTesoreria": "43000003",
       "piezaId": 1795591919735,
       "asientoIdVinculado": 1795592323051
     },
