@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-23T22:00:29.087Z",
+  "ultimaModificacion": "2026-12-24T19:46:51.476Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8343,6 +8343,45 @@
           "debe": 51.27,
           "haber": 0,
           "punteado": true
+        }
+      ]
+    },
+    {
+      "id": 1798141610322,
+      "ejercicio": 2026,
+      "numero": 253,
+      "tipoAsiento": "Normal",
+      "fecha": "2026-06-02",
+      "concepto": "Cuota 1 año Dominio Hostinger",
+      "referencia": "HCY-25861232",
+      "apuntes": [
+        {
+          "cuenta": "62900000",
+          "nombreCuenta": "Otros servicios",
+          "debe": 10.16,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200321",
+          "nombreCuenta": "H.P. IVA Soportado Inversión Sujeto Pasivo (ISP 21%)",
+          "debe": 2.13,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000007",
+          "nombreCuenta": "Acreedores-Hostinger International LTD",
+          "debe": 0,
+          "haber": 10.16,
+          "punteado": false
+        },
+        {
+          "cuenta": "47700321",
+          "nombreCuenta": "H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)",
+          "debe": 0,
+          "haber": 2.13,
+          "punteado": false
         }
       ]
     }
