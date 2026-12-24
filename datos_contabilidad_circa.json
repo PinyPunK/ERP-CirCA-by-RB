@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-24T20:22:55.526Z",
+  "ultimaModificacion": "2026-12-24T20:23:43.007Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -958,7 +958,7 @@
         {
           "cuenta": "43000003",
           "nombreCuenta": "Clientes Pamono GmbH",
-          "debe": 180,
+          "debe": 148,
           "haber": 0,
           "punteado": false
         },
@@ -966,7 +966,7 @@
           "cuenta": "70000002",
           "nombreCuenta": "Ventas B2B (IVA Exento)",
           "debe": 0,
-          "haber": 180,
+          "haber": 148,
           "punteado": false
         }
       ],
@@ -10217,7 +10217,7 @@
       "descripcion": "",
       "estado": "Vendido",
       "fechaCompra": "2026-11-25",
-      "precioVentaReal": 180,
+      "precioVentaReal": 148,
       "fechaVenta": "2026-01-26"
     },
     {
@@ -13438,8 +13438,8 @@
       "regimen": "EXENTO",
       "conceptoArticulo": "[ART00206] Deco Animal Mid Century",
       "costeREBU": 40,
-      "importeTotal": 180,
-      "baseImponiblePDF": 180,
+      "importeTotal": 148,
+      "baseImponiblePDF": 148,
       "cuotaIVAPDF": 0,
       "ivaInternoContable": 0,
       "cuentaTesoreria": "43000003",
