@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-24T20:11:45.674Z",
+  "ultimaModificacion": "2026-12-24T20:13:41.519Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -131,7 +131,7 @@
     },
     {
       "codigo": "70000002",
-      "nombre": "Ventas de mercaderías en Régimen General",
+      "nombre": "Ventas B2B (IVA Exento)",
       "tipo": "Ingreso"
     },
     {
