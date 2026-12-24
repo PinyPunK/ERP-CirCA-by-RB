@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-24T20:14:03.876Z",
+  "ultimaModificacion": "2026-12-24T20:15:38.872Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -1651,18 +1651,11 @@
           "punteado": true
         },
         {
-          "cuenta": "70000001",
-          "nombreCuenta": "Ventas mercaderías Régimen Especial de los Bienes Usados",
+          "cuenta": "70000002",
+          "nombreCuenta": "Ventas B2B (IVA Exento)",
           "debe": 0,
-          "haber": 310.7,
-          "punteado": true
-        },
-        {
-          "cuenta": "47702121",
-          "nombreCuenta": "H.P. IVA Repercutido sobre Margen REBU",
-          "debe": 0,
-          "haber": 45.3,
-          "punteado": true
+          "haber": 356,
+          "punteado": false
         }
       ],
       "ejercicio": 2026,
