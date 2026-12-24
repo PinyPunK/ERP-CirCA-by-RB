@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-24T20:07:10.006Z",
+  "ultimaModificacion": "2026-12-24T20:11:45.674Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -347,6 +347,11 @@
     {
       "codigo": "41000005",
       "nombre": "Acreedores - Constitución (Notaría, Registro)",
+      "tipo": "Pasivo"
+    },
+    {
+      "codigo": "47700025",
+      "nombre": "HP, IVA Repercutido. Entrega intercomunitarias exentas (art.25 LIVA)",
       "tipo": "Pasivo"
     }
   ],
