@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-25T11:56:04.224Z",
+  "ultimaModificacion": "2026-12-25T11:56:51.851Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8530,6 +8530,31 @@
         {
           "cuenta": "41000008",
           "nombreCuenta": "Acreedores-Auctane",
+          "debe": 0,
+          "haber": 3.82,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1798199810986,
+      "ejercicio": 2026,
+      "numero": 259,
+      "tipoAsiento": "Normal",
+      "fecha": "2026-11-12",
+      "concepto": "Pago factura Gastos de encvo",
+      "referencia": "ES26FC06750824",
+      "apuntes": [
+        {
+          "cuenta": "41000008",
+          "nombreCuenta": "Acreedores-Auctane",
+          "debe": 3.82,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
           "debe": 0,
           "haber": 3.82,
           "punteado": false
