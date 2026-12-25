@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-25T11:53:24.447Z",
+  "ultimaModificacion": "2026-12-25T11:56:04.224Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8500,6 +8500,38 @@
           "nombreCuenta": "H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)",
           "debe": 0,
           "haber": 6.09,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1798199763261,
+      "ejercicio": 2026,
+      "numero": 258,
+      "tipoAsiento": "Normal",
+      "fecha": "2026-11-12",
+      "concepto": "Gastos de envío",
+      "referencia": "ES26FC06750824",
+      "apuntes": [
+        {
+          "cuenta": "62400000",
+          "nombreCuenta": "Transportes y envíos de ventas a clientes",
+          "debe": 3.16,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200021",
+          "nombreCuenta": "H.P. IVA Soportado Deducible Régimen General (21%)",
+          "debe": 0.66,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000008",
+          "nombreCuenta": "Acreedores-Auctane",
+          "debe": 0,
+          "haber": 3.82,
           "punteado": false
         }
       ]
