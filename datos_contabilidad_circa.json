@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-25T11:58:48.576Z",
+  "ultimaModificacion": "2026-12-25T12:02:40.350Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -13139,19 +13139,19 @@
       "id": 1795591919873,
       "referencia": "ART00458",
       "sku": "458 25 100 13 133",
-      "nombre": "Perchero de Pared Space Age",
+      "nombre": "Lámpara de mesa Mid Century",
       "codigoBarras": "4582510013133",
       "medidas": "",
       "precioCoste": 477.39,
       "itp": 4,
       "totalCoste": 496.4856,
       "coste": 496.49,
-      "pvpEstimado": 0,
+      "pvpEstimado": 845,
       "proveedor": "Rocío Borrell Sanjuán",
       "refFacturaCompra": "FC2026/00002",
       "descripcion": "",
       "estado": "En Stock",
-      "fechaCompra": "2026-11-25",
+      "fechaCompra": "2026-12-25",
       "precioVentaReal": 0,
       "fechaVenta": ""
     },
