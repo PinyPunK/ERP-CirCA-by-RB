@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-24T20:35:04.874Z",
+  "ultimaModificacion": "2026-12-25T11:44:08.187Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8372,6 +8372,31 @@
           "nombreCuenta": "H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)",
           "debe": 0,
           "haber": 2.13,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1798199047241,
+      "ejercicio": 2026,
+      "numero": 254,
+      "tipoAsiento": "Normal",
+      "fecha": "2026-11-02",
+      "concepto": "Factura octubre",
+      "referencia": "1094509383",
+      "apuntes": [
+        {
+          "cuenta": "40090001",
+          "nombreCuenta": "Proveedores, facturas pendientes de recibir o formalizar Etsy Ireland UC",
+          "debe": 1.62,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 1.62,
           "punteado": false
         }
       ]
