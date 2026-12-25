@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-25T11:51:14.353Z",
+  "ultimaModificacion": "2026-12-25T11:53:24.447Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8461,6 +8461,45 @@
           "nombreCuenta": "H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)",
           "debe": 0,
           "haber": 14.49,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1798199603615,
+      "ejercicio": 2026,
+      "numero": 257,
+      "tipoAsiento": "Normal",
+      "fecha": "2026-11-11",
+      "concepto": "Factura noviembre 2026",
+      "referencia": "620623080",
+      "apuntes": [
+        {
+          "cuenta": "62900000",
+          "nombreCuenta": "Otros servicios",
+          "debe": 29,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "47200321",
+          "nombreCuenta": "H.P. IVA Soportado Inversión Sujeto Pasivo (ISP 21%)",
+          "debe": 6.09,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "41000003",
+          "nombreCuenta": "Shopify Internacional Limited",
+          "debe": 0,
+          "haber": 29,
+          "punteado": false
+        },
+        {
+          "cuenta": "47700321",
+          "nombreCuenta": "H.P. IVA Repercutido Inversión Sujeto Pasivo (ISP 21%)",
+          "debe": 0,
+          "haber": 6.09,
           "punteado": false
         }
       ]
