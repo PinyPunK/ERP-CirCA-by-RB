@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-25T11:44:08.187Z",
+  "ultimaModificacion": "2026-12-25T11:47:43.689Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8397,6 +8397,31 @@
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
           "debe": 0,
           "haber": 1.62,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1798199262650,
+      "ejercicio": 2026,
+      "numero": 255,
+      "tipoAsiento": "Normal",
+      "fecha": "2026-11-06",
+      "concepto": "Suscripción mensual Stock Inventory Google Play Apps",
+      "referencia": "4203188658524938-40",
+      "apuntes": [
+        {
+          "cuenta": "62900000",
+          "nombreCuenta": "Otros servicios",
+          "debe": 2.99,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 2.99,
           "punteado": false
         }
       ]
