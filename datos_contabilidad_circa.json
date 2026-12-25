@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-25T11:58:36.986Z",
+  "ultimaModificacion": "2026-12-25T11:58:48.576Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -7689,7 +7689,7 @@
     },
     {
       "id": 1795622265710,
-      "numero": 250,
+      "numero": 258,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 1T",
       "referencia": "REGULARIZACIÓN IRPF 1T",
@@ -7716,7 +7716,7 @@
     },
     {
       "id": 1795622265711,
-      "numero": 251,
+      "numero": 259,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 2T",
       "referencia": "REGULARIZACIÓN IRPF 2T",
@@ -7743,7 +7743,7 @@
     },
     {
       "id": 1795622265712,
-      "numero": 252,
+      "numero": 260,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 3T",
       "referencia": "REGULARIZACIÓN IRPF 3T",
@@ -7770,7 +7770,7 @@
     },
     {
       "id": 1795622265713,
-      "numero": 253,
+      "numero": 261,
       "fecha": "2026-11-16",
       "concepto": "LIQUIDACIÓN IRPF ATRASADO 1T",
       "referencia": "LIQUIDACIÓN IRPF",
@@ -8379,7 +8379,7 @@
     {
       "id": 1798199047241,
       "ejercicio": 2026,
-      "numero": 254,
+      "numero": 250,
       "tipoAsiento": "Normal",
       "fecha": "2026-11-02",
       "concepto": "Factura octubre",
@@ -8404,7 +8404,7 @@
     {
       "id": 1798199262650,
       "ejercicio": 2026,
-      "numero": 255,
+      "numero": 251,
       "tipoAsiento": "Normal",
       "fecha": "2026-11-06",
       "concepto": "Suscripción mensual Stock Inventory Google Play Apps",
@@ -8429,7 +8429,7 @@
     {
       "id": 1798199473527,
       "ejercicio": 2026,
-      "numero": 256,
+      "numero": 252,
       "tipoAsiento": "Normal",
       "fecha": "2026-11-11",
       "concepto": "Factura noviembre 2026",
@@ -8468,7 +8468,7 @@
     {
       "id": 1798199603615,
       "ejercicio": 2026,
-      "numero": 257,
+      "numero": 253,
       "tipoAsiento": "Normal",
       "fecha": "2026-11-11",
       "concepto": "Factura noviembre 2026",
@@ -8507,7 +8507,7 @@
     {
       "id": 1798199763261,
       "ejercicio": 2026,
-      "numero": 258,
+      "numero": 256,
       "tipoAsiento": "Normal",
       "fecha": "2026-11-12",
       "concepto": "Gastos de envío",
@@ -8539,7 +8539,7 @@
     {
       "id": 1798199810986,
       "ejercicio": 2026,
-      "numero": 259,
+      "numero": 257,
       "tipoAsiento": "Normal",
       "fecha": "2026-11-12",
       "concepto": "Pago factura Gastos de encvo",
@@ -8564,7 +8564,7 @@
     {
       "id": 1798199871973,
       "ejercicio": 2026,
-      "numero": 260,
+      "numero": 254,
       "tipoAsiento": "Normal",
       "fecha": "2026-11-11",
       "concepto": "Pago factura noviembre",
@@ -8589,7 +8589,7 @@
     {
       "id": 1798199916078,
       "ejercicio": 2026,
-      "numero": 261,
+      "numero": 255,
       "tipoAsiento": "Normal",
       "fecha": "2026-11-11",
       "concepto": "Pago factura noviembre",
