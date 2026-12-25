@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-25T12:35:05.478Z",
+  "ultimaModificacion": "2026-12-25T12:35:55.476Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -7689,7 +7689,7 @@
     },
     {
       "id": 1795622265710,
-      "numero": 258,
+      "numero": 260,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 1T",
       "referencia": "REGULARIZACIÓN IRPF 1T",
@@ -7716,7 +7716,7 @@
     },
     {
       "id": 1795622265711,
-      "numero": 259,
+      "numero": 261,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 2T",
       "referencia": "REGULARIZACIÓN IRPF 2T",
@@ -7743,7 +7743,7 @@
     },
     {
       "id": 1795622265712,
-      "numero": 260,
+      "numero": 262,
       "fecha": "2026-11-16",
       "concepto": "REGULARIZACIÓN IRPF 3T",
       "referencia": "REGULARIZACIÓN IRPF 3T",
@@ -7770,7 +7770,7 @@
     },
     {
       "id": 1795622265713,
-      "numero": 261,
+      "numero": 263,
       "fecha": "2026-11-16",
       "concepto": "LIQUIDACIÓN IRPF ATRASADO 1T",
       "referencia": "LIQUIDACIÓN IRPF",
@@ -8614,7 +8614,7 @@
     {
       "id": 1798200314978,
       "ejercicio": 2026,
-      "numero": 262,
+      "numero": 258,
       "tipoAsiento": "Normal",
       "fecha": "2026-11-12",
       "concepto": "Venta [ART00458] Lámpara de mesa Mid Century",
@@ -8639,7 +8639,7 @@
     {
       "id": 1798201860682,
       "ejercicio": 2026,
-      "numero": 263,
+      "numero": 259,
       "tipoAsiento": "Normal",
       "fecha": "2026-11-13",
       "concepto": "Cobro venta Etsy ART00458",
