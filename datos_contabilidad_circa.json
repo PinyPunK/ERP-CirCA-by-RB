@@ -1,6 +1,6 @@
 {
   "empresa": "Ágata Michi, S.L.U. (NIF ESB24796625) - CiRcA by R.B.",
-  "ultimaModificacion": "2026-12-25T11:56:51.851Z",
+  "ultimaModificacion": "2026-12-25T11:57:53.107Z",
   "ejercicios": [
     {
       "anio": 2025,
@@ -8557,6 +8557,31 @@
           "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
           "debe": 0,
           "haber": 3.82,
+          "punteado": false
+        }
+      ]
+    },
+    {
+      "id": 1798199871973,
+      "ejercicio": 2026,
+      "numero": 260,
+      "tipoAsiento": "Normal",
+      "fecha": "2026-11-11",
+      "concepto": "Pago factura noviembre",
+      "referencia": "983FE488-0066",
+      "apuntes": [
+        {
+          "cuenta": "41000006",
+          "nombreCuenta": "Pamono GmbH",
+          "debe": 69,
+          "haber": 0,
+          "punteado": false
+        },
+        {
+          "cuenta": "57200001",
+          "nombreCuenta": "Bancos c/c (Caja Laboral Popular / Laboral Kutxa)",
+          "debe": 0,
+          "haber": 69,
           "punteado": false
         }
       ]
